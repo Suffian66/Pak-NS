@@ -1,0 +1,137 @@
+
+import React, { useState } from "react";
+import TopBar from "./Topbar";
+
+const Header = () => {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [solutionsOpen, setSolutionsOpen] = useState(false);
+
+  const closeMenu = () => {
+    setMenuOpen(false);
+    setSolutionsOpen(false);
+  };
+
+  const toggleSolutions = () => {
+    setSolutionsOpen((prev) => !prev);
+  };
+
+  return (
+    <>
+      <TopBar />
+
+      <header className="pakns-header">
+        <div className="pakns-nav-container">
+
+          {/* Logo */}
+          <a href="/" className="pakns-logo" onClick={closeMenu}>
+            <img
+              src="/images/pakns-logo.png"
+              alt="PAKNS - Professional IT Solutions"
+            />
+          </a>
+
+          {/* Navigation */}
+          <nav
+            id="pakns-navigation"
+            className={`pakns-nav ${menuOpen ? "nav-open" : ""}`}
+          >
+            <a href="/" className="nav-link active" onClick={closeMenu}>
+              Home
+            </a>
+
+            <a href="#about" className="nav-link" onClick={closeMenu}>
+              About Us
+            </a>
+
+            {/* Solutions Dropdown */}
+            <div
+              className={`nav-dropdown ${
+                solutionsOpen ? "dropdown-open" : ""
+              }`}
+            >
+              <button
+                type="button"
+                className="nav-link nav-dropdown-trigger"
+                onClick={toggleSolutions}
+                aria-expanded={solutionsOpen}
+                aria-haspopup="true"
+              >
+                Solutions
+                <span className="dropdown-arrow">⌄</span>
+              </button>
+
+              <div className="nav-dropdown-menu">
+                <a href="#it-advisory" onClick={closeMenu}>
+                  <span className="dropdown-item-number">01</span>
+                  <span>
+                    <strong>IT Advisory & Consultancy</strong>
+                    <small>Governance, strategy & business continuity</small>
+                  </span>
+                  <span className="dropdown-item-arrow">↗</span>
+                </a>
+
+                <a href="#enterprise-systems" onClick={closeMenu}>
+                  <span className="dropdown-item-number">02</span>
+                  <span>
+                    <strong>Enterprise Systems & Business Applications</strong>
+                    <small>Integrated systems for business operations</small>
+                  </span>
+                  <span className="dropdown-item-arrow">↗</span>
+                </a>
+
+                <a href="#infrastructure-security" onClick={closeMenu}>
+                  <span className="dropdown-item-number">03</span>
+                  <span>
+                    <strong>IT Infrastructure & Security</strong>
+                    <small>Secure networks, infrastructure & cloud</small>
+                  </span>
+                  <span className="dropdown-item-arrow">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <a href="#training" className="nav-link" onClick={closeMenu}>
+              Training
+            </a>
+
+            <a
+              href="#contact"
+              className="nav-link mobile-contact"
+              onClick={closeMenu}
+            >
+              Contact Us
+            </a>
+          </nav>
+
+          {/* Desktop CTA */}
+          <a href="#contact" className="nav-contact">
+            Let's Talk
+            <span>↗</span>
+          </a>
+
+          {/* Mobile Toggle */}
+          <button
+            type="button"
+            className={`pakns-menu-toggle ${
+              menuOpen ? "menu-active" : ""
+            }`}
+            onClick={() => {
+              setMenuOpen((prev) => !prev);
+              setSolutionsOpen(false);
+            }}
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+            aria-controls="pakns-navigation"
+          >
+            <span />
+            <span />
+            <span />
+          </button>
+
+        </div>
+      </header>
+    </>
+  );
+};
+
+export default Header;
