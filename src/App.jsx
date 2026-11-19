@@ -3,9 +3,9 @@ import './Styles/Hero.css'
 import './Styles/Header.css'
 import './Styles/Overview.css'
 import './Styles/TrustStrip.css'
-import Hero from './components/Home/Hero'
-import CompanyOverview from './components/Home/Overview'
-import TrustStrip from './components/Home/TrustStrip'
+import './Styles/OurServices.css'
+import './Styles/WhyChooseUs.css'
+import './Styles/Team.css'
 import Home from './Pages/Home'
 
 function App() {
