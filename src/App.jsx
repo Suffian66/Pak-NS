@@ -6,6 +6,7 @@ import './Styles/TrustStrip.css'
 import './Styles/OurServices.css'
 import './Styles/WhyChooseUs.css'
 import './Styles/Team.css'
+import "./Styles/PECB.css";
 import Home from './Pages/Home'
 
 function App() {

@@ -1,0 +1,264 @@
+.pecb-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 400px;
+  padding: 55px 0 50px;
+
+  background:
+    radial-gradient(circle at 15% 80%,
+      rgba(74, 137, 230, 0.25),
+      transparent 35%),
+    linear-gradient(115deg,
+      #071D3B,
+      #0B3265 55%,
+      #104783);
+}
+
+.pecb-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.14;
+  pointer-events: none;
+
+  background-image:
+    radial-gradient(circle, #83A9F3 2px, transparent 3px),
+    linear-gradient(45deg, transparent 49%, #83A9F3 50%, transparent 51%);
+
+  background-size: 100px 100px, 130px 130px;
+}
+
+.pecb-container {
+  width: 90%;
+  max-width: 1500px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* HEADING */
+
+.pecb-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.pecb-eyebrow {
+  display: inline-block;
+  color: #83A9F3;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.pecb-heading h2 {
+  color: #fff;
+  font-size: clamp(32px, 3.5vw, 46px);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin: 0 0 10px;
+}
+
+.pecb-heading h2 span {
+  color: #83A9F3;
+}
+
+.pecb-heading p {
+  color: #C5D5EA;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* MAIN CONTENT */
+
+.pecb-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* LOGO */
+
+.pecb-logo-box {
+  width: 400px;
+  min-width: 300px;
+  height: 165px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  background: #fff;
+  border-radius: 10px;
+  /* padding: 15px; */
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.pecb-logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* .pecb-logo-box span {
+  color: #16477F;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+} */
+
+/* DIVIDER */
+
+.pecb-divider {
+  height: 95px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* FEATURES */
+
+.pecb-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  flex: 1;
+}
+
+.pecb-feature {
+  position: relative;
+  min-width: 0;
+  padding: 17px 16px;
+  min-height: 112px;
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(131, 169, 243, 0.25);
+  border-radius: 9px;
+
+  transition: all 0.3s ease;
+}
+
+.pecb-feature:hover {
+  background: rgba(131, 169, 243, 0.17);
+  border-color: #83A9F3;
+  transform: translateY(-4px);
+}
+
+.pecb-number {
+  color: #83A9F3;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.pecb-feature h3 {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 9px 0 6px;
+}
+
+.pecb-feature p {
+  color: #C1D1E7;
+  font-size: 10px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* CTA */
+
+.pecb-button {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 15px 18px;
+  background: #83A9F3;
+  color: #092B59;
+
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 5px;
+
+  transition: all 0.3s ease;
+}
+
+.pecb-button:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+.pecb-button span {
+  font-size: 17px;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .pecb-main {
+    flex-wrap: wrap;
+  }
+
+  .pecb-divider {
+    display: none;
+  }
+
+  .pecb-features {
+    flex-basis: 100%;
+    order: 3;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .pecb-section {
+    min-height: auto;
+    padding: 55px 0;
+  }
+
+  .pecb-heading {
+    margin-bottom: 28px;
+  }
+
+  .pecb-heading h2 {
+    font-size: 30px;
+  }
+
+  .pecb-heading p {
+    font-size: 12px;
+  }
+
+  .pecb-main {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pecb-logo-box {
+    width: 210px;
+    min-width: 210px;
+  }
+
+  .pecb-features {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .pecb-feature {
+    min-height: auto;
+    padding: 16px;
+  }
+
+  .pecb-button {
+    width: 100%;
+    justify-content: center;
+  }
+}

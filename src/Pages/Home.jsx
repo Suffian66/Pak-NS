@@ -5,6 +5,7 @@ import CompanyOverview from "../components/Home/Overview";
 import OurServices from "../components/Home/Services";
 import WhyChooseUs from "../components/Home/WhyChooseUs";
 import MeetOurTeam from "../components/Home/Team";
+import PECBSection from "../components/Home/PECB";
 
 
 const Home = () => {
@@ -14,6 +15,7 @@ const Home = () => {
       <CompanyOverview />
       <OurServices />
       <WhyChooseUs />
+      <PECBSection />
       <MeetOurTeam />
       {/* <TrustStrip /> */}
     </>

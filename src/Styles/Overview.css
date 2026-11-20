@@ -100,7 +100,7 @@
 
 .pakns-overview-image {
   position: relative;
-  height: 550px;
+  height: 650px;
   overflow: hidden;
   background: #dce6f2;
 }
@@ -113,18 +113,6 @@
   object-position: center;
   filter: saturate(0.72);
 }
-
-/* .overview-image-overlay {
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(90deg,
-      rgba(8, 34, 73, 0.08),
-      rgba(2, 94, 230, 0.18)),
-    linear-gradient(0deg,
-      rgba(7, 25, 53, 0.65),
-      transparent 48%);
-} */
 
 .overview-image-caption {
   position: absolute;

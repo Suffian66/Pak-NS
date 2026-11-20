@@ -32,7 +32,7 @@ const CompanyOverview = () => {
           {/* Left Image */}
           <div className="pakns-overview-image">
             <img
-              src="/images/overview-2.jpg"
+              src="/images/overview-3.jpg"
               alt="Business professionals collaborating in a modern corporate environment"
             />
 
