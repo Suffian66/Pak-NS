@@ -56,8 +56,22 @@ const Header = () => {
                 aria-expanded={solutionsOpen}
                 aria-haspopup="true"
               >
-                Solutions
-                <span className="dropdown-arrow">⌄</span>
+                Services
+                <span className="dropdown-arrow" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
               </button>
 
               <div className="nav-dropdown-menu">

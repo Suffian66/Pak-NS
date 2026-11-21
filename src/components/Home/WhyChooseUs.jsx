@@ -135,27 +135,55 @@ const WhyChooseUs = () => {
 
           <div className="pakns-why-card-grid">
             {reasons.map((reason) => (
-              <article
-                className={`pakns-why-card ${reason.className}`}
-                key={reason.number}
-              >
-                <div className="why-card-top">
-                  <span className="why-card-number">
-                    {reason.number}
-                  </span>
+              // <article
+              //   className={`pakns-why-card ${reason.className}`}
+              //   key={reason.number}
+              // >
+              //   <div className="why-card-top">
+              //     <span className="why-card-number">
+              //       {reason.number}
+              //     </span>
 
-                  <div className="why-card-icon">
-                    <WhyIcon type={reason.icon} />
-                  </div>
-                </div>
+              //     <div className="why-card-icon">
+              //       <WhyIcon type={reason.icon} />
+              //     </div>
+              //   </div>
 
-                <div className="why-card-content">
-                  <h3>{reason.title}</h3>
-                  <p>{reason.description}</p>
-                </div>
+              //   <div className="why-card-content">
+              //     <h3>{reason.title}</h3>
+              //     <p>{reason.description}</p>
+              //   </div>
 
-                <span className="why-card-decoration" />
-              </article>
+              //   <span className="why-card-decoration" />
+              // </article>
+
+<article
+  className={`pakns-why-card ${reason.className}`}
+  key={reason.number}
+>
+  <div className="why-card-art">
+    <WhyIcon type={reason.icon} />
+  </div>
+
+  <div className="why-card-top">
+    <span className="why-card-number">
+      {reason.number}
+    </span>
+
+    <div className="why-card-icon">
+      <WhyIcon type={reason.icon} />
+    </div>
+  </div>
+
+  <div className="why-card-content">
+    <h3>{reason.title}</h3>
+    <p>{reason.description}</p>
+  </div>
+
+  <span className="why-card-decoration" />
+  <span className="why-card-accent" />
+</article>
+
             ))}
           </div>
 

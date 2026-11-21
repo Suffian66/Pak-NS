@@ -236,41 +236,6 @@
   opacity: 1;
 }
 
-/* RESPONSIVE */
-
-@media (max-width: 900px) {
-  .team-grid {
-    gap: 15px;
-  }
-
-  .team-member {
-    max-width: 100%;
-    min-height: 95px;
-  }
-
-  .member-image {
-    width: 74px;
-    height: 74px;
-  }
-}
-
-@media (max-width: 600px) {
-  .team-grid {
-    grid-template-columns: 1fr;
-    max-width: 400px;
-    margin: 0 auto;
-  }
-
-  .team-member {
-    min-height: 105px;
-  }
-
-  .member-image {
-    width: 82px;
-    height: 82px;
-  }
-}
-
 
 .member-info h3 {
   font-size: 15px;
@@ -282,18 +247,6 @@
 
 .team-intro h3 {
   font-size: 30px;
-}
-
-@media (max-width: 380px) {
-  .team-member {
-    gap: 12px;
-    padding: 12px 15px;
-  }
-
-  .member-image {
-    width: 68px;
-    height: 68px;
-  }
 }
 
 /* Team section — subtle technology background */
@@ -333,4 +286,274 @@
 .team-container {
   position: relative;
   z-index: 1;
+}
+
+
+
+/* =========================================
+   RESPONSIVE TEAM SECTION
+========================================= */
+
+/* Large tablets and smaller laptops */
+@media (max-width: 1100px) {
+  .team-container {
+    width: 92%;
+  }
+
+  .team-content {
+    grid-template-columns: 0.7fr 1.8fr;
+    gap: 28px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .team-member {
+    max-width: 100%;
+    min-height: 120px;
+    padding: 10px 15px 10px 10px;
+    gap: 12px;
+  }
+
+  .member-image {
+    width: 100px;
+    height: 100px;
+  }
+
+  .member-info h3 {
+    font-size: 14px;
+  }
+
+  .member-info p {
+    font-size: 11px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .team-section {
+    padding: 80px 0;
+  }
+
+  .team-container {
+    width: calc(100% - 44px);
+  }
+
+  .team-heading {
+    max-width: 620px;
+    margin-bottom: 45px;
+  }
+
+  .team-heading h2 {
+    font-size: clamp(36px, 7vw, 52px);
+    letter-spacing: -1.5px;
+  }
+
+  .team-heading>p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* Intro moves above the team cards */
+  .team-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .team-intro {
+    padding: 0;
+  }
+
+  .team-intro h3 {
+    font-size: 32px;
+    margin: 0 0 14px;
+  }
+
+  .team-intro>p {
+    max-width: 520px;
+    margin-bottom: 0;
+  }
+
+  .team-line {
+    margin: 22px 0 14px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .team-member {
+    min-height: 105px;
+    border-radius: 60px;
+    padding: 9px 14px 9px 9px;
+    gap: 11px;
+  }
+
+  .member-image {
+    width: 78px;
+    height: 78px;
+  }
+
+  .member-info h3 {
+    font-size: 13px;
+  }
+
+  .member-info p {
+    font-size: 10px;
+  }
+
+  .member-number {
+    top: 9px;
+    right: 13px;
+  }
+
+  .member-arrow {
+    bottom: 9px;
+    right: 13px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 520px) {
+  .team-section {
+    padding: 65px 0;
+  }
+
+  .team-container {
+    width: calc(100% - 36px);
+  }
+
+  .team-heading {
+    margin-bottom: 35px;
+  }
+
+  .team-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    gap: 9px;
+    margin-bottom: 17px;
+  }
+
+  .eyebrow-line {
+    width: 22px;
+  }
+
+  .team-heading h2 {
+    font-size: clamp(34px, 9vw, 43px);
+    line-height: 1.12;
+    letter-spacing: -1.3px;
+    margin-bottom: 14px;
+  }
+
+  .team-heading>p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .team-content {
+    gap: 27px;
+  }
+
+  .team-intro h3 {
+    font-size: 29px;
+    line-height: 1.2;
+  }
+
+  .team-intro>p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .team-caption {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    width: 100%;
+    max-width: 390px;
+    margin-inline: auto;
+  }
+
+  .team-member {
+    width: 100%;
+    max-width: none;
+    min-height: 100px;
+    padding: 9px 17px 9px 9px;
+    gap: 14px;
+    border-radius: 60px;
+  }
+
+  .member-image {
+    width: 82px;
+    height: 82px;
+  }
+
+  .member-info h3 {
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .member-info p {
+    font-size: 11px;
+  }
+
+  .member-number {
+    top: 10px;
+    right: 16px;
+  }
+
+  .member-arrow {
+    bottom: 10px;
+    right: 16px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+  .team-container {
+    width: calc(100% - 28px);
+  }
+
+  .team-heading h2 {
+    font-size: 32px;
+  }
+
+  .team-member {
+    min-height: 88px;
+    gap: 11px;
+    padding: 8px 13px 8px 8px;
+  }
+
+  .member-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .member-info h3 {
+    font-size: 13px;
+  }
+
+  .member-info p {
+    font-size: 10px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+  .team-member,
+  .member-image img,
+  .member-arrow {
+    transition: none;
+  }
+
+  .team-member:hover {
+    transform: none;
+  }
 }
