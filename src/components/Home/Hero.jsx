@@ -1,4 +1,3 @@
-
 import { Award, GraduationCap, Laptop } from "lucide-react";
 import Header from "../Header";
 
@@ -6,16 +5,11 @@ const Hero = () => {
 
   return (
     <section className="pakns-hero">
-
-      <Header />
-    
       {/* Hero Content */}
       <main className="pakns-hero-main">
         <div className="pakns-hero-container">
-
           {/* Left Content */}
           <div className="pakns-hero-content">
-
             <div className="hero-eyebrow">
               <span className="eyebrow-line"></span>
               IT ADVISORY <span>•</span> ENTERPRISE SOLUTIONS <span>•</span> TRAINING
@@ -52,7 +46,6 @@ const Hero = () => {
             <div className="hero-trust">
               <div className="trust-icon">✓</div>
               <span>Strategic IT Advisory</span>
-
               <div className="trust-divider"></div>
 
               <div className="trust-icon">✓</div>

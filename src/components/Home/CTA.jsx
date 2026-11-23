@@ -1,7 +1,16 @@
 
 import React from "react";
 
-export default function HomeCTA() {
+  const HomeCTA = ({
+    eyebrow = "READY TO MOVE FORWARD?",
+    title = "Let's Build What's Next.",
+    description = "Let's turn your technology goals into meaningful business progress.",
+    primaryText = "Start a Conversation",
+    primaryHref = "/contact",
+    secondaryText = "Explore Our Solutions",
+    secondaryHref = "/services",
+  }) => {
+
   return (
     <section className="pakns-cta">
       <div className="cta-background-glow" />
@@ -11,29 +20,27 @@ export default function HomeCTA() {
         <div className="cta-content">
           <div className="cta-eyebrow">
             <span className="cta-eyebrow-dot" />
-            READY TO MOVE FORWARD?
+            {eyebrow}
           </div>
 
           <h2>
-            Let's Build
-            <br />
-            What's <span>Next.</span>
+          {title}
+            {/* <br /> */}
+            {/* What's <span>Next.</span> */}
           </h2>
 
           <p className="cta-description">
-            Whether you are strengthening your IT infrastructure,
-            improving business resilience or developing your team's
-            capabilities, we are ready to help you make it happen.
+          {description}
           </p>
 
           <div className="cta-actions">
             <a href="/contact" className="cta-primary-btn">
-              Let's Talk
+            {primaryText}
               <span className="cta-btn-arrow">↗</span>
             </a>
 
             <a href="/services" className="cta-secondary-btn">
-              Explore Our Solutions
+            {secondaryText}
               <span>→</span>
             </a>
           </div>
@@ -99,3 +106,5 @@ export default function HomeCTA() {
     </section>
   );
 }
+
+export default HomeCTA;

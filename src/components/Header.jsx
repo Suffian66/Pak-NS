@@ -17,7 +17,7 @@ const Header = () => {
 
   return (
     <>
-      <TopBar />
+      {/* <TopBar /> */}
 
       <header className="pakns-header">
         <div className="pakns-nav-container">
@@ -39,7 +39,7 @@ const Header = () => {
               Home
             </a>
 
-            <a href="#about" className="nav-link" onClick={closeMenu}>
+            <a href="/about" className="nav-link" onClick={closeMenu}>
               About Us
             </a>
 
@@ -109,7 +109,7 @@ const Header = () => {
             </a>
 
             <a
-              href="#contact"
+              href="/contact"
               className="nav-link mobile-contact"
               onClick={closeMenu}
             >
@@ -118,7 +118,7 @@ const Header = () => {
           </nav>
 
           {/* Desktop CTA */}
-          <a href="#contact" className="nav-contact">
+          <a href="/contact" className="nav-contact">
             Let's Talk
             <span>↗</span>
           </a>

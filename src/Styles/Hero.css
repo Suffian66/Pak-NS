@@ -20,7 +20,7 @@
 /* Base */
 .pakns-hero {
   width: 100%;
-  min-height: 100vh;
+  min-height: 80vh;
   position: relative;
   overflow: hidden;
   color: var(--pakns-charcoal);
