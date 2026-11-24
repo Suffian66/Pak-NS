@@ -75,7 +75,7 @@ const Header = () => {
               </button>
 
               <div className="nav-dropdown-menu">
-                <a href="#it-advisory" onClick={closeMenu}>
+                <a href="/services/consultancy" onClick={closeMenu}>
                   <span className="dropdown-item-number">01</span>
                   <span>
                     <strong>IT Advisory & Consultancy</strong>
@@ -84,7 +84,7 @@ const Header = () => {
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
-                <a href="#enterprise-systems" onClick={closeMenu}>
+                <a href="/services/business-applications" onClick={closeMenu}>
                   <span className="dropdown-item-number">02</span>
                   <span>
                     <strong>Enterprise Systems & Business Applications</strong>
@@ -93,7 +93,7 @@ const Header = () => {
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
-                <a href="#infrastructure-security" onClick={closeMenu}>
+                <a href="/services/infrastructure" onClick={closeMenu}>
                   <span className="dropdown-item-number">03</span>
                   <span>
                     <strong>IT Infrastructure & Security</strong>
@@ -104,7 +104,7 @@ const Header = () => {
               </div>
             </div>
 
-            <a href="#training" className="nav-link" onClick={closeMenu}>
+            <a href="/services/professional-training" className="nav-link" onClick={closeMenu}>
               Training
             </a>
 
