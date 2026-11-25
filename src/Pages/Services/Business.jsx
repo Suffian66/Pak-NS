@@ -327,62 +327,60 @@ function ProductDashboard({ type }) {
 function BusinessApplications() {
   return (
     <div className="business-applications-page">
-      {/* HERO */}
-      <section className="ba-hero">
-        <div className="ba-hero-grid" />
-        <div className="ba-container ba-hero-layout">
-          <div className="ba-hero-content">
-            <div className="ba-eyebrow ba-eyebrow-light">
-              <span />
-              BUSINESS APPLICATION SOLUTIONS
-            </div>
+      
+{/* HERO */}
+<section className="ba-hero">
+  <div className="ba-hero-background" />
+  <div className="ba-hero-overlay" />
+  <div className="ba-hero-grid" />
 
-            <h1>
-              Smarter Applications.
-              <span> Better-Connected Businesses.</span>
-            </h1>
+  <div className="ba-container ba-hero-layout">
+    <div className="ba-hero-content">
+      <div className="ba-eyebrow ba-eyebrow-light">
+        <span />
+        BUSINESS APPLICATION SOLUTIONS
+      </div>
 
-            <p>
-              Turn everyday business processes into connected, manageable
-              workflows. PAKNS delivers business application solutions,
-              custom .NET development and ERP services designed around the
-              way your organization works.
-            </p>
+      <h1>
+        Smarter Applications.
+        <span> Better-Connected Businesses.</span>
+      </h1>
 
-            <div className="ba-hero-actions">
-              <a href="#our-solutions" className="ba-button-primary">
-                Explore Our Solutions <span>↗</span>
-              </a>
-              <Link to="/contact" className="ba-button-outline">
-                Discuss Your Requirements
-              </Link>
-            </div>
+      <p>
+        Turn everyday business processes into connected, manageable
+        workflows. PAKNS delivers business application solutions,
+        custom .NET development and ERP services designed around the
+        way your organization works.
+      </p>
 
-            <div className="ba-hero-trust">
-              <span>APPLICATION DEVELOPMENT</span>
-              <i />
-              <span>BUSINESS AUTOMATION</span>
-              <i />
-              <span>ERP SOLUTIONS</span>
-            </div>
-          </div>
+      <div className="ba-hero-actions">
+        <a href="#our-solutions" className="ba-button-primary">
+          Explore Our Solutions <span>↗</span>
+        </a>
 
-          <div className="ba-hero-visual">
-            <ProductDashboard type="automobile" />
-            <div className="ba-hero-visual-label">
-              <span />
-              CONNECTED BUSINESS OPERATIONS
-            </div>
-          </div>
-        </div>
+        <Link to="/contact" className="ba-button-outline">
+          Discuss Your Requirements
+        </Link>
+      </div>
 
-        <div className="ba-hero-bottom">
-          <div className="ba-container">
-            <span>PAKNS / BUSINESS APPLICATIONS</span>
-            <span>SOFTWARE THAT SUPPORTS YOUR BUSINESS</span>
-          </div>
-        </div>
-      </section>
+      <div className="ba-hero-trust">
+        <span>APPLICATION DEVELOPMENT</span>
+        <i />
+        <span>BUSINESS AUTOMATION</span>
+        <i />
+        <span>ERP SOLUTIONS</span>
+      </div>
+    </div>
+  </div>
+
+  <div className="ba-hero-bottom">
+    <div className="ba-container">
+      <span>PAKNS / BUSINESS APPLICATIONS</span>
+      <span>SOFTWARE THAT SUPPORTS YOUR BUSINESS</span>
+    </div>
+  </div>
+</section>
+
 
       {/* INTRO */}
       <section className="ba-intro">

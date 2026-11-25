@@ -416,104 +416,83 @@ function ProfessionalTraining() {
   return (
     <div className="professional-training-page">
 
-      {/* HERO */}
-      <section className="training-hero">
-        <div className="training-hero-grid" />
-        <div className="training-hero-container">
-          <div className="training-hero-copy">
-            <div className="training-partner-label">
-              <span className="training-partner-dot" />
-              AUTHORIZED PECB TRAINING PARTNER
-            </div>
+      
+{/* HERO */}
+<section className="training-hero">
+  <div className="training-hero-background" />
+  <div className="training-hero-overlay" />
+  <div className="training-hero-grid" />
 
-            <span className="training-hero-eyebrow">
-              PROFESSIONAL TRAINING & CERTIFICATION
-            </span>
+  <div className="training-hero-container">
+    <div className="training-hero-copy">
 
-            <h1>
-              Learn. Lead.
-              <span> Get Certified.</span>
-            </h1>
+      <div className="training-partner-label">
+        <span className="training-partner-dot" />
+        AUTHORIZED PECB TRAINING PARTNER
+      </div>
 
-            <p>
-              Advance your professional journey with internationally
-              recognized training in cybersecurity, artificial intelligence,
-              governance, business continuity, data privacy and more.
-            </p>
+      <span className="training-hero-eyebrow">
+        PROFESSIONAL TRAINING & CERTIFICATION
+      </span>
 
-            <div className="training-hero-actions">
-              <a href="#training-catalogue" className="training-primary-btn">
-                Explore Training Programs
-                <TrainingIcon type="arrow" />
-              </a>
-              <a href="#training-enquiry" className="training-outline-btn">
-                Enquire About Training
-              </a>
-            </div>
+      <h1>
+        Learn. Lead.
+        <span> Get Certified.</span>
+      </h1>
 
-            <div className="training-hero-stats">
-              <div>
-                <strong>6</strong>
-                <span>SUBJECT AREAS</span>
-              </div>
-              <i />
-              <div>
-                <strong>4</strong>
-                <span>LEARNING FORMATS</span>
-              </div>
-              <i />
-              <div>
-                <strong>2–5</strong>
-                <span>COURSE DAYS*</span>
-              </div>
-            </div>
-            <small className="training-hero-footnote">
-              *Duration depends on the selected course and level.
-            </small>
-          </div>
+      <p>
+        Advance your professional journey with internationally
+        recognized training in cybersecurity, artificial intelligence,
+        governance, business continuity, data privacy and more.
+      </p>
 
-          <div className="training-hero-art">
-            <div className="training-hero-orbit orbit-a" />
-            <div className="training-hero-orbit orbit-b" />
-            <div className="training-hero-orbit orbit-c" />
+      <div className="training-hero-actions">
+        <a href="#training-catalogue" className="training-primary-btn">
+          Explore Training Programs
+          <TrainingIcon type="arrow" />
+        </a>
 
-            <div className="training-hero-certificate">
-              <div className="training-cert-top">
-                <span>PROFESSIONAL DEVELOPMENT</span>
-                <span className="training-cert-seal">
-                  <TrainingIcon type="certificate" />
-                </span>
-              </div>
-              <div className="training-cert-symbol">
-                <TrainingIcon type="certificate" />
-              </div>
-              <span className="training-cert-small">CERTIFICATION PATHWAY</span>
-              <strong>Knowledge that<br />moves you forward.</strong>
-              <div className="training-cert-lines"><i /><i /><i /></div>
-              <div className="training-cert-bottom">
-                <span>LEARN</span><span>APPLY</span><span>ADVANCE</span>
-              </div>
-            </div>
+        <a href="#training-enquiry" className="training-outline-btn">
+          Enquire About Training
+        </a>
+      </div>
 
-            <div className="training-float-card float-ai">
-              <span><TrainingIcon type="brain" /></span>
-              <div><small>EMERGING TECHNOLOGY</small><strong>Artificial Intelligence</strong></div>
-            </div>
-            <div className="training-float-card float-security">
-              <span><TrainingIcon type="shield" /></span>
-              <div><small>PROTECT & GOVERN</small><strong>Cybersecurity</strong></div>
-            </div>
-            <div className="training-float-card float-continuity">
-              <span><TrainingIcon type="continuity" /></span>
-              <div><small>BUSINESS RESILIENCE</small><strong>Continuity & Recovery</strong></div>
-            </div>
-
-            <div className="training-hero-art-caption">
-              <span /> PROFESSIONAL KNOWLEDGE. GLOBAL PERSPECTIVE.
-            </div>
-          </div>
+      <div className="training-hero-stats">
+        <div>
+          <strong>6</strong>
+          <span>SUBJECT AREAS</span>
         </div>
-      </section>
+
+        <i />
+
+        <div>
+          <strong>4</strong>
+          <span>LEARNING FORMATS</span>
+        </div>
+
+        <i />
+
+        <div>
+          <strong>2–5</strong>
+          <span>COURSE DAYS*</span>
+        </div>
+      </div>
+
+      <small className="training-hero-footnote">
+        *Duration depends on the selected course and level.
+      </small>
+
+    </div>
+  </div>
+
+  <div className="training-hero-bottom">
+    <div className="training-hero-container">
+      <span>PAKNS / PROFESSIONAL TRAINING</span>
+      <span>KNOWLEDGE. CERTIFICATION. PROFESSIONAL GROWTH.</span>
+    </div>
+  </div>
+</section>
+
 
       {/* INTRO */}
       <section className="training-intro">

@@ -19,6 +19,7 @@ const services = [
     ],
     outcome: "A reliable, high-performing and future-ready IT environment.",
     className: "consultancy-infrastructure",
+    image: "/images/network-consultancy.png",
   },
   {
     number: "02",
@@ -37,6 +38,7 @@ const services = [
     ],
     outcome: "Clear security direction, stronger oversight and informed decisions.",
     className: "consultancy-vciso",
+    image: "/images/ciso.jpg",
   },
   {
     number: "03",
@@ -55,6 +57,7 @@ const services = [
     ],
     outcome: "Better preparedness, structured recovery and greater business resilience.",
     className: "consultancy-bcms",
+    image: "/images/bcms.webp",
   },
   {
     number: "04",
@@ -73,6 +76,7 @@ const services = [
     ],
     outcome: "Stronger accountability, better risk visibility and structured compliance.",
     className: "consultancy-grc",
+    image: "/images/grc.jpg",
   },
 ];
 
@@ -109,25 +113,29 @@ const outcomes = [
     title: "Clarity in Decision-Making",
     description:
       "Make technology and security decisions with a clearer understanding of priorities, risks and business impact.",
-  },
+    image: "/images/clarity.webp"
+    },
   {
     number: "02",
     title: "Reduced Technology Risk",
     description:
       "Identify weaknesses, strengthen controls and take a more structured approach to protecting business operations.",
-  },
+      image: "/images/risk.jpg"
+    },
   {
     number: "03",
     title: "Operational Resilience",
     description:
       "Prepare for disruption with better planning, continuity practices and recovery strategies.",
-  },
+      image: "/images/resilience.jpg"
+    },
   {
     number: "04",
     title: "Technology That Scales",
     description:
       "Build an environment that can adapt to changing requirements, new opportunities and future growth.",
-  },
+      image: "/images/scaling.jpg"
+    },
 ];
 
 function ServiceIcon({ type, className = "" }) {
@@ -185,150 +193,141 @@ function ServiceIcon({ type, className = "" }) {
 function Consultancy() {
   return (
     <div className="consultancy-page">
-      {/* HERO */}
-      <section className="consultancy-hero">
-        <div className="consultancy-hero-grid" />
+      
+{/* HERO */}
+<section className="consultancy-hero">
+  <div className="consultancy-hero-background" />
+  <div className="consultancy-hero-overlay" />
+  <div className="consultancy-hero-grid" />
 
-        <div className="consultancy-container consultancy-hero-layout">
-          <div className="consultancy-hero-content">
-            <div className="consultancy-eyebrow consultancy-eyebrow-light">
-              <span />
-              CONSULTANCY & ADVISORY SERVICES
-            </div>
+  <div className="consultancy-container consultancy-hero-layout">
+    <div className="consultancy-hero-content">
+      <div className="consultancy-eyebrow consultancy-eyebrow-light">
+        <span />
+        CONSULTANCY & ADVISORY SERVICES
+      </div>
 
-            <h1>
-              Better Technology Decisions.
-              <span> Stronger Business Foundations.</span>
-            </h1>
+      <h1>
+        Better Technology Decisions.
+        <span> Stronger Business Foundations.</span>
+      </h1>
 
-            <p>
-              Navigate technology, cybersecurity, governance and business
-              continuity with expert guidance. We help you turn complex
-              challenges into clear strategies and practical business outcomes.
-            </p>
+      <p>
+        Navigate technology, cybersecurity, governance and business
+        continuity with expert guidance. We help you turn complex
+        challenges into clear strategies and practical business outcomes.
+      </p>
 
-            <div className="consultancy-hero-actions">
-              <a href="#consultancy-services" className="consultancy-button-primary">
-                Explore Our Expertise
-                <span>↗</span>
-              </a>
-              <Link to="/contact" className="consultancy-button-outline">
-                Talk to an Advisor
-              </Link>
-            </div>
+      <div className="consultancy-hero-actions">
+        <a href="#consultancy-services" className="consultancy-button-primary">
+          Explore Our Expertise
+          <span>↗</span>
+        </a>
 
-            <div className="consultancy-hero-proof">
-              <div>
-                <span className="proof-dot" />
-                STRATEGIC IT ADVISORY
-              </div>
-              <div>
-                <span className="proof-dot" />
-                GOVERNANCE & SECURITY
-              </div>
-              <div>
-                <span className="proof-dot" />
-                BUSINESS RESILIENCE
-              </div>
-            </div>
-          </div>
+        <Link to="/contact" className="consultancy-button-outline">
+          Talk to an Advisor
+        </Link>
+      </div>
 
-          <div className="consultancy-hero-visual">
-            <div className="consultancy-visual-orbit orbit-one" />
-            <div className="consultancy-visual-orbit orbit-two" />
+      <div className="consultancy-hero-proof">
+        <div>
+          <span className="proof-dot" />
+          STRATEGIC IT ADVISORY
+        </div>
+        <div>
+          <span className="proof-dot" />
+          GOVERNANCE & SECURITY
+        </div>
+        <div>
+          <span className="proof-dot" />
+          BUSINESS RESILIENCE
+        </div>
+      </div>
+    </div>
+  </div>
 
-            <div className="consultancy-visual-core">
-              <div className="visual-core-icon">
-                <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
-                  <path d="M50 8 83 27v38L50 84 17 65V27L50 8Z" stroke="currentColor" strokeWidth="1.5" />
-                  <path d="M50 8v38m33-19L50 46 17 27m33 19v38" stroke="currentColor" strokeWidth="1.5" />
-                  <path d="m17 65 33-19 33 19" stroke="currentColor" strokeWidth="1.5" />
-                  <circle cx="50" cy="46" r="5" fill="#8DBBFF" />
-                </svg>
-              </div>
-              <span>PAKNS</span>
-              <strong>ADVISORY HUB</strong>
-              <small>STRATEGY · SECURITY · RESILIENCE</small>
-            </div>
+  <div className="consultancy-hero-bottom">
+    <div className="consultancy-container">
+      <span>01 / EXPERTISE</span>
+      <span>ADVISORY THAT MOVES BUSINESS FORWARD</span>
+    </div>
+  </div>
+</section>
 
-            <div className="consultancy-float-card float-card-top">
-              <span className="float-card-icon">01</span>
-              <div>
-                <strong>Strategic Direction</strong>
-                <small>Technology aligned with business</small>
-              </div>
-            </div>
 
-            <div className="consultancy-float-card float-card-bottom">
-              <span className="float-card-icon">02</span>
-              <div>
-                <strong>Risk & Resilience</strong>
-                <small>Prepared for what comes next</small>
-              </div>
-            </div>
+    
+{/* CONSULTANCY INTRO */}
+<section className="consultancy-intro">
+  <div className="consultancy-container">
 
-            <div className="consultancy-visual-caption">
-              <span />
-              TECHNOLOGY WITH PURPOSE
-            </div>
+    <div className="consultancy-intro-layout">
+
+      {/* LEFT: EDITORIAL HEADING */}
+      <div className="consultancy-intro-heading">
+
+        <div className="consultancy-eyebrow">
+          <span />
+          WE KNOW HOW TO MAKE TECHNOLOGY WORK
+        </div>
+
+        <div className="consultancy-intro-heading-main">
+          <span className="consultancy-intro-index">01 / OUR APPROACH</span>
+
+          <h2>
+            Your Technology
+            <span>Challenges.</span>
+            <strong>Our Strategic</strong>
+            <strong>Perspective.</strong>
+          </h2>
+
+          <div className="consultancy-intro-heading-line">
+            <span />
+            <span />
           </div>
         </div>
 
-        <div className="consultancy-hero-bottom">
-          <div className="consultancy-container">
-            <span>01 / EXPERTISE</span>
-            <span>ADVISORY THAT MOVES BUSINESS FORWARD</span>
-          </div>
-        </div>
-      </section>
+      </div>
 
-      {/* INTRODUCTION */}
-      <section className="consultancy-intro">
-        <div className="consultancy-container consultancy-intro-layout">
-          <div className="consultancy-intro-heading">
-            <div className="consultancy-eyebrow">
-              <span />
-              WE KNOW HOW TO MAKE TECHNOLOGY WORK
-            </div>
-            <h2>
-              Your Technology Challenges.
-              <span> Our Strategic Perspective.</span>
-            </h2>
-          </div>
+      {/* RIGHT: INTRODUCTION */}
+      <div className="consultancy-intro-copy">
 
-          <div className="consultancy-intro-copy">
-            <p className="consultancy-intro-lead">
-              Managing technology should move your business forward, not take
-              your attention away from running it.
-            </p>
-            <p>
-              At Pakistan Network Solutions (PAKNS), we bring together
-              expertise across IT, information security, professional training
-              and Governance, Risk & Compliance (GRC). We help organizations
-              make informed decisions, strengthen their technology
-              environments and respond confidently to an evolving digital
-              landscape.
-            </p>
-            <p>
-              From infrastructure and cybersecurity to risk management and
-              business continuity, our approach connects technical expertise
-              with practical business priorities. We adapt to emerging trends
-              and threats, helping turn complex requirements into opportunities
-              for improvement and growth.
-            </p>
-          </div>
+        <div className="consultancy-intro-lead-wrap">
+          <span className="consultancy-intro-quote">“</span>
+
+          <p className="consultancy-intro-lead">
+            Managing technology should move your business forward,
+            not take your attention away from running it.
+          </p>
         </div>
 
-        <div className="consultancy-intro-band">
-          <div className="consultancy-container">
-            <span>IT & INFORMATION SECURITY</span>
-            <i />
-            <span>PROFESSIONAL EXPERTISE</span>
-            <i />
-            <span>GOVERNANCE, RISK & COMPLIANCE</span>
-          </div>
+        <p>
+          At Pakistan Network Solutions (PAKNS), we bring together
+          expertise across IT, information security, professional training
+          and Governance, Risk & Compliance (GRC). We help organizations
+          make informed decisions, strengthen their technology
+          environments and respond confidently to an evolving digital
+          landscape.
+        </p>
+
+        <p>
+          From infrastructure and cybersecurity to risk management and
+          business continuity, our approach connects technical expertise
+          with practical business priorities. We adapt to emerging trends
+          and threats, helping turn complex requirements into opportunities
+          for improvement and growth.
+        </p>
+
+        <div className="consultancy-intro-signature">
+          <span className="consultancy-intro-signature-line" />
+          <span>STRATEGY WITH PURPOSE. TECHNOLOGY WITH DIRECTION.</span>
         </div>
-      </section>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
 
       {/* FOUR SERVICE AREAS */}
       <section
@@ -360,14 +359,25 @@ function Consultancy() {
                 className={`consultancy-service-card ${service.className}`}
                 key={service.number}
               >
-                <div className="consultancy-service-visual">
+
+                <div
+                  className="consultancy-service-visual"
+                  style={{
+                    backgroundImage: `url(${service.image})`,
+                  }}
+                >
+                  {/* <div className="service-visual-overlay" /> */}
+
                   <span className="service-card-number">{service.number}</span>
-                  <div className="service-card-icon">
+
+                  {/* <div className="service-card-icon">
                     <ServiceIcon type={service.icon} />
-                  </div>
+                  </div> */}
+
                   <span className="service-card-watermark">
                     {service.number}
                   </span>
+
                   <span className="service-card-vertical">
                     PAKNS / ADVISORY
                   </span>
@@ -403,86 +413,177 @@ function Consultancy() {
         </div>
       </section>
 
-      {/* ENGAGEMENT APPROACH */}
-      <section className="consultancy-approach">
-        <div className="consultancy-container">
-          <div className="consultancy-approach-heading">
-            <div>
-              <div className="consultancy-eyebrow consultancy-eyebrow-light">
-                <span />
-                A CLEARER WAY FORWARD
+      
+<section className="consultancy-approach">
+  <div className="consultancy-container">
+
+    <div className="consultancy-approach-heading">
+      <div>
+        <div className="consultancy-eyebrow">
+          <span />
+          A CLEARER WAY FORWARD
+        </div>
+
+        <h2>
+          From Complex Challenges
+          <span> To Practical Direction.</span>
+        </h2>
+      </div>
+
+      <p>
+        Every organization has different priorities. Our approach starts
+        by understanding yours, then builds a practical path from
+        assessment to improvement.
+      </p>
+    </div>
+
+    <div className="consultancy-steps">
+      <div className="consultancy-steps-track">
+        <span />
+      </div>
+
+      {engagementSteps.map((step, index) => (
+        <article
+          className="consultancy-step"
+          key={step.number}
+        >
+          <div className="consultancy-step-marker">
+            <span>{step.number}</span>
+          </div>
+
+          <div className="consultancy-step-card">
+            <div className="consultancy-step-card-top">
+              <span>STAGE {step.number}</span>
+              <div className="consultancy-step-icon">
+                {index === 0 && (
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="10.5" cy="10.5" r="6.5" />
+                    <path d="m15.5 15.5 5 5M8 10.5h5M10.5 8v5" />
+                  </svg>
+                )}
+                {index === 1 && (
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3 20 6v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-3Z" />
+                    <path d="m8.5 12 2.3 2.3 4.7-5" />
+                  </svg>
+                )}
+                {index === 2 && (
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 19h16M6 16l4-5 3 2 5-7" />
+                    <path d="M14 6h4v4" />
+                    <circle cx="6" cy="16" r="1" />
+                  </svg>
+                )}
+                {index === 3 && (
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 12.5 9 17l11-11" />
+                    <circle cx="12" cy="12" r="9" />
+                  </svg>
+                )}
               </div>
-              <h2>
-                From Complex Challenges
-                <span> To Practical Direction.</span>
-              </h2>
             </div>
-            <p>
-              Every organization has different priorities. Our approach starts
-              by understanding yours, then builds a practical path from
-              assessment to improvement.
-            </p>
-          </div>
 
-          <div className="consultancy-steps">
-            {engagementSteps.map((step) => (
-              <article className="consultancy-step" key={step.number}>
-                <div className="consultancy-step-top">
-                  <span>{step.number}</span>
-                  <i />
-                </div>
-                <h3>{step.title}</h3>
-                <p>{step.description}</p>
-              </article>
-            ))}
-          </div>
+            <h3>{step.title}</h3>
 
-          <div className="consultancy-approach-footer">
-            <span>ONE CONNECTED APPROACH</span>
-            <strong>Understand. Assess. Strategize. Improve.</strong>
-          </div>
-        </div>
-      </section>
+            <p>{step.description}</p>
 
-      {/* BUSINESS OUTCOMES */}
-      <section className="consultancy-outcomes">
-        <div className="consultancy-container">
-          <div className="consultancy-outcomes-intro">
-            <div className="consultancy-eyebrow">
-              <span />
-              THE VALUE OF THE RIGHT ADVICE
+            <div className="consultancy-step-card-bottom">
+              <span>PAKNS / ADVISORY</span>
+              <span className="consultancy-step-arrow">↗</span>
             </div>
-            <h2>
-              More Than Recommendations.
-              <span> Meaningful Business Progress.</span>
-            </h2>
-            <p>
-              Good consultancy connects expertise with action. Our goal is to
-              help your organization build stronger foundations, make better
-              decisions and move forward with greater confidence.
-            </p>
-            <Link to="/contact" className="consultancy-text-link">
-              Discuss Your Requirements <span>↗</span>
-            </Link>
           </div>
+        </article>
+      ))}
+    </div>
 
-          <div className="consultancy-outcome-grid">
-            {outcomes.map((item) => (
-              <article className="consultancy-outcome-card" key={item.number}>
-                <span>{item.number}</span>
-                <div>
-                  <h3>{item.title}</h3>
-                  <p>{item.description}</p>
-                </div>
-                <i>↗</i>
-              </article>
-            ))}
-          </div>
+    <div className="consultancy-approach-footer">
+      <div className="consultancy-approach-footer-label">
+        <span>OUR COMMITMENT</span>
+        <strong>One connected approach.</strong>
+      </div>
+
+      <div className="consultancy-approach-footer-process">
+        <span>Understand</span>
+        <i>→</i>
+        <span>Assess</span>
+        <i>→</i>
+        <span>Strategize</span>
+        <i>→</i>
+        <span>Improve</span>
+      </div>
+
+      <div className="consultancy-approach-footer-mark">
+        PAKNS
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+      
+<section className="consultancy-outcomes">
+  <div className="consultancy-outcomes-decoration" />
+
+  <div className="consultancy-container">
+    <div className="consultancy-outcomes-layout">
+
+      <div className="consultancy-outcomes-intro">
+        <div className="consultancy-eyebrow">
+          <span />
+          THE VALUE OF THE RIGHT ADVICE
         </div>
-      </section>
+
+        <h2>
+          More Than Recommendations.
+          <span>Meaningful Business Progress.</span>
+        </h2>
+
+        <p>
+          Good consultancy connects expertise with action. Our goal is to
+          help your organization build stronger foundations, make better
+          decisions and move forward with greater confidence.
+        </p>
+
+        <Link to="/contact" className="consultancy-text-link">
+          Discuss Your Requirements <span>↗</span>
+        </Link>
+
+        <div className="consultancy-outcomes-note">
+          <span className="consultancy-outcomes-note-line" />
+          <span>STRATEGY THAT LEADS TO ACTION</span>
+        </div>
+      </div>
+
+      <div className="consultancy-outcome-grid">
+        {outcomes.map((item) => (
+          <article
+            className="consultancy-outcome-card"
+            key={item.number}
+            style={{ "--outcome-image": `url("${item.image}")` }}
+          >
+            <div className="consultancy-outcome-image" />
+
+            <div className="consultancy-outcome-card-top">
+              <span>{item.number}</span>
+              <i>↗</i>
+            </div>
+
+            <div className="consultancy-outcome-card-content">
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+
+    </div>
+  </div>
+</section>
+
 
       {/* WHY PAKNS */}
-      <section className="consultancy-why">
+      {/* <section className="consultancy-why">
         <div className="consultancy-container consultancy-why-layout">
           <div className="consultancy-why-heading">
             <div className="consultancy-eyebrow consultancy-eyebrow-light">
@@ -547,7 +648,7 @@ function Consultancy() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* FINAL CTA */}
       <HomeCTA

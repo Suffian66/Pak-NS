@@ -211,48 +211,59 @@ function InfrastructureVisual() {
 function ITInfrastructure() {
   return (
     <div className="it-infrastructure-page">
-      {/* HERO */}
-      <section className="infra-hero">
-        <div className="infra-hero-grid" />
-        <div className="infra-hero-container">
-          <div className="infra-hero-copy">
-            <span className="infra-eyebrow">
-              <span /> IT INFRASTRUCTURE SERVICES
-            </span>
+      
+{/* HERO */}
+<section className="infra-hero">
+  <div className="infra-hero-background" />
+  <div className="infra-hero-overlay" />
+  <div className="infra-hero-grid" />
 
-            <h1>
-              The Technology Foundation
-              <span> Behind Your Business.</span>
-            </h1>
+  <div className="infra-hero-container">
+    <div className="infra-hero-copy">
+      <span className="infra-eyebrow">
+        <span /> IT INFRASTRUCTURE SERVICES
+      </span>
 
-            <p>
-              From servers and networks to cloud environments and disaster
-              recovery, PAKNS helps organizations build, manage and strengthen
-              the infrastructure that keeps business moving.
-            </p>
+      <h1>
+        The Technology Foundation
+        <span> Behind Your Business.</span>
+      </h1>
 
-            <div className="infra-hero-actions">
-              <a href="#infra-services" className="infra-btn-primary">
-                Explore Infrastructure Services
-                <InfrastructureIcon type="arrow" />
-              </a>
-              <Link to="/contact" className="infra-btn-secondary">
-                Talk to Our Team
-              </Link>
-            </div>
+      <p>
+        From servers and networks to cloud environments and disaster
+        recovery, PAKNS helps organizations build, manage and strengthen
+        the infrastructure that keeps business moving.
+      </p>
 
-            <div className="infra-hero-proof">
-              <span>INFRASTRUCTURE</span>
-              <i />
-              <span>SECURITY</span>
-              <i />
-              <span>CONTINUITY</span>
-            </div>
-          </div>
+      <div className="infra-hero-actions">
+        <a href="#infra-services" className="infra-btn-primary">
+          Explore Services
+          <InfrastructureIcon type="arrow" />
+        </a>
 
-          <InfrastructureVisual />
-        </div>
-      </section>
+        <Link to="/contact" className="infra-btn-secondary">
+          Talk to Our Team
+        </Link>
+      </div>
+
+      <div className="infra-hero-proof">
+        <span>INFRASTRUCTURE</span>
+        <i />
+        <span>SECURITY</span>
+        <i />
+        <span>CONTINUITY</span>
+      </div>
+    </div>
+  </div>
+
+  <div className="infra-hero-bottom">
+    <div className="infra-hero-container">
+      <span>PAKNS / IT INFRASTRUCTURE</span>
+      <span>RELIABLE TECHNOLOGY. RESILIENT OPERATIONS.</span>
+    </div>
+  </div>
+</section>
+
 
       {/* INTRO */}
       <section className="infra-intro">
