@@ -15,11 +15,6 @@ import './Styles/Business.css'
 import './Styles/Infrastructure.css'
 import './Styles/Training.css'
 
-import {
-  BrowserRouter,
-  Routes,
-  Route
-} from 'react-router-dom'
 
 import Home from './Pages/Home'
 import About from './Pages/About'
@@ -29,6 +24,7 @@ import Consultancy from './Pages/Services/Consultancy'
 import BusinessApplications from './Pages/Services/Business'
 import ITInfrastructure from './Pages/Services/Infrastructure'
 import ProfessionalTraining from './Pages/Services/Training'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 function App() {
   return (

@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
 import HomeCTA from "../../components/Home/CTA";
 
 const courseAreas = [

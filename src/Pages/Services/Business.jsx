@@ -327,97 +327,155 @@ function ProductDashboard({ type }) {
 function BusinessApplications() {
   return (
     <div className="business-applications-page">
-      
-{/* HERO */}
-<section className="ba-hero">
-  <div className="ba-hero-background" />
-  <div className="ba-hero-overlay" />
-  <div className="ba-hero-grid" />
 
-  <div className="ba-container ba-hero-layout">
-    <div className="ba-hero-content">
-      <div className="ba-eyebrow ba-eyebrow-light">
-        <span />
-        BUSINESS APPLICATION SOLUTIONS
-      </div>
+      {/* HERO */}
+      <section className="ba-hero">
+        <div className="ba-hero-background" />
+        <div className="ba-hero-overlay" />
+        <div className="ba-hero-grid" />
 
-      <h1>
-        Smarter Applications.
-        <span> Better-Connected Businesses.</span>
-      </h1>
+        <div className="ba-container ba-hero-layout">
+          <div className="ba-hero-content">
+            <div className="ba-eyebrow ba-eyebrow-light">
+              <span />
+              BUSINESS APPLICATION SOLUTIONS
+            </div>
 
-      <p>
-        Turn everyday business processes into connected, manageable
-        workflows. PAKNS delivers business application solutions,
-        custom .NET development and ERP services designed around the
-        way your organization works.
-      </p>
+            <h1>
+              Smarter Applications.
+              <span> Better-Connected Businesses.</span>
+            </h1>
 
-      <div className="ba-hero-actions">
-        <a href="#our-solutions" className="ba-button-primary">
-          Explore Our Solutions <span>↗</span>
-        </a>
+            <p>
+              Turn everyday business processes into connected, manageable
+              workflows. PAKNS delivers business application solutions,
+              custom .NET development and ERP services designed around the
+              way your organization works.
+            </p>
 
-        <Link to="/contact" className="ba-button-outline">
-          Discuss Your Requirements
-        </Link>
-      </div>
+            <div className="ba-hero-actions">
+              <a href="#our-solutions" className="ba-button-primary">
+                Explore Our Solutions <span>↗</span>
+              </a>
 
-      <div className="ba-hero-trust">
-        <span>APPLICATION DEVELOPMENT</span>
-        <i />
-        <span>BUSINESS AUTOMATION</span>
-        <i />
-        <span>ERP SOLUTIONS</span>
-      </div>
-    </div>
-  </div>
+              <Link to="/contact" className="ba-button-outline">
+                Discuss Your Requirements
+              </Link>
+            </div>
 
-  <div className="ba-hero-bottom">
-    <div className="ba-container">
-      <span>PAKNS / BUSINESS APPLICATIONS</span>
-      <span>SOFTWARE THAT SUPPORTS YOUR BUSINESS</span>
-    </div>
-  </div>
-</section>
+            <div className="ba-hero-trust">
+              <span>APPLICATION DEVELOPMENT</span>
+              <i />
+              <span>BUSINESS AUTOMATION</span>
+              <i />
+              <span>ERP SOLUTIONS</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="ba-hero-bottom">
+          <div className="ba-container">
+            <span>PAKNS / BUSINESS APPLICATIONS</span>
+            <span>SOFTWARE THAT SUPPORTS YOUR BUSINESS</span>
+          </div>
+        </div>
+      </section>
+
 
 
       {/* INTRO */}
       <section className="ba-intro">
-        <div className="ba-container ba-intro-layout">
-          <div>
-            <div className="ba-eyebrow">
-              <span />
-              APPLICATIONS BUILT AROUND YOUR BUSINESS
+        <div className="ba-intro-decoration" />
+
+        <div className="ba-container">
+          <div className="ba-intro-layout">
+
+            {/* LEFT: EDITORIAL HEADING */}
+            <div className="ba-intro-heading">
+              <div className="ba-eyebrow">
+                <span />
+                APPLICATIONS BUILT AROUND YOUR BUSINESS
+              </div>
+
+              <div className="ba-intro-heading-meta">
+                <span>01 / BUSINESS APPLICATIONS</span>
+                <span className="ba-intro-meta-line" />
+              </div>
+
+              <h2>
+                Bring Your Business Processes
+                <span> Together in One Place.</span>
+              </h2>
+
+              <div className="ba-intro-heading-bottom">
+                <span className="ba-intro-heading-mark" />
+                <span>CONNECTED SYSTEMS. SMARTER OPERATIONS.</span>
+              </div>
             </div>
-            <h2>
-              Bring Your Business Processes
-              <span> Together in One Place.</span>
-            </h2>
+
+            {/* RIGHT: INTRODUCTION COPY */}
+            <div className="ba-intro-copy">
+
+              <div className="ba-intro-lead-wrap">
+                <span className="ba-intro-quote">“</span>
+                <p className="ba-intro-lead">
+                  The right business application does more than store information.
+                  It helps your people work smarter, your processes run more
+                  smoothly and your management gain better visibility.
+                </p>
+              </div>
+
+              <p>
+                Pakistan Network Solutions (PAKNS) provides business application
+                services to support organizations in their digital
+                transformation journey. Our expertise includes Microsoft
+                .NET-based application development, customization and
+                integration, enterprise applications, legacy-system
+                modernization and ERP implementation.
+              </p>
+
+              <p>
+                We also provide ongoing application support to help organizations
+                streamline operations, improve efficiency and gain better
+                visibility into their business processes.
+              </p>
+
+            </div>
           </div>
 
-          <div className="ba-intro-copy">
-            <p className="ba-intro-lead">
-              The right business application does more than store information.
-              It helps your people work smarter, your processes run more
-              smoothly and your management gain better visibility.
-            </p>
-            <p>
-              Pakistan Network Solutions (PAKNS) provides business application
-              services to support organizations in their digital
-              transformation journey. Our expertise includes Microsoft
-              .NET-based application development, customization and
-              integration, enterprise applications, legacy-system
-              modernization and ERP implementation.
-            </p>
-            <p>
-              We also provide ongoing application support to help organizations
-              streamline operations, improve efficiency and gain better
-              visibility into their business processes.
-            </p>
+          {/* CAPABILITIES STRIP */}
+          <div className="ba-intro-capabilities">
+            <div className="ba-intro-capability">
+              <span>01</span>
+              <div>
+                <strong>Application Development</strong>
+                <small>Solutions built around your workflows</small>
+              </div>
+              <i>↗</i>
+            </div>
+
+            <div className="ba-intro-capability">
+              <span>02</span>
+              <div>
+                <strong>System Integration</strong>
+                <small>Connected business operations</small>
+              </div>
+              <i>↗</i>
+            </div>
+
+            <div className="ba-intro-capability">
+              <span>03</span>
+              <div>
+                <strong>Modernization & ERP</strong>
+                <small>Technology that evolves with you</small>
+              </div>
+              <i>↗</i>
+            </div>
           </div>
+
         </div>
       </section>
+
 
       {/* SOLUTIONS INTRO */}
       <section className="ba-solutions" id="our-solutions">
@@ -442,7 +500,7 @@ function BusinessApplications() {
 
           {/* AUTOMOBILE MANAGEMENT SYSTEM */}
           <article className="ba-product ba-product-automobile">
-            <div className="ba-product-visual">
+            {/* <div className="ba-product-visual">
               <div className="ba-product-visual-top">
                 <span>01 / BUSINESS APPLICATION</span>
                 <span>AMS</span>
@@ -451,7 +509,34 @@ function BusinessApplications() {
               <div className="ba-product-visual-bottom">
                 AUTOMOBILE MANAGEMENT SYSTEM
               </div>
+            </div> */}
+
+            <div
+              className="ba-product-visual ba-product-visual-ams"
+              style={{ "--ba-product-photo": "url('/images/ams-solution.jfif')" }}
+            >
+              <div className="ba-product-photo" />
+              <div className="ba-product-photo-overlay" />
+
+              <div className="ba-product-visual-top">
+                <span>01 / BUSINESS APPLICATION</span>
+                <span>AMS</span>
+              </div>
+
+              <div className="ba-product-visual-caption">
+                <span>DEALERSHIP OPERATIONS</span>
+                <strong>Every Detail. One Connected Platform.</strong>
+              </div>
+
+              <div className="ba-product-dashboard-wrap">
+                <ProductDashboard type="automobile" />
+              </div>
+
+              <div className="ba-product-visual-bottom">
+                AUTOMOBILE MANAGEMENT SYSTEM
+              </div>
             </div>
+
 
             <div className="ba-product-content">
               <div className="ba-product-tag">
@@ -562,7 +647,7 @@ function BusinessApplications() {
               </Link>
             </div>
 
-            <div className="ba-product-visual ba-product-visual-inventory">
+            {/* <div className="ba-product-visual ba-product-visual-inventory">
               <div className="ba-product-visual-top">
                 <span>02 / BUSINESS APPLICATION</span>
                 <span>IMS</span>
@@ -571,49 +656,186 @@ function BusinessApplications() {
               <div className="ba-product-visual-bottom">
                 INVENTORY MANAGEMENT SYSTEM
               </div>
+            </div> */}
+
+            <div
+              className="ba-product-visual ba-product-visual-inventory"
+              style={{ "--ba-product-photo": "url('/images/ims-solution.webp')" }}
+            >
+              <div className="ba-product-photo" />
+              <div className="ba-product-photo-overlay" />
+
+              <div className="ba-product-visual-top">
+                <span>02 / BUSINESS APPLICATION</span>
+                <span>IMS</span>
+              </div>
+
+              <div className="ba-product-visual-caption">
+                <span>INVENTORY & OPERATIONS</span>
+                <strong>Complete Visibility. Better Control.</strong>
+              </div>
+
+              <div className="ba-product-dashboard-wrap">
+                <ProductDashboard type="inventory" />
+              </div>
+
+              <div className="ba-product-visual-bottom">
+                INVENTORY MANAGEMENT SYSTEM
+              </div>
             </div>
+
           </article>
         </div>
       </section>
 
-      {/* DEVELOPMENT CAPABILITIES */}
+
       <section className="ba-capabilities">
+        <div className="ba-capabilities-photo" />
+        <div className="ba-capabilities-bg-grid" />
+        <div className="ba-capabilities-glow" />
+
         <div className="ba-container">
+
+          {/* SECTION HEADING */}
           <div className="ba-capabilities-heading">
-            <div>
+            <div className="ba-capabilities-heading-main">
               <div className="ba-eyebrow ba-eyebrow-light">
                 <span />
                 BEYOND READY-MADE SOFTWARE
               </div>
+
+              <div className="ba-capabilities-heading-meta">
+                <span>03 / OUR CAPABILITIES</span>
+                <span />
+                <span>BUILT AROUND YOUR BUSINESS</span>
+              </div>
+
               <h2>
                 Applications That Adapt
                 <span> to the Way You Work.</span>
               </h2>
+
+              <div className="ba-capabilities-heading-bottom">
+                <span />
+                <strong>FLEXIBLE TECHNOLOGY. CONNECTED OPERATIONS.</strong>
+              </div>
             </div>
-            <p>
-              Every organization has its own processes and technology
-              requirements. Our application services help you build, adapt
-              and connect systems around your operational needs.
-            </p>
+
+            <div className="ba-capabilities-heading-copy">
+              <div className="ba-capabilities-copy-mark">01</div>
+              <p>
+                Every organization has its own processes and technology
+                requirements. Our application services help you build, adapt
+                and connect systems around your operational needs.
+              </p>
+              <p>
+                From developing new applications to modernizing existing
+                platforms, we focus on solutions that support the way your
+                business actually works.
+              </p>
+            </div>
           </div>
 
-          <div className="ba-capability-grid">
-            {platformCapabilities.map((item) => (
-              <article className="ba-capability-card" key={item.number}>
-                <div className="ba-capability-top">
-                  <span>{item.number}</span>
-                  <div>
+          {/* CAPABILITY SHOWCASE */}
+          <div className="ba-capabilities-showcase">
+
+            <div className="ba-capabilities-visual">
+              <div className="ba-capabilities-visual-orbit orbit-one" />
+              <div className="ba-capabilities-visual-orbit orbit-two" />
+
+              <div className="ba-capabilities-visual-label">
+                <span className="ba-capabilities-live-dot" />
+                CONNECTED BUSINESS ENVIRONMENT
+              </div>
+
+              <div className="ba-capabilities-core">
+                <div className="ba-capabilities-core-inner">
+                  <svg viewBox="0 0 100 100" fill="none">
+                    <rect x="17" y="18" width="66" height="64" rx="10"
+                      stroke="currentColor" strokeWidth="2.5" />
+                    <path d="M17 36H83" stroke="currentColor" strokeWidth="2.5" />
+                    <circle cx="28" cy="27" r="2" fill="currentColor" />
+                    <circle cx="36" cy="27" r="2" fill="currentColor" />
+                    <path d="M34 51H66M34 62H58M34 72H50"
+                      stroke="currentColor" strokeWidth="3"
+                      strokeLinecap="round" />
+                  </svg>
+                </div>
+                <strong>BUSINESS</strong>
+                <strong>APPLICATIONS</strong>
+              </div>
+
+              <div className="ba-capabilities-node node-development">
+                <span>01</span>
+                <ApplicationIcon type={platformCapabilities[0]?.icon} />
+                <small>DEVELOP</small>
+              </div>
+
+              <div className="ba-capabilities-node node-integration">
+                <span>02</span>
+                <ApplicationIcon type={platformCapabilities[1]?.icon} />
+                <small>INTEGRATE</small>
+              </div>
+
+              <div className="ba-capabilities-node node-modernization">
+                <span>03</span>
+                <ApplicationIcon type={platformCapabilities[2]?.icon} />
+                <small>MODERNIZE</small>
+              </div>
+
+              <div className="ba-capabilities-node node-support">
+                <span>04</span>
+                <ApplicationIcon type={platformCapabilities[3]?.icon} />
+                <small>SUPPORT</small>
+              </div>
+
+              <div className="ba-capabilities-visual-footer">
+                <span>ONE PLATFORM</span>
+                <i />
+                <span>CONNECTED PROCESSES</span>
+                <i />
+                <span>BETTER CONTROL</span>
+              </div>
+            </div>
+
+            {/* CAPABILITY LIST */}
+            <div className="ba-capability-list">
+              {platformCapabilities.map((item) => (
+                <article className="ba-capability-item" key={item.number}>
+                  <div className="ba-capability-number">
+                    {item.number}
+                  </div>
+
+                  <div className="ba-capability-icon">
                     <ApplicationIcon type={item.icon} />
                   </div>
-                </div>
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
-                <span className="ba-capability-line" />
-              </article>
-            ))}
+
+                  <div className="ba-capability-info">
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </div>
+
+                  <div className="ba-capability-arrow">↗</div>
+                </article>
+              ))}
+            </div>
+
           </div>
+
+          {/* BOTTOM STATEMENT */}
+          <div className="ba-capabilities-footer">
+            <div>
+              <span className="ba-capabilities-footer-line" />
+              <span>THE RIGHT TECHNOLOGY SHOULD FIT YOUR BUSINESS</span>
+            </div>
+            <strong>
+              Your Processes. Your Requirements. <span>One Smarter Approach.</span>
+            </strong>
+          </div>
+
         </div>
       </section>
+
 
       {/* BUSINESS VALUE */}
       <section className="ba-benefits">
@@ -653,7 +875,7 @@ function BusinessApplications() {
       </section>
 
       {/* WHY PAKNS */}
-      <section className="ba-why">
+      {/* <section className="ba-why">
         <div className="ba-container ba-why-layout">
           <div>
             <div className="ba-eyebrow ba-eyebrow-light">
@@ -714,7 +936,7 @@ function BusinessApplications() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* CTA */}
       <HomeCTA

@@ -128,11 +128,11 @@ export default function Footer() {
             </p>
 
 
-            <p className="footer-brand-description">
+            {/* <p className="footer-brand-description">
               Empowering organizations through strategic IT advisory,
               secure technology solutions, business continuity and
               professional development.
-            </p>
+            </p> */}
 
             <div className="footer-socials">
               {socialLinks.map((social) => (
