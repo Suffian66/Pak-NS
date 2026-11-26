@@ -13,7 +13,7 @@ const TopBar = () => {
               <span>✉</span> info@pakns.com
             </a>
             <span className="topbar-divider" />
-            <a href="#contact">Connect with our team <span>↗</span></a>
+            <a href="/contact">Connect with our team <span>↗</span></a>
           </div>
         </div>
       </div>

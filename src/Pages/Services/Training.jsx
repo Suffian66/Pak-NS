@@ -493,282 +493,831 @@ function ProfessionalTraining() {
 </section>
 
 
-      {/* INTRO */}
-      <section className="training-intro">
-        <div className="training-container training-intro-layout">
+      
+{/* INTRO */}
+<section className="training-intro">
+
+<div className="training-intro-bg-pattern" />
+<div className="training-intro-glow" />
+
+<div className="training-container training-intro-layout">
+
+  {/* LEFT: HEADLINE */}
+  <div className="training-intro-heading">
+
+    <div className="training-intro-kicker">
+      <span className="training-kicker-dot" />
+      YOUR NEXT PROFESSIONAL STEP
+    </div>
+
+    <span className="training-intro-index">
+      LEARN. DEVELOP. LEAD.
+    </span>
+
+    <h2>
+      Turn Knowledge
+      <span> Into Professional</span>
+      <strong>Advantage.</strong>
+    </h2>
+
+    <div className="training-intro-heading-bottom">
+      <span />
+      <span>BUILD EXPERTISE THAT MOVES YOU FORWARD</span>
+    </div>
+
+  </div>
+
+  {/* RIGHT: IMAGE AND INTRODUCTION */}
+  <div className="training-intro-visual">
+
+    <div className="training-intro-photo" />
+    <div className="training-intro-photo-overlay" />
+
+    <div className="training-intro-photo-top">
+      <span>PROFESSIONAL DEVELOPMENT</span>
+      <span>01 / LEARNING</span>
+    </div>
+
+    <div className="training-intro-copy">
+
+      <span className="training-intro-copy-label">
+        KNOWLEDGE IS YOUR ADVANTAGE
+      </span>
+
+      <p className="training-intro-lead">
+        In a rapidly changing business and technology environment,
+        professional knowledge is a valuable asset.
+      </p>
+
+      <p>
+        The right training helps individuals strengthen their expertise
+        and enables organizations to build capable, confident teams.
+      </p>
+
+      <p>
+        Through its authorized PECB training partnership, Pakistan
+        Network Solutions connects professionals and organizations with
+        learning pathways across internationally recognized standards
+        and emerging professional disciplines.
+      </p>
+
+      <a href="#training-catalogue" className="training-inline-link">
+        Explore the learning pathways
+        <TrainingIcon type="arrow" />
+      </a>
+
+    </div>
+
+    {/* PECB PARTNERSHIP LABEL */}
+    <div className="training-intro-partner">
+      <div className="training-intro-partner-mark">
+        <img src="/images/PECB.png" alt="PECB" />
+      </div>
+      <div>
+        <span>TRAINING PARTNERSHIP</span>
+        <strong>Internationally Recognized Learning</strong>
+      </div>
+      <span className="training-partner-arrow">↗</span>
+    </div>
+
+  </div>
+
+  {/* BACKGROUND WATERMARK */}
+  <span className="training-intro-watermark">PAKNS</span>
+
+</div>
+
+</section>
+
+
+      
+{/* WHO IS IT FOR */}
+{/* <section className="training-audience">
+  <div className="training-container">
+
+    <div className="training-audience-heading">
+      <div className="training-audience-eyebrow">
+        <span />
+        TRAINING THAT FITS YOUR GOALS
+      </div>
+
+      <div className="training-audience-title-row">
+        <h2>
+          One Learning Journey.
+          <span>Different Ambitions.</span>
+        </h2>
+
+        <p>
+          Whether you're advancing your own career or developing
+          your team's capabilities, the right knowledge creates
+          opportunities for progress.
+        </p>
+      </div>
+    </div>
+
+    <div className="training-audience-grid">
+
+      <article className="training-audience-card audience-individual">
+
+        <div className="audience-card-top">
+          <span className="audience-index">01 / INDIVIDUAL GROWTH</span>
+          <span className="audience-card-icon">
+            <TrainingIcon type="certificate" />
+          </span>
+        </div>
+
+        <div className="audience-card-content">
+          <span className="audience-card-label">
+            FOR INDIVIDUAL PROFESSIONALS
+          </span>
+
+          <h3>
+            Invest in Your
+            <strong> Professional Growth.</strong>
+          </h3>
+
+          <p>
+            Develop specialist knowledge, strengthen your professional
+            profile and explore certification pathways aligned with
+            your career ambitions.
+          </p>
+
+          <ul>
+            <li>
+              <TrainingIcon type="check" />
+              Build subject-matter expertise
+            </li>
+            <li>
+              <TrainingIcon type="check" />
+              Explore internationally recognized standards
+            </li>
+            <li>
+              <TrainingIcon type="check" />
+              Choose a learning format that suits you
+            </li>
+          </ul>
+
+          <a href="#training-catalogue">
+            Find your training pathway
+            <span><TrainingIcon type="arrow" /></span>
+          </a>
+        </div>
+
+        <div className="audience-individual-watermark">01</div>
+
+        <div className="audience-individual-orbit orbit-one" />
+        <div className="audience-individual-orbit orbit-two" />
+
+      </article>
+
+
+      <article className="training-audience-card audience-corporate">
+
+        <div className="audience-card-top">
+          <span className="audience-index">02 / ORGANIZATIONAL GROWTH</span>
+          <span className="audience-card-icon">
+            <TrainingIcon type="governance" />
+          </span>
+        </div>
+
+        <div className="audience-card-content">
+          <span className="audience-card-label">
+            FOR CORPORATE TEAMS
+          </span>
+
+          <h3>
+            Build a More
+            <strong> Capable Workforce.</strong>
+          </h3>
+
+          <p>
+            Strengthen organizational knowledge with training aligned
+            to your team's responsibilities, business priorities and
+            professional development goals.
+          </p>
+
+          <ul>
+            <li>
+              <TrainingIcon type="check" />
+              Develop team capabilities
+            </li>
+            <li>
+              <TrainingIcon type="check" />
+              Support governance and compliance awareness
+            </li>
+            <li>
+              <TrainingIcon type="check" />
+              Discuss suitable group training arrangements
+            </li>
+          </ul>
+
+          <a href="#training-enquiry">
+            Discuss corporate training
+            <span><TrainingIcon type="arrow" /></span>
+          </a>
+        </div>
+
+        <div className="audience-corporate-decoration">
+          <span />
+          <span />
+          <span />
+          <span />
+        </div>
+
+        <div className="audience-corporate-watermark">02</div>
+
+      </article>
+
+    </div>
+  </div>
+</section> */}
+
+
+      
+{/* CATALOGUE */}
+<section className="training-catalogue" id="training-catalogue">
+  <div className="training-container">
+
+    {/* SECTION HEADING */}
+    <div className="training-catalogue-heading">
+
+      <div className="training-catalogue-heading-main">
+        <div className="training-catalogue-eyebrow">
+          <span className="training-catalogue-eyebrow-line" />
+          THE LEARNING DIRECTORY
+          <span className="training-catalogue-eyebrow-number">03 / EXPLORE</span>
+        </div>
+
+        <h2>
+          Find Your
+          <span> Professional Learning Path.</span>
+        </h2>
+      </div>
+
+      <div className="training-catalogue-heading-side">
+        <span className="training-catalogue-side-label">
+          KNOWLEDGE. SKILLS. PROGRESS.
+        </span>
+        <p>
+          Explore key PECB training disciplines and example courses.
+          Select a subject area to discover topics and programs relevant
+          to your professional interests.
+        </p>
+        <div className="training-catalogue-heading-rule">
+          <span />
+        </div>
+      </div>
+
+    </div>
+
+
+    {/* CATALOGUE EXPLORER */}
+    <div className="training-catalogue-shell">
+
+      {/* LEFT: SUBJECT NAVIGATION */}
+      <aside className="training-area-sidebar">
+
+        <div className="training-area-sidebar-heading">
+          <span>01</span>
           <div>
-            <span className="training-section-kicker">YOUR NEXT PROFESSIONAL STEP</span>
-            <h2>
-              Turn Knowledge Into
-              <span> Professional Advantage.</span>
-            </h2>
-          </div>
-          <div className="training-intro-copy">
-            <p>
-              In a rapidly changing business and technology environment,
-              professional knowledge is a valuable asset. The right training
-              helps individuals strengthen their expertise and enables
-              organizations to build capable, confident teams.
-            </p>
-            <p>
-              Through its authorized PECB training partnership, Pakistan
-              Network Solutions connects professionals and organizations with
-              learning pathways across internationally recognized standards
-              and emerging professional disciplines.
-            </p>
-            <a href="#training-catalogue" className="training-inline-link">
-              Explore the learning pathways <TrainingIcon type="arrow" />
-            </a>
+            <strong>Explore Subjects</strong>
+            <small>SELECT A LEARNING AREA</small>
           </div>
         </div>
-      </section>
 
-      {/* WHO IS IT FOR */}
-      <section className="training-audience">
-        <div className="training-container">
-          <div className="training-audience-heading">
-            <span className="training-section-kicker">TRAINING THAT FITS YOUR GOALS</span>
-            <h2>For Individuals. For Organizations.</h2>
-          </div>
-          <div className="training-audience-grid">
-            <article className="training-audience-card audience-individual">
-              <div className="training-audience-icon"><TrainingIcon type="certificate" /></div>
-              <span>FOR INDIVIDUAL PROFESSIONALS</span>
-              <h3>Invest in Your Professional Growth.</h3>
-              <p>
-                Develop specialist knowledge, strengthen your professional
-                profile and explore certification pathways aligned with your
-                career ambitions.
-              </p>
-              <ul>
-                <li><TrainingIcon type="check" /> Build subject-matter expertise</li>
-                <li><TrainingIcon type="check" /> Explore internationally recognized standards</li>
-                <li><TrainingIcon type="check" /> Choose a learning format that suits you</li>
-              </ul>
-              <a href="#training-catalogue">Find your training pathway <TrainingIcon type="arrow" /></a>
-            </article>
+        <div
+          className="training-area-tabs"
+          role="tablist"
+          aria-label="Training subject areas"
+        >
+          {courseAreas.map((area) => {
+            const isActive = activeArea === area.id;
 
-            <article className="training-audience-card audience-corporate">
-              <div className="training-audience-icon"><TrainingIcon type="governance" /></div>
-              <span>FOR CORPORATE TEAMS</span>
-              <h3>Build a More Capable Workforce.</h3>
-              <p>
-                Strengthen organizational knowledge with training aligned to
-                your team's responsibilities, business priorities and
-                professional development goals.
-              </p>
-              <ul>
-                <li><TrainingIcon type="check" /> Develop team capabilities</li>
-                <li><TrainingIcon type="check" /> Support governance and compliance awareness</li>
-                <li><TrainingIcon type="check" /> Discuss suitable group training arrangements</li>
-              </ul>
-              <a href="#training-enquiry">Discuss corporate training <TrainingIcon type="arrow" /></a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      {/* CATALOGUE */}
-      <section className="training-catalogue" id="training-catalogue">
-        <div className="training-container">
-          <div className="training-catalogue-heading">
-            <div>
-              <span className="training-section-kicker">EXPLORE THE SUBJECT AREAS</span>
-              <h2>
-                Find Your
-                <span> Professional Learning Path.</span>
-              </h2>
-            </div>
-            <p>
-              Explore key PECB training disciplines and example courses.
-              Select a subject area to discover the topics and programs
-              relevant to your professional interests.
-            </p>
-          </div>
-
-          <div className="training-catalogue-layout">
-            <div className="training-area-tabs" role="tablist" aria-label="Training subject areas">
-              {courseAreas.map((area) => (
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={activeArea === area.id}
-                  className={activeArea === area.id ? "active" : ""}
-                  key={area.id}
-                  onClick={() => {
-                    setActiveArea(area.id);
-                    setExpandedCourse(null);
-                  }}
-                >
-                  <span>{area.number}</span>
-                  {area.label}
-                  <TrainingIcon type="arrow" />
-                </button>
-              ))}
-            </div>
-
-            <div className="training-area-content" role="tabpanel">
-              <div className="training-area-content-top">
-                <span>TRAINING AREA / {selectedArea.number}</span>
-                <span>{selectedArea.courses.length} EXAMPLE COURSES</span>
-              </div>
-              <h3>{selectedArea.title}</h3>
-              <p className="training-area-description">{selectedArea.description}</p>
-
-              <div className="training-course-list">
-                {selectedArea.courses.map((course, index) => {
-                  const isOpen = expandedCourse === course.name;
-                  return (
-                    <article className={`training-course-item ${isOpen ? "is-open" : ""}`} key={course.name}>
-                      <button
-                        type="button"
-                        className="training-course-trigger"
-                        aria-expanded={isOpen}
-                        onClick={() => setExpandedCourse(isOpen ? null : course.name)}
-                      >
-                        <span className="training-course-index">
-                          {String(index + 1).padStart(2, "0")}
-                        </span>
-                        <span className="training-course-name">{course.name}</span>
-                        <span className="training-course-toggle">{isOpen ? "−" : "+"}</span>
-                      </button>
-                      {isOpen && (
-                        <div className="training-course-details">
-                          <p>{course.detail}</p>
-                          <div className="training-course-tags">
-                            {course.tags.map((tag) => <span key={tag}>{tag}</span>)}
-                          </div>
-                          <button
-                            type="button"
-                            className="training-course-enquire"
-                            onClick={() => chooseCourse(course.name, selectedArea.label)}
-                          >
-                            Enquire about this course <TrainingIcon type="arrow" />
-                          </button>
-                        </div>
-                      )}
-                    </article>
-                  );
-                })}
-              </div>
-              <p className="training-catalogue-note">
-                Course examples are based on PECB's published training catalogue.
-                Ask PAKNS to confirm current course availability, delivery options
-                and upcoming schedules.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* COURSE LEVELS */}
-      <section className="training-levels">
-        <div className="training-container">
-          <div className="training-levels-heading">
-            <span className="training-section-kicker">UNDERSTAND THE COURSE STRUCTURE</span>
-            <h2>
-              Choose the Right
-              <span> Level of Expertise.</span>
-            </h2>
-            <p>
-              Different training pathways are designed for different learning
-              objectives. Explore the levels and typical durations listed on
-              the PAKNS training page.
-            </p>
-          </div>
-
-          <div className="training-level-tabs" role="tablist" aria-label="Course level categories">
-            {courseLevels.map((group, index) => (
+            return (
               <button
                 type="button"
                 role="tab"
-                aria-selected={activeLevel === index}
-                className={activeLevel === index ? "active" : ""}
-                key={group.title}
-                onClick={() => setActiveLevel(index)}
+                id={`training-tab-${area.id}`}
+                aria-selected={isActive}
+                aria-controls="training-area-panel"
+                className={isActive ? "active" : ""}
+                key={area.id}
+                onClick={() => {
+                  setActiveArea(area.id);
+                  setExpandedCourse(null);
+                }}
               >
-                <span>0{index + 1}</span>
-                {group.title}
+                <span className="training-area-tab-number">
+                  {area.number}
+                </span>
+
+                <span className="training-area-tab-label">
+                  {area.label}
+                </span>
+
+                <span className="training-area-tab-arrow">
+                  <TrainingIcon type="arrow" />
+                </span>
               </button>
-            ))}
-          </div>
+            );
+          })}
+        </div>
 
-          <div className="training-level-panel" role="tabpanel">
-            <div className="training-level-panel-heading">
-              <div>
-                <span>SELECTED TRAINING STRUCTURE</span>
-                <h3>{courseLevels[activeLevel].title}</h3>
-                <p>{courseLevels[activeLevel].subtitle}</p>
-              </div>
-              <div className="training-duration-mark">
-                <strong>2–5</strong>
-                <span>DAYS</span>
-              </div>
-            </div>
-
-            <div className="training-level-cards">
-              {courseLevels[activeLevel].levels.map((level, index) => (
-                <article className="training-level-card" key={level.name}>
-                  <span className="training-level-step">LEVEL 0{index + 1}</span>
-                  <div className="training-level-duration">
-                    <strong>{level.days}</strong>
-                    <span>DAYS</span>
-                  </div>
-                  <h4>{level.name}</h4>
-                  <p>{level.description}</p>
-                </article>
-              ))}
-            </div>
-            <p className="training-level-note">
-              Durations shown reflect the course structures published on the
-              existing PAKNS page. Actual duration and certification
-              requirements depend on the selected PECB course.
-            </p>
+        <div className="training-area-sidebar-footer">
+          <span className="training-sidebar-footer-mark">
+            <TrainingIcon type="certificate" />
+          </span>
+          <div>
+            <strong>Build your expertise.</strong>
+            <span>Explore a pathway that moves you forward.</span>
           </div>
         </div>
-      </section>
 
-      {/* DELIVERY FORMATS */}
-      <section className="training-delivery">
-        <div className="training-container">
-          <div className="training-delivery-heading">
-            <span className="training-section-kicker">LEARN YOUR WAY</span>
-            <h2>
-              Training Formats
-              <span> Designed Around You.</span>
-            </h2>
-            <p>
-              Choose a learning experience that fits your schedule, preferred
-              environment and learning style.
-            </p>
+      </aside>
+
+
+      {/* RIGHT: SELECTED SUBJECT */}
+      <div
+        className="training-area-content"
+        id="training-area-panel"
+        role="tabpanel"
+        aria-labelledby={`training-tab-${selectedArea.id}`}
+        key={selectedArea.id}
+      >
+
+        {/* SUBJECT HEADER */}
+        <div className="training-area-content-top">
+          <div className="training-area-breadcrumb">
+            <span>LEARNING DIRECTORY</span>
+            <span className="training-breadcrumb-divider">/</span>
+            <strong>{selectedArea.number}</strong>
           </div>
 
-          <div className="training-delivery-grid">
-            {deliveryOptions.map((option, index) => (
-              <article className="training-delivery-card" key={option.number}>
-                <div className="training-delivery-card-top">
-                  <span>{option.number}</span>
-                  <div className="training-delivery-icon">
-                    <TrainingIcon type={index === 0 ? "online" : index === 1 ? "book" : index === 2 ? "classroom" : "online"} />
+          <span className="training-area-course-count">
+            <span className="training-count-dot" />
+            {selectedArea.courses.length} EXAMPLE COURSES
+          </span>
+        </div>
+
+
+        <div className="training-area-title-block">
+          <div>
+            <span className="training-area-title-kicker">
+              EXPLORE THIS DISCIPLINE
+            </span>
+
+            <h3>{selectedArea.title}</h3>
+          </div>
+
+          <div className="training-area-title-symbol">
+            <span>{selectedArea.number}</span>
+            <div className="training-area-symbol-lines">
+              <i />
+              <i />
+              <i />
+            </div>
+          </div>
+        </div>
+
+        <p className="training-area-description">
+          {selectedArea.description}
+        </p>
+
+
+        {/* COURSE LIST */}
+        <div className="training-course-section-heading">
+          <span>COURSE EXAMPLES</span>
+          <span>SELECT A COURSE TO EXPLORE</span>
+        </div>
+
+        <div className="training-course-list">
+          {selectedArea.courses.map((course, index) => {
+            const isOpen = expandedCourse === course.name;
+
+            return (
+              <article
+                className={`training-course-item ${isOpen ? "is-open" : ""}`}
+                key={course.name}
+              >
+
+                <button
+                  type="button"
+                  className="training-course-trigger"
+                  aria-expanded={isOpen}
+                  onClick={() =>
+                    setExpandedCourse(isOpen ? null : course.name)
+                  }
+                >
+                  <span className="training-course-index">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+
+                  <span className="training-course-name">
+                    {course.name}
+                  </span>
+
+                  <span className="training-course-toggle">
+                    {isOpen ? "−" : "+"}
+                  </span>
+                </button>
+
+                {isOpen && (
+                  <div className="training-course-details">
+
+                    <p>{course.detail}</p>
+
+                    <div className="training-course-tags">
+                      {course.tags.map((tag) => (
+                        <span key={tag}>{tag}</span>
+                      ))}
+                    </div>
+
+                    <div className="training-course-detail-footer">
+                      <span>
+                        INTERESTED IN THIS LEARNING PATH?
+                      </span>
+
+                      <button
+                        type="button"
+                        className="training-course-enquire"
+                        onClick={() =>
+                          chooseCourse(course.name, selectedArea.label)
+                        }
+                      >
+                        Enquire about this course
+                        <TrainingIcon type="arrow" />
+                      </button>
+                    </div>
+
                   </div>
-                </div>
-                <span className="training-delivery-type">{option.type}</span>
-                <h3>{option.title}</h3>
-                <p>{option.description}</p>
-                <ul>
-                  {option.points.map((point) => (
-                    <li key={point}><TrainingIcon type="check" />{point}</li>
-                  ))}
-                </ul>
-                <a href="#training-enquiry">Ask about this format <TrainingIcon type="arrow" /></a>
+                )}
+
               </article>
-            ))}
-          </div>
+            );
+          })}
         </div>
-      </section>
+
+
+        {/* CATALOGUE NOTE */}
+        <div className="training-catalogue-note">
+          <span className="training-catalogue-note-icon">i</span>
+          <p>
+            Course examples are based on PECB's published training
+            catalogue. Contact PAKNS to confirm current course availability,
+            delivery options and upcoming schedules.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+
+    {/* BOTTOM STRIP */}
+    <div className="training-catalogue-bottom">
+      <div className="training-catalogue-bottom-left">
+        <span className="training-catalogue-bottom-mark">
+          <TrainingIcon type="arrow" />
+        </span>
+        <div>
+          <strong>Not sure where to begin?</strong>
+          <span>Let's identify a suitable learning direction for your goals.</span>
+        </div>
+      </div>
+
+      <a href="#training-enquiry">
+        Talk to our training team
+        <TrainingIcon type="arrow" />
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+     
+{/* COURSE LEVELS */}
+<section className="training-levels">
+
+<div className="training-levels-bg-grid" />
+<div className="training-levels-glow training-levels-glow-one" />
+<div className="training-levels-glow training-levels-glow-two" />
+
+<div className="training-container">
+
+  {/* SECTION HEADING */}
+  <div className="training-levels-heading">
+
+    <div className="training-levels-heading-top">
+      <span className="training-levels-kicker">
+        <span />
+        UNDERSTAND THE COURSE STRUCTURE
+      </span>
+
+      <span className="training-levels-heading-index">
+        LEARNING / 04
+      </span>
+    </div>
+
+    <div className="training-levels-heading-layout">
+      <h2>
+        Choose the Right
+        <span>Level of Expertise.</span>
+      </h2>
+
+      <p>
+        Different training pathways are designed for different learning
+        objectives. Explore the levels, learning focus and typical
+        durations to identify a suitable starting point.
+      </p>
+    </div>
+
+    <div className="training-levels-heading-line">
+      <span />
+    </div>
+
+  </div>
+
+
+  {/* LEVEL SELECTOR */}
+  <div className="training-levels-selector">
+
+    <div className="training-levels-selector-label">
+      <span className="training-levels-selector-icon">
+        <TrainingIcon type="certificate" />
+      </span>
+
+      <div>
+        <strong>Explore Learning Levels</strong>
+        <span>SELECT A TRAINING STRUCTURE</span>
+      </div>
+    </div>
+
+    <div
+      className="training-level-tabs"
+      role="tablist"
+      aria-label="Course level categories"
+    >
+      {courseLevels.map((group, index) => (
+        <button
+          type="button"
+          role="tab"
+          id={`training-level-tab-${index}`}
+          aria-selected={activeLevel === index}
+          aria-controls="training-level-panel"
+          className={activeLevel === index ? "active" : ""}
+          key={group.title}
+          onClick={() => setActiveLevel(index)}
+        >
+          <span className="training-level-tab-number">
+            0{index + 1}
+          </span>
+
+          <span className="training-level-tab-title">
+            {group.title}
+          </span>
+
+          <span className="training-level-tab-arrow">
+            <TrainingIcon type="arrow" />
+          </span>
+        </button>
+      ))}
+    </div>
+
+  </div>
+
+
+  {/* SELECTED LEVEL PANEL */}
+  <div
+    className="training-level-panel"
+    id="training-level-panel"
+    role="tabpanel"
+    aria-labelledby={`training-level-tab-${activeLevel}`}
+    key={activeLevel}
+  >
+
+    {/* PANEL HEADER */}
+    <div className="training-level-panel-heading">
+
+      <div className="training-level-panel-title">
+
+        <span className="training-level-panel-kicker">
+          <span />
+          SELECTED TRAINING STRUCTURE
+        </span>
+
+        <h3>{courseLevels[activeLevel].title}</h3>
+
+        <p>{courseLevels[activeLevel].subtitle}</p>
+
+      </div>
+
+      <div className="training-duration-mark">
+        <div className="training-duration-mark-inner">
+          <span>TYPICAL DURATION</span>
+          <strong>2–5</strong>
+          <span>DAYS</span>
+        </div>
+
+        <div className="training-duration-orbit" />
+      </div>
+
+      <span className="training-level-panel-watermark">
+        0{activeLevel + 1}
+      </span>
+
+    </div>
+
+
+    {/* LEVEL CARDS */}
+    <div className="training-level-cards-wrap">
+
+      <div className="training-level-cards-heading">
+        <div>
+          <span>YOUR LEARNING JOURNEY</span>
+          <h4>Progress Through the Levels</h4>
+        </div>
+
+        <span className="training-level-card-count">
+          {courseLevels[activeLevel].levels.length} LEARNING LEVELS
+        </span>
+      </div>
+
+      <div className="training-level-progression">
+
+        {courseLevels[activeLevel].levels.map((level, index) => (
+          <article
+            className={`training-level-card training-level-card-${index + 1}`}
+            key={level.name}
+          >
+
+            <div className="training-level-card-top">
+              <span className="training-level-step">
+                STAGE 0{index + 1}
+              </span>
+
+              <span className="training-level-card-number">
+                0{index + 1}
+              </span>
+            </div>
+
+            <div className="training-level-card-duration">
+              <strong>{level.days}</strong>
+              <span>DAYS</span>
+            </div>
+
+            <div className="training-level-card-divider">
+              <span />
+            </div>
+
+            <h4>{level.name}</h4>
+
+            <p>{level.description}</p>
+
+            <div className="training-level-card-footer">
+              <span>LEARNING PATHWAY</span>
+              <span className="training-level-card-footer-mark">
+                <TrainingIcon type="arrow" />
+              </span>
+            </div>
+
+          </article>
+        ))}
+
+      </div>
+
+    </div>
+
+
+    {/* PANEL NOTE */}
+    <div className="training-level-note">
+      <span className="training-level-note-icon">i</span>
+      <p>
+        Durations shown reflect the course structures published on
+        the existing PAKNS page. Actual duration and certification
+        requirements depend on the selected PECB course.
+      </p>
+    </div>
+
+  </div>
+
+
+  {/* BOTTOM STATEMENT */}
+  <div className="training-levels-bottom">
+    <span className="training-levels-bottom-line" />
+
+    <p>
+      <strong>The right level makes the difference.</strong>
+      Choose a learning pathway that aligns with your professional objectives.
+    </p>
+
+    <a href="#training-enquiry">
+      Find your learning path
+      <TrainingIcon type="arrow" />
+    </a>
+  </div>
+
+</div>
+</section>
+
+
+     
+{/* DELIVERY FORMATS */}
+<section className="training-delivery">
+  <div className="training-container">
+
+    <div className="training-delivery-heading">
+      <div>
+        <span className="training-section-kicker">
+          LEARN YOUR WAY
+        </span>
+        <h2>
+          Training Formats
+          <span> Designed Around You.</span>
+        </h2>
+      </div>
+
+      <p>
+        Choose a learning experience that fits your schedule,
+        preferred environment and learning style.
+      </p>
+    </div>
+
+    <div className="training-delivery-grid">
+      {deliveryOptions.map((option, index) => (
+        <article
+          className={`training-delivery-card delivery-card-${index + 1}`}
+          key={option.number}
+        >
+          <div className="training-delivery-image" />
+
+          <div className="training-delivery-overlay" />
+
+          <div className="training-delivery-content">
+            <div className="training-delivery-card-top">
+              <span>{option.number}</span>
+
+              <div className="training-delivery-icon">
+                <TrainingIcon
+                  type={
+                    index === 0
+                      ? "online"
+                      : index === 1
+                      ? "book"
+                      : index === 2
+                      ? "classroom"
+                      : "online"
+                  }
+                />
+              </div>
+            </div>
+
+            <div className="training-delivery-copy">
+              <span className="training-delivery-type">
+                {option.type}
+              </span>
+
+              <h3>{option.title}</h3>
+
+              <p>{option.description}</p>
+
+              <ul>
+                {option.points.map((point) => (
+                  <li key={point}>
+                    <TrainingIcon type="check" />
+                    {point}
+                  </li>
+                ))}
+              </ul>
+
+              <a href="#training-enquiry">
+                Ask about this format
+                <TrainingIcon type="arrow" />
+              </a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div className="training-delivery-footer">
+      <span className="training-delivery-footer-mark">
+        <TrainingIcon type="check" />
+      </span>
+      <p>
+        Not sure which format suits you?
+        <strong> Talk to our training team and find the right approach.</strong>
+      </p>
+      <a href="#training-enquiry">
+        Get guidance <TrainingIcon type="arrow" />
+      </a>
+    </div>
+
+  </div>
+</section>
+
 
       {/* LEARNING JOURNEY */}
-      <section className="training-journey">
+      {/* <section className="training-journey">
         <div className="training-container">
           <div className="training-journey-heading">
             <span className="training-section-kicker">YOUR LEARNING JOURNEY</span>
@@ -810,7 +1359,7 @@ function ProfessionalTraining() {
             certification rules for full details.
           </p>
         </div>
-      </section>
+      </section> */}
 
       {/* PAKNS PARTNER */}
       <section className="training-partner">
@@ -838,7 +1387,7 @@ function ProfessionalTraining() {
               <span><TrainingIcon type="check" /> Learning options for individuals and corporate teams</span>
               <span><TrainingIcon type="check" /> Professional development aligned with industry standards</span>
             </div>
-            <a href="#training-enquiry" className="training-primary-btn">
+            <a href="/contact" className="training-primary-btn">
               Enquire About PECB Training <TrainingIcon type="arrow" />
             </a>
           </div>
@@ -846,7 +1395,7 @@ function ProfessionalTraining() {
       </section>
 
       {/* ENQUIRY */}
-      <section className="training-enquiry" id="training-enquiry">
+      {/* <section className="training-enquiry" id="training-enquiry">
         <div className="training-container training-enquiry-layout">
           <div className="training-enquiry-copy">
             <span className="training-section-kicker">LET'S PLAN YOUR NEXT STEP</span>
@@ -923,7 +1472,7 @@ function ProfessionalTraining() {
             </div>
           </form>
         </div>
-      </section>
+      </section> */}
 
       <HomeCTA
         eyebrow="INVEST IN KNOWLEDGE"

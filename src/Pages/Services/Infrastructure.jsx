@@ -15,6 +15,7 @@ const services = [
       "Backup and recovery configuration",
       "Recovery readiness and testing support",
     ],
+    image: "/images/disaster-recovery.jpg"
   },
   {
     number: "02",
@@ -28,6 +29,7 @@ const services = [
       "Cloud infrastructure administration",
       "Configuration and ongoing optimization",
     ],
+    image: "/images/cloud-migration.avif"
   },
   {
     number: "03",
@@ -41,6 +43,7 @@ const services = [
       "Resource allocation and configuration",
       "Virtual infrastructure management support",
     ],
+    image: "/images/virtualisation.webp"
   },
   {
     number: "04",
@@ -54,6 +57,7 @@ const services = [
       "Server environment administration",
       "Infrastructure maintenance support",
     ],
+    image: "/images/servers-tech.webp"
   },
   {
     number: "05",
@@ -67,6 +71,7 @@ const services = [
       "Network access and protection measures",
       "Security review and improvement support",
     ],
+    image: "/images/network-security.webp"
   },
 ];
 
@@ -265,90 +270,243 @@ function ITInfrastructure() {
 </section>
 
 
-      {/* INTRO */}
-      <section className="infra-intro">
-        <div className="infra-container infra-intro-layout">
-          <div className="infra-intro-heading">
-            <span className="infra-section-label">A STRONGER IT FOUNDATION</span>
-            <h2>
-              Technology Should
-              <span> Work for Your Business.</span>
-            </h2>
-          </div>
+      
+{/* INTRO */}
+<section className="infra-intro">
+  <div className="infra-intro-bg-grid" />
+  <div className="infra-intro-orbit" />
 
-          <div className="infra-intro-copy">
-            <p>
-              Managing IT infrastructure alongside your organization's daily
-              priorities can be challenging. PAKNS brings technical expertise
-              and practical implementation support together to help simplify
-              that responsibility.
-            </p>
-            <p>
-              We work across core infrastructure areas to help establish
-              secure, available and efficient technology environments — giving
-              your people and business systems a dependable platform to work
-              from.
-            </p>
-            <a href="#infra-services" className="infra-text-link">
-              Discover what we do
-              <InfrastructureIcon type="arrow" />
-            </a>
+  <div className="infra-container">
+
+    <div className="infra-intro-layout">
+
+      {/* LEFT: MAIN HEADING */}
+      <div className="infra-intro-heading">
+        <span className="infra-section-label">
+          <i />
+          A STRONGER IT FOUNDATION
+        </span>
+
+        <div className="infra-intro-meta">
+          <span>01 / IT INFRASTRUCTURE</span>
+          <span />
+          <span>BUILT FOR BUSINESS CONTINUITY</span>
+        </div>
+
+        <h2>
+          Technology Should
+          <span> Work for Your Business.</span>
+        </h2>
+
+        <div className="infra-intro-heading-footer">
+          <span />
+          <strong>RELIABLE SYSTEMS. CONNECTED OPERATIONS.</strong>
+        </div>
+      </div>
+
+      {/* RIGHT: INTRODUCTION */}
+      <div className="infra-intro-copy">
+
+        <div className="infra-intro-lead">
+          <span className="infra-intro-quote">“</span>
+          <p>
+            Your IT infrastructure should be the foundation
+            that keeps your business moving — not another
+            challenge to manage.
+          </p>
+        </div>
+
+        <p>
+          Managing IT infrastructure alongside your organization's daily
+          priorities can be challenging. PAKNS brings technical expertise
+          and practical implementation support together to help simplify
+          that responsibility.
+        </p>
+
+        <p>
+          We work across core infrastructure areas to help establish
+          secure, available and efficient technology environments — giving
+          your people and business systems a dependable platform to work
+          from.
+        </p>
+
+        <a href="#infra-services" className="infra-text-link">
+          Discover what we do
+          <InfrastructureIcon type="arrow" />
+        </a>
+
+      </div>
+    </div>
+
+    {/* INFRASTRUCTURE FOUNDATION STRIP */}
+    <div className="infra-intro-foundation">
+
+      <div className="infra-foundation-heading">
+        <span>THE FOUNDATION OF YOUR IT ENVIRONMENT</span>
+        <strong>Technology that works together.</strong>
+      </div>
+
+      <div className="infra-foundation-items">
+        <div className="infra-foundation-item">
+          <div className="infra-foundation-icon">
+            <InfrastructureIcon type="network" />
+          </div>
+          <div>
+            <strong>Connectivity</strong>
+            <span>Connected environments</span>
           </div>
         </div>
-      </section>
 
-      {/* SERVICES */}
-      <section className="infra-services" id="infra-services">
-        <div className="infra-container">
-          <div className="infra-section-heading">
-            <div>
-              <span className="infra-section-label">WHAT WE DELIVER</span>
-              <h2>
-                Core IT Infrastructure
-                <span> Services.</span>
-              </h2>
+        <div className="infra-foundation-item">
+          <div className="infra-foundation-icon">
+            <InfrastructureIcon type="server" />
+          </div>
+          <div>
+            <strong>Infrastructure</strong>
+            <span>Reliable IT foundations</span>
+          </div>
+        </div>
+
+        <div className="infra-foundation-item">
+          <div className="infra-foundation-icon">
+            <InfrastructureIcon type="shield" />
+          </div>
+          <div>
+            <strong>Security</strong>
+            <span>Protected environments</span>
+          </div>
+        </div>
+
+        <div className="infra-foundation-item">
+          <div className="infra-foundation-icon">
+            <InfrastructureIcon type="cloud" />
+          </div>
+          <div>
+            <strong>Cloud & Systems</strong>
+            <span>Flexible technology</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+      
+
+
+{/* SERVICES */}
+<section className="infra-services" id="infra-services">
+
+  <div className="infra-services-background" />
+  <div className="infra-services-overlay" />
+  <div className="infra-services-grid-pattern" />
+
+  <div className="infra-container">
+
+    <div className="infra-services-heading">
+      <div className="infra-services-heading-main">
+        <span className="infra-section-label">
+          WHAT WE DELIVER
+        </span>
+
+        <h2>
+          Core IT Infrastructure
+          <span> Services.</span>
+        </h2>
+      </div>
+
+      <p>
+        Practical infrastructure services designed to support secure
+        operations, dependable systems and the evolving needs of your
+        organization.
+      </p>
+    </div>
+
+    <div className="infra-services-grid">
+
+      {services.map((service, index) => (
+        <article
+          className={`infra-service-card infra-service-card-${index + 1}`}
+          key={service.number}
+          style={{
+            "--infra-card-image": `url("${service.image}")`
+          }}
+        >
+
+          {/* IMAGE AREA */}
+          <div className="infra-service-image">
+            {/* <div className="infra-service-image-overlay" /> */}
+
+            <span className="infra-service-number">
+              {service.number}
+            </span>
+
+            <span className="infra-service-icon">
+              <InfrastructureIcon type={service.icon} />
+            </span>
+
+            <span className="infra-service-image-label">
+              PAKNS / INFRASTRUCTURE
+            </span>
+          </div>
+
+          {/* CONTENT AREA */}
+          <div className="infra-service-card-content">
+
+            <h3>{service.title}</h3>
+
+            <p className="infra-service-intro">
+              {service.intro}
+            </p>
+
+            <div className="infra-service-divider">
+              <span />
             </div>
-            <p>
-              Practical infrastructure services designed to support secure
-              operations, dependable systems and the evolving needs of your
-              organization.
-            </p>
-          </div>
 
-          <div className="infra-services-grid">
-            {services.map((service) => (
-              <article className="infra-service-card" key={service.number}>
-                <div className="infra-service-top">
-                  <span className="infra-service-number">{service.number}</span>
-                  <span className="infra-service-icon">
-                    <InfrastructureIcon type={service.icon} />
+            <div className="infra-service-scope-heading">
+              <span />
+              SERVICE SCOPE
+            </div>
+
+            <ul>
+              {service.details.map((detail) => (
+                <li key={detail}>
+                  <span className="infra-check">
+                    <InfrastructureIcon type="check" />
                   </span>
-                </div>
+                  {detail}
+                </li>
+              ))}
+            </ul>
 
-                <h3>{service.title}</h3>
-                <p className="infra-service-intro">{service.intro}</p>
+            <div className="infra-service-card-footer">
+              <span>INFRASTRUCTURE SOLUTIONS</span>
+              <span className="infra-service-arrow">↗</span>
+            </div>
 
-                <div className="infra-service-divider" />
-
-                <span className="infra-includes-label">SERVICE SCOPE</span>
-                <ul>
-                  {service.details.map((detail) => (
-                    <li key={detail}>
-                      <span className="infra-check">
-                        <InfrastructureIcon type="check" />
-                      </span>
-                      {detail}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
           </div>
-        </div>
-      </section>
+        </article>
+      ))}
+
+    </div>
+
+    <div className="infra-services-bottom">
+      <span className="infra-services-bottom-line" />
+      <strong>One Connected Infrastructure.</strong>
+      <span>Built to support the way your business operates.</span>
+    </div>
+
+  </div>
+</section>
+
+
+
 
       {/* CAPABILITIES */}
-      <section className="infra-capabilities">
+      {/* <section className="infra-capabilities">
         <div className="infra-capabilities-pattern" />
         <div className="infra-container">
           <div className="infra-capabilities-heading">
@@ -375,66 +533,150 @@ function ITInfrastructure() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* APPROACH */}
-      <section className="infra-approach">
-        <div className="infra-container infra-approach-layout">
-          <div className="infra-approach-copy">
-            <span className="infra-section-label">OUR APPROACH</span>
-            <h2>
-              From Infrastructure
-              <span> Challenges to Practical Solutions.</span>
-            </h2>
-            <p>
-              Every organization has different systems, operational demands
-              and technology priorities. Our approach starts by understanding
-              those requirements and identifying the infrastructure support
-              that makes sense for your environment.
-            </p>
-            <Link to="/contact" className="infra-approach-link">
-              Discuss Your Infrastructure Needs
-              <InfrastructureIcon type="arrow" />
-            </Link>
-          </div>
+      
+{/* OUR APPROACH */}
+<section className="infra-approach">
 
-          <div className="infra-approach-steps">
-            <div className="infra-approach-step">
-              <span>01</span>
-              <div>
-                <h3>Understand</h3>
-                <p>
-                  Review your existing environment, requirements and
-                  infrastructure priorities.
-                </p>
-              </div>
-            </div>
-            <div className="infra-approach-step">
-              <span>02</span>
-              <div>
-                <h3>Plan & Implement</h3>
-                <p>
-                  Identify the right approach and support the implementation
-                  of the required infrastructure.
-                </p>
-              </div>
-            </div>
-            <div className="infra-approach-step">
-              <span>03</span>
-              <div>
-                <h3>Support & Improve</h3>
-                <p>
-                  Help maintain and improve your technology environment as
-                  business needs evolve.
-                </p>
-              </div>
-            </div>
+<div className="infra-approach-background" />
+<div className="infra-approach-overlay" />
+<div className="infra-approach-pattern" />
+
+<div className="infra-container infra-approach-layout">
+
+  {/* LEFT CONTENT */}
+  <div className="infra-approach-copy">
+
+    <div className="infra-approach-eyebrow">
+      <span />
+      OUR APPROACH
+      <span className="infra-approach-eyebrow-line" />
+    </div>
+
+    <span className="infra-approach-index">
+      A CLEAR PATH TO BETTER INFRASTRUCTURE
+    </span>
+
+    <h2>
+      From Infrastructure
+      <span> Challenges to Practical Solutions.</span>
+    </h2>
+
+    <p>
+      Every organization has different systems, operational demands
+      and technology priorities. Our approach starts by understanding
+      those requirements and identifying the infrastructure support
+      that makes sense for your environment.
+    </p>
+
+    <Link to="/contact" className="infra-approach-link">
+      Discuss Your Infrastructure Needs
+      <InfrastructureIcon type="arrow" />
+    </Link>
+
+    <div className="infra-approach-note">
+      <span className="infra-approach-note-icon">
+        <InfrastructureIcon type="network" />
+      </span>
+      <div>
+        <strong>Built around your environment.</strong>
+        <span>Practical support. Clear direction. Connected systems.</span>
+      </div>
+    </div>
+
+  </div>
+
+  {/* RIGHT PROCESS JOURNEY */}
+  <div className="infra-approach-journey">
+
+    <div className="infra-journey-heading">
+      <span>HOW WE MOVE FORWARD</span>
+      <span>01 — 03</span>
+    </div>
+
+    <div className="infra-approach-steps">
+
+      <article className="infra-approach-step">
+        <div className="infra-step-marker">
+          <span>01</span>
+          <div className="infra-step-icon">
+            <InfrastructureIcon type="search" />
           </div>
         </div>
-      </section>
+
+        <div className="infra-step-content">
+          <span className="infra-step-label">DISCOVER & UNDERSTAND</span>
+          <h3>Understand</h3>
+          <p>
+            Review your existing environment, requirements and
+            infrastructure priorities.
+          </p>
+        </div>
+
+        <span className="infra-step-arrow">↗</span>
+      </article>
+
+      <article className="infra-approach-step">
+        <div className="infra-step-marker">
+          <span>02</span>
+          <div className="infra-step-icon">
+            <InfrastructureIcon type="settings" />
+          </div>
+        </div>
+
+        <div className="infra-step-content">
+          <span className="infra-step-label">DESIGN & EXECUTE</span>
+          <h3>Plan & Implement</h3>
+          <p>
+            Identify the right approach and support the implementation
+            of the required infrastructure.
+          </p>
+        </div>
+
+        <span className="infra-step-arrow">↗</span>
+      </article>
+
+      <article className="infra-approach-step">
+        <div className="infra-step-marker">
+          <span>03</span>
+          <div className="infra-step-icon">
+            <InfrastructureIcon type="activity" />
+          </div>
+        </div>
+
+        <div className="infra-step-content">
+          <span className="infra-step-label">MAINTAIN & EVOLVE</span>
+          <h3>Support & Improve</h3>
+          <p>
+            Help maintain and improve your technology environment
+            as business needs evolve.
+          </p>
+        </div>
+
+        <span className="infra-step-arrow">↗</span>
+      </article>
+
+    </div>
+
+    <div className="infra-journey-footer">
+      <span className="infra-journey-footer-dot" />
+      <span>UNDERSTAND</span>
+      <i />
+      <span>IMPLEMENT</span>
+      <i />
+      <span>IMPROVE</span>
+    </div>
+
+  </div>
+
+</div>
+</section>
+
 
       {/* WHY PAKNS */}
-      <section className="infra-why">
+      {/* <section className="infra-why">
         <div className="infra-container infra-why-layout">
           <div className="infra-why-mark">
             <span>PAKNS</span>
@@ -470,7 +712,7 @@ function ITInfrastructure() {
             </Link>
           </div>
         </div>
-      </section>
+      </section> */}
 
       <HomeCTA
         eyebrow="BUILD A STRONGER IT FOUNDATION"
