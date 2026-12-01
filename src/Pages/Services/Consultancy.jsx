@@ -1,82 +1,87 @@
 import { Link } from "react-router-dom";
 import HomeCTA from "../../components/Home/CTA";
 
+
 const services = [
   {
     number: "01",
-    icon: "infrastructure",
-    tag: "IT INFRASTRUCTURE",
-    title: "Infrastructure & Network Consultancy",
+    icon: "continuity",
+    tag: "BUSINESS CONTINUITY MANAGEMENT",
+    title: "Business Continuity Management (BCMS)",
     description:
-      "Build a technology environment that is secure, scalable and ready for what comes next. We help organizations plan, implement, maintain and optimize the infrastructure that keeps their operations connected.",
+      "A resilient organization needs a structured approach to maintaining critical activities when disruption occurs. We help organizations establish and strengthen Business Continuity Management Systems, using recognized practices and ISO 22301 as a reference for building a coordinated continuity program.",
     points: [
-      "IT infrastructure planning, implementation and maintenance",
-      "Network architecture, design, implementation and security",
-      "Cloud solutions and infrastructure optimization",
-      "Data-centre management and virtualization",
-      "Legacy-system modernization and technology upgrades",
-      "High-performance networks and cyber-resilient environments",
+      "Business Impact Analysis (BIA) and critical activity identification",
+      "Business continuity risk assessment",
+      "Continuity strategies and recovery options",
+      "Business continuity plans, procedures and documentation",
+      "Roles, responsibilities and governance arrangements",
+      "BCMS implementation, review and improvement support",
     ],
-    outcome: "A reliable, high-performing and future-ready IT environment.",
-    className: "consultancy-infrastructure",
-    image: "/images/network-consultancy.png",
+    outcome:
+      "A structured continuity program that helps protect critical business activities during disruption.",
+    className: "consultancy-bcms",
+    image: "/images/bcms.jpg",
   },
   {
     number: "02",
-    icon: "shield",
-    tag: "CYBERSECURITY LEADERSHIP",
-    title: "vCISO Program Implementation",
+    icon: "infrastructure",
+    tag: "IT DISASTER RECOVERY",
+    title: "IT Disaster Recovery & Technology Resilience",
     description:
-      "Effective cybersecurity requires more than technology. Our Virtual Chief Information Security Officer (vCISO) services provide organizations with access to experienced security leadership, strategic direction and ongoing guidance without the commitment of a full-time executive appointment.",
+      "Technology disruptions can interrupt essential services, affect business processes and impact customer commitments. We help organizations assess their technology recovery needs and develop practical disaster recovery arrangements for critical IT systems, infrastructure and digital services.",
     points: [
-      "Cybersecurity strategy and security program development",
-      "Information security governance and policy guidance",
-      "Security risk identification and management",
-      "Security posture reviews and improvement planning",
-      "Compliance and security-framework alignment",
-      "Ongoing cybersecurity leadership and advisory support",
+      "Identification of critical IT systems and dependencies",
+      "IT disaster recovery planning and documentation",
+      "Recovery priorities and recovery objective definition",
+      "Backup, restoration and recovery strategy reviews",
+      "IT service continuity and infrastructure resilience",
+      "Disaster recovery testing and improvement recommendations",
     ],
-    outcome: "Clear security direction, stronger oversight and informed decisions.",
-    className: "consultancy-vciso",
-    image: "/images/ciso.jpg",
+    outcome:
+      "Better-prepared IT environments with clearer recovery priorities and coordinated restoration arrangements.",
+    className: "consultancy-it-resilience",
+    image: "/images/it-recovery.jpg",
   },
   {
     number: "03",
-    icon: "continuity",
-    tag: "BUSINESS RESILIENCE",
-    title: "BCMS Implementation & Audit",
+    icon: "shield",
+    tag: "OT & OPERATIONAL RESILIENCE",
+    title: "OT & Operational Resilience",
     description:
-      "Unexpected disruptions can affect operations, customer confidence and business performance. We support organizations in establishing and evaluating Business Continuity Management Systems (BCMS) in line with ISO 22301, helping them prepare for disruption and strengthen organizational resilience.",
+      "For organizations dependent on industrial and operational technology, disruption can affect essential processes, facilities and service delivery. We help identify operational dependencies and develop resilience approaches that consider the relationship between OT environments, supporting IT systems, people, facilities and critical processes.",
     points: [
-      "BCMS planning and implementation support",
-      "Business impact analysis (BIA) guidance",
-      "Business continuity risk assessment",
-      "Business continuity strategies and recovery planning",
-      "Documentation, procedures and awareness support",
-      "BCMS audits and continual improvement recommendations",
+      "Identification of critical operational processes and dependencies",
+      "OT environment and operational continuity assessments",
+      "IT and OT interdependency analysis",
+      "Operational disruption and recovery planning",
+      "Coordination of technology and business recovery arrangements",
+      "Resilience improvement recommendations for critical operations",
     ],
-    outcome: "Better preparedness, structured recovery and greater business resilience.",
-    className: "consultancy-bcms",
-    image: "/images/bcms.webp",
+    outcome:
+      "A more connected approach to protecting operational processes and technology-dependent services.",
+    className: "consultancy-ot-resilience",
+    image: "/images/ot-resilience.jpg",
   },
   {
     number: "04",
     icon: "governance",
-    tag: "GOVERNANCE, RISK & COMPLIANCE",
-    title: "GRC & ISMS Advisory",
+    tag: "CRISIS MANAGEMENT & ASSURANCE",
+    title: "Crisis Management, Exercising & Assurance",
     description:
-      "Strong governance, effective risk management and regulatory compliance work together. Our GRC advisory approach helps organizations understand their obligations, manage information-security risks and establish structured management practices aligned with applicable industry standards and regulations.",
+      "Plans are most valuable when people understand how to use them. We help organizations strengthen their response arrangements through crisis management planning, awareness, exercises and structured reviews that help identify gaps and improve readiness.",
     points: [
-      "Governance framework development and advisory",
-      "Enterprise and information-security risk management",
-      "Compliance assessment and improvement guidance",
-      "Information Security Management System (ISMS) advisory",
-      "Security policies, procedures and control guidance",
-      "Alignment with relevant standards and regulatory requirements",
+      "Crisis management frameworks and response arrangements",
+      "Crisis roles, responsibilities and escalation procedures",
+      "Business continuity and disaster recovery exercises",
+      "Tabletop scenarios and response simulations",
+      "Plan reviews and readiness assessments",
+      "Lessons learned and continual improvement planning",
     ],
-    outcome: "Stronger accountability, better risk visibility and structured compliance.",
-    className: "consultancy-grc",
-    image: "/images/grc.jpg",
+    outcome:
+      "More coordinated response arrangements and a stronger understanding of organizational readiness.",
+    className: "consultancy-crisis",
+    image: "/images/crisis-management.jpg",
   },
 ];
 
@@ -85,58 +90,59 @@ const engagementSteps = [
     number: "01",
     title: "Understand",
     description:
-      "We learn about your organization, business priorities, existing technology environment and the challenges you need to address.",
+      "We understand your business operations, critical services, IT and OT environments, organizational priorities and existing continuity arrangements.",
   },
   {
     number: "02",
-    title: "Assess",
+    title: "Analyze",
     description:
-      "We evaluate your current position, identify gaps and risks, and establish practical priorities based on your objectives.",
+      "We assess business impacts, operational dependencies, disruption risks and recovery requirements to identify gaps and priorities.",
   },
   {
     number: "03",
-    title: "Strategize",
+    title: "Design",
     description:
-      "We develop a clear roadmap with recommendations, implementation priorities and a direction aligned with your business.",
+      "We develop practical continuity, disaster recovery and resilience strategies, supported by plans, procedures and clear responsibilities.",
   },
   {
     number: "04",
-    title: "Improve",
+    title: "Validate & Improve",
     description:
-      "We support implementation, review progress and help refine your approach as your organization and technology needs evolve.",
+      "We support awareness, exercises, reviews and improvement activities to help strengthen preparedness and keep resilience arrangements relevant.",
   },
 ];
 
 const outcomes = [
   {
     number: "01",
-    title: "Clarity in Decision-Making",
+    title: "Continuity of Critical Operations",
     description:
-      "Make technology and security decisions with a clearer understanding of priorities, risks and business impact.",
-    image: "/images/clarity.webp"
-    },
+      "Identify essential business activities and establish arrangements to help maintain or recover them when disruption occurs.",
+    image: "/images/critical-op.webp",
+  },
   {
     number: "02",
-    title: "Reduced Technology Risk",
+    title: "Stronger IT Recovery Readiness",
     description:
-      "Identify weaknesses, strengthen controls and take a more structured approach to protecting business operations.",
-      image: "/images/risk.jpg"
-    },
+      "Improve visibility of technology dependencies, recovery priorities and disaster recovery arrangements.",
+    image: "/images/recovery.jpg",
+  },
   {
     number: "03",
-    title: "Operational Resilience",
+    title: "Connected IT & OT Resilience",
     description:
-      "Prepare for disruption with better planning, continuity practices and recovery strategies.",
-      image: "/images/resilience.jpg"
-    },
+      "Consider the relationships between business processes, IT services and operational technology environments.",
+    image: "/images/it-ot.jpg",
+  },
   {
     number: "04",
-    title: "Technology That Scales",
+    title: "Greater Organizational Preparedness",
     description:
-      "Build an environment that can adapt to changing requirements, new opportunities and future growth.",
-      image: "/images/scaling.jpg"
-    },
+      "Build awareness, clarify response responsibilities and use exercises and reviews to identify improvement opportunities.",
+    image: "/images/readiness.jpg",
+  },
 ];
+
 
 function ServiceIcon({ type, className = "" }) {
   const common = {
@@ -202,47 +208,48 @@ function Consultancy() {
 
   <div className="consultancy-container consultancy-hero-layout">
     <div className="consultancy-hero-content">
-      <div className="consultancy-eyebrow consultancy-eyebrow-light">
-        <span />
-        CONSULTANCY & ADVISORY SERVICES
+    <div className="consultancy-eyebrow consultancy-eyebrow-light">
+      <span />
+      BUSINESS CONTINUITY & RESILIENCE PROGRAMS
+    </div>
+
+    <h1>
+      Keep Critical Operations Running.
+      <span>Build Resilience Across IT & OT.</span>
+    </h1>
+
+    <p>
+      Disruptions can affect technology, people and essential business
+      operations. PAKNS helps organizations develop structured business
+      continuity, disaster recovery and operational resilience programs
+      to prepare for disruption and strengthen recovery capabilities.
+    </p>
+
+    <div className="consultancy-hero-actions">
+      <a href="#consultancy-services" className="consultancy-button-primary">
+        Explore Our Programs
+        <span>↗</span>
+      </a>
+
+      <Link to="/contact" className="consultancy-button-outline">
+        Discuss Your Requirements
+      </Link>
+    </div>
+
+    <div className="consultancy-hero-proof">
+      <div>
+        <span className="proof-dot" />
+        BUSINESS CONTINUITY
       </div>
-
-      <h1>
-        Better Technology Decisions.
-        <span> Stronger Business Foundations.</span>
-      </h1>
-
-      <p>
-        Navigate technology, cybersecurity, governance and business
-        continuity with expert guidance. We help you turn complex
-        challenges into clear strategies and practical business outcomes.
-      </p>
-
-      <div className="consultancy-hero-actions">
-        <a href="#consultancy-services" className="consultancy-button-primary">
-          Explore Our Expertise
-          <span>↗</span>
-        </a>
-
-        <Link to="/contact" className="consultancy-button-outline">
-          Talk to an Advisor
-        </Link>
+      <div>
+        <span className="proof-dot" />
+        IT DISASTER RECOVERY
       </div>
-
-      <div className="consultancy-hero-proof">
-        <div>
-          <span className="proof-dot" />
-          STRATEGIC IT ADVISORY
-        </div>
-        <div>
-          <span className="proof-dot" />
-          GOVERNANCE & SECURITY
-        </div>
-        <div>
-          <span className="proof-dot" />
-          BUSINESS RESILIENCE
-        </div>
+      <div>
+        <span className="proof-dot" />
+        OT RESILIENCE
       </div>
+    </div>
     </div>
   </div>
 
@@ -263,63 +270,60 @@ function Consultancy() {
     <div className="consultancy-intro-layout">
 
       {/* LEFT: EDITORIAL HEADING */}
-      <div className="consultancy-intro-heading">
-
-        <div className="consultancy-eyebrow">
-          <span />
-          WE KNOW HOW TO MAKE TECHNOLOGY WORK
-        </div>
-
-        <div className="consultancy-intro-heading-main">
-          <span className="consultancy-intro-index">01 / OUR APPROACH</span>
-
-          <h2>
-            Your Technology
-            <span>Challenges.</span>
-            <strong>Our Strategic</strong>
-            <strong>Perspective.</strong>
-          </h2>
-
-          <div className="consultancy-intro-heading-line">
-            <span />
-            <span />
-          </div>
-        </div>
-
+      
+      <div className="consultancy-eyebrow">
+        <span />
+        PREPARED FOR DISRUPTION. BUILT FOR RESILIENCE.
       </div>
+
+      <div className="consultancy-intro-heading-main">
+        <span className="consultancy-intro-index">01 / OUR APPROACH</span>
+
+        <h2>
+          Protect What
+          <span>Matters Most.</span>
+          <strong>Prepare for</strong>
+          <strong>What Comes Next.</strong>
+        </h2>
+
+        <div className="consultancy-intro-heading-line">
+          <span />
+          <span />
+        </div>
+      </div>
+
 
       {/* RIGHT: INTRODUCTION */}
       <div className="consultancy-intro-copy">
-
+        
         <div className="consultancy-intro-lead-wrap">
           <span className="consultancy-intro-quote">“</span>
 
           <p className="consultancy-intro-lead">
-            Managing technology should move your business forward,
-            not take your attention away from running it.
+            Business resilience begins with knowing what matters most
+            and being prepared when the unexpected happens.
           </p>
         </div>
 
         <p>
-          At Pakistan Network Solutions (PAKNS), we bring together
-          expertise across IT, information security, professional training
-          and Governance, Risk & Compliance (GRC). We help organizations
-          make informed decisions, strengthen their technology
-          environments and respond confidently to an evolving digital
-          landscape.
+          At Pakistan Network Solutions (PAKNS), we help organizations
+          strengthen their ability to anticipate, respond to and recover
+          from disruptions. Our focus is on building structured Business
+          Continuity and Resilience Programs that address business
+          operations, technology services and critical dependencies.
         </p>
 
         <p>
-          From infrastructure and cybersecurity to risk management and
-          business continuity, our approach connects technical expertise
-          with practical business priorities. We adapt to emerging trends
-          and threats, helping turn complex requirements into opportunities
-          for improvement and growth.
+          From Business Continuity Management Systems and IT disaster
+          recovery to OT and operational resilience, we bring together
+          business and technology perspectives to help organizations
+          develop coordinated plans, clarify recovery responsibilities
+          and improve their preparedness for disruption.
         </p>
 
         <div className="consultancy-intro-signature">
           <span className="consultancy-intro-signature-line" />
-          <span>STRATEGY WITH PURPOSE. TECHNOLOGY WITH DIRECTION.</span>
+          <span>PREPAREDNESS. CONTINUITY. RESILIENCE.</span>
         </div>
 
       </div>
@@ -335,21 +339,25 @@ function Consultancy() {
         id="consultancy-services"
       >
         <div className="consultancy-container">
+          
           <div className="consultancy-section-heading">
             <div>
               <div className="consultancy-eyebrow">
                 <span />
-                OUR CONSULTANCY EXPERTISE
+                OUR RESILIENCE PROGRAMS
               </div>
+
               <h2>
-                The Right Expertise.
-                <span> Where It Matters Most.</span>
+                Prepare for Disruption.
+                <span>Protect Business Operations.</span>
               </h2>
             </div>
+
             <p>
-              Our advisory services address the technology, security and
-              operational foundations that help organizations work with
-              confidence and prepare for the future.
+              A connected approach to business continuity, IT disaster
+              recovery, OT resilience and crisis management. We help
+              organizations address critical dependencies and strengthen
+              their ability to respond and recover.
             </p>
           </div>
 
@@ -419,22 +427,26 @@ function Consultancy() {
 
     <div className="consultancy-approach-heading">
       <div>
+       
         <div className="consultancy-eyebrow">
           <span />
-          A CLEARER WAY FORWARD
+          BUILDING ORGANIZATIONAL RESILIENCE
         </div>
 
         <h2>
-          From Complex Challenges
-          <span> To Practical Direction.</span>
+          From Risk Awareness
+          <span>To Recovery Readiness.</span>
         </h2>
+
       </div>
 
-      <p>
-        Every organization has different priorities. Our approach starts
-        by understanding yours, then builds a practical path from
-        assessment to improvement.
-      </p>
+        <p>
+          Resilience requires more than documented plans. Our approach
+          connects business impact analysis, recovery strategies and
+          practical validation to help organizations build and improve
+          their continuity capabilities.
+        </p>
+
     </div>
 
     <div className="consultancy-steps">
@@ -499,17 +511,17 @@ function Consultancy() {
     <div className="consultancy-approach-footer">
       <div className="consultancy-approach-footer-label">
         <span>OUR COMMITMENT</span>
-        <strong>One connected approach.</strong>
+        <strong>Resilience through preparation.</strong>
       </div>
 
       <div className="consultancy-approach-footer-process">
         <span>Understand</span>
         <i>→</i>
-        <span>Assess</span>
+        <span>Analyze</span>
         <i>→</i>
-        <span>Strategize</span>
+        <span>Design</span>
         <i>→</i>
-        <span>Improve</span>
+        <span>Validate</span>
       </div>
 
       <div className="consultancy-approach-footer-mark">
@@ -531,27 +543,28 @@ function Consultancy() {
       <div className="consultancy-outcomes-intro">
         <div className="consultancy-eyebrow">
           <span />
-          THE VALUE OF THE RIGHT ADVICE
+          THE VALUE OF RESILIENCE
         </div>
 
         <h2>
-          More Than Recommendations.
-          <span>Meaningful Business Progress.</span>
+          Prepared for Disruption.
+          <span>Ready to Recover.</span>
         </h2>
 
         <p>
-          Good consultancy connects expertise with action. Our goal is to
-          help your organization build stronger foundations, make better
-          decisions and move forward with greater confidence.
+          Resilience is about protecting the activities, services and
+          systems your organization depends on. A structured approach
+          helps improve preparedness, clarify responsibilities and
+          support a more coordinated response when disruption occurs.
         </p>
 
         <Link to="/contact" className="consultancy-text-link">
-          Discuss Your Requirements <span>↗</span>
+          Strengthen Your Resilience <span>↗</span>
         </Link>
 
         <div className="consultancy-outcomes-note">
           <span className="consultancy-outcomes-note-line" />
-          <span>STRATEGY THAT LEADS TO ACTION</span>
+          <span>BUILDING READINESS. SUPPORTING RECOVERY.</span>
         </div>
       </div>
 
@@ -582,84 +595,17 @@ function Consultancy() {
 </section>
 
 
-      {/* WHY PAKNS */}
-      {/* <section className="consultancy-why">
-        <div className="consultancy-container consultancy-why-layout">
-          <div className="consultancy-why-heading">
-            <div className="consultancy-eyebrow consultancy-eyebrow-light">
-              <span />
-              WHY PAKNS
-            </div>
-            <h2>
-              Expertise You Can Rely On.
-              <span> Commitment You Can Trust.</span>
-            </h2>
-            <p>
-              Choosing PAKNS means working with a team focused on delivering
-              dependable expertise, practical solutions and measurable
-              progress. We value your time, your objectives and the confidence
-              you place in our work.
-            </p>
-            <Link to="/contact" className="consultancy-button-primary">
-              Work With Our Team <span>↗</span>
-            </Link>
-          </div>
-
-          <div className="consultancy-why-points">
-            <div>
-              <span>01</span>
-              <section>
-                <h3>Experienced Professionals</h3>
-                <p>
-                  Subject-matter expertise across technology, information
-                  security, professional training and GRC.
-                </p>
-              </section>
-            </div>
-            <div>
-              <span>02</span>
-              <section>
-                <h3>Quality-Focused Delivery</h3>
-                <p>
-                  A commitment to dependable work that meets your requirements
-                  and expectations.
-                </p>
-              </section>
-            </div>
-            <div>
-              <span>03</span>
-              <section>
-                <h3>Cost-Effective Solutions</h3>
-                <p>
-                  Practical recommendations that consider your business needs
-                  and available resources.
-                </p>
-              </section>
-            </div>
-            <div>
-              <span>04</span>
-              <section>
-                <h3>Timely Execution</h3>
-                <p>
-                  Respect for your priorities, timelines and the importance of
-                  keeping business moving.
-                </p>
-              </section>
-            </div>
-          </div>
-        </div>
-      </section> */}
-
       {/* FINAL CTA */}
-      <HomeCTA
-        eyebrow="LET'S MOVE FORWARD"
-        title="Make Your Next Technology Decision a Better One."
-        description="Whether you are strengthening your IT infrastructure, improving cybersecurity governance or preparing your business for disruption, let's discuss how PAKNS can help."
-        primaryText="Talk to an Advisor"
-        primaryHref="/contact"
-        secondaryText="Explore Our Solutions"
-        secondaryHref="/services"
-      />
+      
+        <HomeCTA
+          eyebrow="BUILD YOUR RESILIENCE"
+          title="Is Your Organization Prepared for Disruption?"
+          description="From business continuity and IT disaster recovery to OT and operational resilience, PAKNS can help you develop a structured approach to protecting critical operations and strengthening recovery readiness."
+          primaryText="Discuss Your Requirements"
+          primaryHref="/contact"
+          secondaryText="Explore Our Programs"
+          secondaryHref="#consultancy-services"
+        />
     </div>
   );
 }

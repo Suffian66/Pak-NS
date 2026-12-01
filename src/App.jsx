@@ -35,7 +35,7 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route
-            path="/services/consultancy"
+            path="/services/resilience-programs"
             element={<Consultancy />}
           />
           <Route

@@ -1,0 +1,73 @@
+/* =========================================
+   vCISO & SECURITY PROGRAMS PAGE
+   Reuses the Consultancy page design system
+========================================= */
+
+/* Hero background */
+
+.vciso-page .consultancy-hero-background {
+  background-image: url("/images/vciso-hero.jpg");
+  background-position: center right;
+}
+
+/* Slightly adjust the hero overlay for the new image */
+
+.vciso-page .consultancy-hero-overlay {
+  background: linear-gradient(90deg,
+      rgba(5, 19, 37, .99) 0%,
+      rgba(7, 25, 47, .96) 28%,
+      rgba(8, 31, 57, .87) 43%,
+      rgba(8, 31, 57, .53) 58%,
+      rgba(8, 31, 57, .12) 76%,
+      rgba(8, 31, 57, .02) 100%);
+}
+
+/* Service card image positioning */
+
+.vciso-page .consultancy-vciso-leadership .consultancy-service-visual {
+  background-position: center;
+}
+
+.vciso-page .consultancy-security-strategy .consultancy-service-visual {
+  background-position: center;
+}
+
+.vciso-page .consultancy-security-risk .consultancy-service-visual {
+  background-position: center;
+}
+
+.vciso-page .consultancy-security-oversight .consultancy-service-visual {
+  background-position: center;
+}
+
+/* Responsive refinements */
+
+@media (max-width: 900px) {
+  .vciso-page .consultancy-hero-content {
+    width: 75%;
+  }
+}
+
+@media (max-width: 600px) {
+  .vciso-page .consultancy-hero-content {
+    width: 100%;
+  }
+
+  .vciso-page .consultancy-hero-content h1 {
+    font-size: clamp(37px, 10vw, 48px);
+    letter-spacing: -1.8px;
+  }
+
+  .vciso-page .consultancy-hero-proof {
+    gap: 13px 18px;
+  }
+
+  .vciso-page .consultancy-hero-bottom>div {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+}

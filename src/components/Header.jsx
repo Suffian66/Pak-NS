@@ -56,7 +56,7 @@ const Header = () => {
                 aria-expanded={solutionsOpen}
                 aria-haspopup="true"
               >
-                Services
+                IT Advisory & Consultancy
                 <span className="dropdown-arrow" aria-hidden="true">
                   <svg
                     viewBox="0 0 20 20"
@@ -75,10 +75,10 @@ const Header = () => {
               </button>
 
               <div className="nav-dropdown-menu">
-                <a href="/services/consultancy" onClick={closeMenu}>
+                <a href="/services/resilience-programs" onClick={closeMenu}>
                   <span className="dropdown-item-number">01</span>
                   <span>
-                    <strong>IT Advisory & Consultancy</strong>
+                    <strong>Business Continuity & Resilience Programs (IT & OT)</strong>
                     <small>Governance, strategy & business continuity</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
