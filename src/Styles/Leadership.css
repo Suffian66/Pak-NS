@@ -1,0 +1,1062 @@
+/* =========================================
+   PAKNS LEADERSHIP PAGE
+========================================= */
+
+.leadership-page {
+  --lead-navy: #102b50;
+  --lead-deep: #071d38;
+  --lead-blue: #025ee6;
+  --lead-light-blue: #8dbbff;
+  --lead-text: #26374d;
+  --lead-muted: #68778b;
+  --lead-light: #f4f7fb;
+  --lead-border: #dce4ee;
+
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: var(--lead-text);
+  font-family: inherit;
+}
+
+.leadership-container {
+  width: calc(100% - (var(--pakns-page-gutter, 4.5vw) * 2));
+  max-width: var(--pakns-content-width, 1680px);
+  margin-inline: auto;
+}
+
+.leadership-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--lead-blue);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+  line-height: 1.5;
+}
+
+.leadership-eyebrow::before {
+  content: "";
+  width: 27px;
+  height: 2px;
+  background: currentColor;
+}
+
+.leadership-eyebrow-light {
+  color: #a9ccff;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.leadership-hero {
+  position: relative;
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  background: var(--lead-deep);
+  color: #fff;
+}
+
+.leadership-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(90deg,
+      rgba(5, 22, 43, 0.97) 0%,
+      rgba(5, 22, 43, 0.91) 34%,
+      rgba(5, 22, 43, 0.55) 65%,
+      rgba(5, 22, 43, 0.22) 100%),
+    url("/images/leadership-hero.jpg");
+  background-size: cover;
+  background-position: center 45%;
+}
+
+.leadership-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(0deg,
+      rgba(5, 22, 43, 0.55),
+      transparent 35%);
+}
+
+.leadership-hero-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 690px;
+  padding-top: 45px;
+  padding-bottom: 95px;
+}
+
+.leadership-hero-content {
+  max-width: 850px;
+  animation: leadershipFadeUp 0.9s ease both;
+}
+
+.leadership-hero-content h1 {
+  margin: 28px 0 24px;
+  color: #fff;
+  font-size: clamp(52px, 6.5vw, 91px);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -4px;
+}
+
+.leadership-hero-content h1 span {
+  color: var(--lead-light-blue);
+}
+
+.leadership-hero-content p {
+  max-width: 650px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.leadership-primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  margin-top: 38px;
+  padding: 16px 21px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.leadership-primary-link span {
+  color: var(--lead-light-blue);
+  font-size: 19px;
+  transition: transform 0.3s ease;
+}
+
+.leadership-primary-link:hover {
+  background: var(--lead-blue);
+  border-color: var(--lead-blue);
+}
+
+.leadership-primary-link:hover span {
+  transform: translate(3px, -3px);
+}
+
+.leadership-hero-bottom {
+  position: absolute;
+  bottom: 35px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.leadership-hero-accent {
+  position: absolute;
+  right: 8%;
+  bottom: 0;
+  width: 90px;
+  height: 5px;
+  background: var(--lead-blue);
+}
+
+
+/* =========================================
+   PHILOSOPHY
+========================================= */
+
+.leadership-philosophy {
+  padding: 125px 0;
+  background: #fff;
+}
+
+.leadership-philosophy-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: clamp(55px, 8vw, 125px);
+}
+
+.leadership-philosophy-visual {
+  position: relative;
+  min-height: 580px;
+}
+
+.leadership-philosophy-image {
+  position: absolute;
+  inset: 0 35px 40px 0;
+  background:
+    linear-gradient(0deg, rgba(8, 31, 59, 0.13), transparent 55%),
+    url("/images/leadership-philosophy.jpg") center / cover;
+}
+
+.leadership-image-caption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--lead-muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.leadership-caption-line {
+  width: 35px;
+  height: 2px;
+  background: var(--lead-blue);
+}
+
+.leadership-philosophy-stamp {
+  position: absolute;
+  right: 0;
+  bottom: 72px;
+  width: 145px;
+  height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--lead-blue);
+  color: #fff;
+  box-shadow: 0 18px 45px rgba(2, 94, 230, 0.2);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 1.9;
+}
+
+.leadership-philosophy-stamp strong {
+  font-size: 21px;
+  letter-spacing: 2px;
+}
+
+.leadership-philosophy-content h2 {
+  margin: 25px 0 30px;
+  color: var(--lead-navy);
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -1.8px;
+}
+
+.leadership-philosophy-content h2 span {
+  color: var(--lead-blue);
+}
+
+.leadership-philosophy-content>p {
+  margin: 0 0 17px;
+  color: var(--lead-muted);
+  font-size: 15px;
+  line-height: 1.95;
+}
+
+.leadership-philosophy-signature {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid var(--lead-border);
+}
+
+.leadership-signature-mark {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--lead-navy);
+  color: #fff;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.leadership-philosophy-signature div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.leadership-philosophy-signature strong {
+  color: var(--lead-navy);
+  font-size: 13px;
+}
+
+.leadership-philosophy-signature div span {
+  color: var(--lead-muted);
+  font-size: 12px;
+}
+
+
+/* =========================================
+   LEADERSHIP MINDSET
+========================================= */
+
+.leadership-mindset {
+  padding: 115px 0 125px;
+  background: var(--lead-light);
+}
+
+.leadership-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 50px;
+  margin-bottom: 60px;
+}
+
+.leadership-section-heading h2 {
+  margin: 20px 0 0;
+  color: var(--lead-navy);
+  font-size: clamp(39px, 4.5vw, 59px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.leadership-section-heading h2 span {
+  color: var(--lead-blue);
+}
+
+.leadership-section-heading>p {
+  max-width: 480px;
+  margin: 0 0 6px;
+  color: var(--lead-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.leadership-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.leadership-pillar-card {
+  position: relative;
+  min-height: 340px;
+  padding: 36px 32px 42px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e7edf4;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.leadership-pillar-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 50px rgba(16, 43, 80, 0.09);
+}
+
+.leadership-pillar-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.leadership-pillar-number {
+  color: #a4b3c6;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.leadership-pillar-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  background: #eef5ff;
+  color: var(--lead-blue);
+}
+
+.leadership-pillar-icon svg {
+  width: 39px;
+  height: 39px;
+}
+
+.leadership-pillar-card h3 {
+  margin: 45px 0 16px;
+  color: var(--lead-navy);
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.leadership-pillar-card p {
+  margin: 0;
+  color: var(--lead-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.leadership-pillar-line {
+  position: absolute;
+  left: 32px;
+  bottom: 0;
+  width: 50px;
+  height: 4px;
+  background: var(--lead-blue);
+  transition: width 0.35s ease;
+}
+
+.leadership-pillar-card:hover .leadership-pillar-line {
+  width: calc(100% - 64px);
+}
+
+
+/* =========================================
+   PRINCIPLES
+========================================= */
+
+.leadership-principles {
+  padding: 125px 0;
+  background: #fff;
+}
+
+.leadership-principles-heading {
+  max-width: 720px;
+  margin-bottom: 65px;
+}
+
+.leadership-principles-heading h2 {
+  margin: 22px 0 20px;
+  color: var(--lead-navy);
+  font-size: clamp(40px, 4.8vw, 63px);
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+}
+
+.leadership-principles-heading h2 span {
+  color: var(--lead-blue);
+}
+
+.leadership-principles-heading p {
+  max-width: 600px;
+  margin: 0;
+  color: var(--lead-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.leadership-principles-list {
+  border-top: 1px solid var(--lead-border);
+}
+
+.leadership-principle-row {
+  display: grid;
+  grid-template-columns: 75px 1fr 1.1fr 35px;
+  align-items: center;
+  gap: 30px;
+  padding: 32px 12px;
+  border-bottom: 1px solid var(--lead-border);
+  transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.leadership-principle-row:hover {
+  padding-inline: 24px;
+  background: #f7faff;
+}
+
+.leadership-principle-number {
+  color: var(--lead-blue);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.leadership-principle-row h3 {
+  margin: 0;
+  color: var(--lead-navy);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.leadership-principle-row p {
+  max-width: 530px;
+  margin: 0;
+  color: var(--lead-muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.leadership-principle-arrow {
+  color: var(--lead-blue);
+  font-size: 23px;
+  transition: transform 0.3s ease;
+}
+
+.leadership-principle-row:hover .leadership-principle-arrow {
+  transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   CONNECTED APPROACH
+========================================= */
+
+.leadership-connected {
+  position: relative;
+  isolation: isolate;
+  padding: 120px 0 95px;
+  overflow: hidden;
+  background: var(--lead-deep);
+  color: #fff;
+}
+
+.leadership-connected-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 90% 15%,
+      rgba(2, 94, 230, 0.2),
+      transparent 35%),
+    linear-gradient(135deg,
+      rgba(7, 29, 56, 1),
+      rgba(16, 43, 80, 0.96));
+}
+
+.leadership-connected-inner {
+  position: relative;
+}
+
+.leadership-connected-heading {
+  max-width: 740px;
+  margin-bottom: 65px;
+}
+
+.leadership-connected-heading h2 {
+  margin: 23px 0 22px;
+  color: #fff;
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.1;
+  letter-spacing: -2.5px;
+}
+
+.leadership-connected-heading h2 span {
+  color: var(--lead-light-blue);
+}
+
+.leadership-connected-heading p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.leadership-approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.leadership-approach-card {
+  position: relative;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 32px 32px 38px;
+  border-right: 1px solid rgba(255, 255, 255, 0.16);
+  transition: background 0.3s ease;
+}
+
+.leadership-approach-card:first-child {
+  padding-left: 0;
+}
+
+.leadership-approach-card:last-child {
+  border-right: 0;
+}
+
+.leadership-approach-card:hover {
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.leadership-approach-number {
+  color: var(--lead-light-blue);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.leadership-approach-content {
+  max-width: 360px;
+}
+
+.leadership-approach-tag {
+  color: #8dbbff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.leadership-approach-card h3 {
+  margin: 18px 0 14px;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.25;
+}
+
+.leadership-approach-card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.leadership-approach-decoration {
+  position: absolute;
+  top: 25px;
+  right: 28px;
+  color: rgba(141, 187, 255, 0.25);
+  font-size: 35px;
+  font-weight: 200;
+}
+
+.leadership-connected-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 55px;
+}
+
+.leadership-connected-footer>span {
+  width: 55px;
+  height: 1px;
+  background: rgba(141, 187, 255, 0.55);
+}
+
+.leadership-connected-footer p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.leadership-connected-footer b {
+  padding: 0 9px;
+  color: var(--lead-light-blue);
+}
+
+
+/* =========================================
+   FUTURE STATEMENT
+========================================= */
+
+.leadership-future {
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--lead-navy);
+  color: #fff;
+}
+
+.leadership-future-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(90deg,
+      rgba(5, 22, 43, 0.96) 0%,
+      rgba(5, 22, 43, 0.84) 48%,
+      rgba(5, 22, 43, 0.35) 100%),
+    url("/images/leadership-future.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.leadership-future-inner {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.leadership-future h2 {
+  margin: 27px 0 22px;
+  color: #fff;
+  font-size: clamp(48px, 6.5vw, 82px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -3.5px;
+}
+
+.leadership-future h2 span {
+  color: var(--lead-light-blue);
+}
+
+.leadership-future p {
+  max-width: 520px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.leadership-future-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 32px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.leadership-future-link span {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: var(--lead-light-blue);
+  font-size: 20px;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.leadership-future-link:hover {
+  color: var(--lead-light-blue);
+}
+
+.leadership-future-link:hover span {
+  background: var(--lead-blue);
+  border-color: var(--lead-blue);
+}
+
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes leadershipFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .leadership-philosophy-grid {
+    gap: 55px;
+  }
+
+  .leadership-philosophy-visual {
+    min-height: 510px;
+  }
+
+  .leadership-pillar-card {
+    padding-inline: 25px;
+  }
+
+  .leadership-pillar-card h3 {
+    font-size: 21px;
+  }
+
+  .leadership-principle-row {
+    grid-template-columns: 55px 1fr 1.1fr 25px;
+    gap: 20px;
+  }
+}
+
+
+@media (max-width: 850px) {
+
+  .leadership-hero,
+  .leadership-hero-inner {
+    min-height: 620px;
+  }
+
+  .leadership-hero-content h1 {
+    font-size: clamp(52px, 9vw, 75px);
+  }
+
+  .leadership-philosophy {
+    padding: 90px 0;
+  }
+
+  .leadership-philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .leadership-philosophy-visual {
+    min-height: 530px;
+  }
+
+  .leadership-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .leadership-section-heading>p {
+    max-width: 650px;
+  }
+
+  .leadership-pillar-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .leadership-pillar-card:last-child {
+    grid-column: span 2;
+  }
+
+  .leadership-principle-row {
+    grid-template-columns: 45px 1fr 25px;
+    gap: 16px;
+  }
+
+  .leadership-principle-row p {
+    grid-column: 2 / 3;
+  }
+
+  .leadership-principle-arrow {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .leadership-approach-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leadership-approach-card,
+  .leadership-approach-card:first-child {
+    min-height: 240px;
+    padding: 30px 25px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .leadership-approach-card:last-child {
+    border-bottom: 0;
+  }
+
+  .leadership-approach-content {
+    max-width: 600px;
+  }
+
+  .leadership-connected-footer {
+    gap: 15px;
+  }
+
+  .leadership-connected-footer p {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .leadership-hero,
+  .leadership-hero-inner {
+    min-height: 610px;
+  }
+
+  .leadership-hero-bg {
+    background-position: 60% center;
+  }
+
+  .leadership-hero-content h1 {
+    margin-top: 23px;
+    font-size: 49px;
+    letter-spacing: -2.5px;
+  }
+
+  .leadership-hero-content p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .leadership-hero-bottom {
+    bottom: 25px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .leadership-hero-bottom span:last-child {
+    text-align: right;
+  }
+
+  .leadership-primary-link {
+    gap: 18px;
+    padding: 14px 16px;
+  }
+
+  .leadership-philosophy {
+    padding: 75px 0;
+  }
+
+  .leadership-philosophy-visual {
+    min-height: 410px;
+  }
+
+  .leadership-philosophy-image {
+    right: 23px;
+    bottom: 30px;
+  }
+
+  .leadership-philosophy-stamp {
+    width: 110px;
+    height: 110px;
+    bottom: 52px;
+    font-size: 9px;
+  }
+
+  .leadership-philosophy-stamp strong {
+    font-size: 17px;
+  }
+
+  .leadership-philosophy-content h2 {
+    font-size: 36px;
+    letter-spacing: -1.2px;
+  }
+
+  .leadership-philosophy-content>p {
+    font-size: 14px;
+  }
+
+  .leadership-mindset {
+    padding: 75px 0;
+  }
+
+  .leadership-section-heading h2,
+  .leadership-principles-heading h2 {
+    font-size: 42px;
+    letter-spacing: -1.5px;
+  }
+
+  .leadership-pillar-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .leadership-pillar-card,
+  .leadership-pillar-card:last-child {
+    grid-column: auto;
+    min-height: auto;
+    padding: 28px 25px 38px;
+  }
+
+  .leadership-pillar-card h3 {
+    margin-top: 30px;
+  }
+
+  .leadership-principles {
+    padding: 80px 0;
+  }
+
+  .leadership-principles-heading {
+    margin-bottom: 40px;
+  }
+
+  .leadership-principle-row {
+    grid-template-columns: 35px 1fr 20px;
+    gap: 12px;
+    padding: 25px 3px;
+  }
+
+  .leadership-principle-row h3 {
+    font-size: 16px;
+  }
+
+  .leadership-principle-row p {
+    font-size: 12px;
+  }
+
+  .leadership-connected {
+    padding: 80px 0 65px;
+  }
+
+  .leadership-connected-heading h2 {
+    font-size: 43px;
+    letter-spacing: -1.5px;
+  }
+
+  .leadership-approach-card,
+  .leadership-approach-card:first-child {
+    min-height: 230px;
+    padding: 25px 18px;
+  }
+
+  .leadership-approach-card h3 {
+    font-size: 22px;
+  }
+
+  .leadership-connected-footer>span {
+    width: 20px;
+  }
+
+  .leadership-connected-footer p {
+    font-size: 8px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .leadership-future {
+    min-height: 550px;
+  }
+
+  .leadership-future-image {
+    background-position: 60% center;
+  }
+
+  .leadership-future-inner {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .leadership-future h2 {
+    font-size: 49px;
+    letter-spacing: -2px;
+  }
+
+  .leadership-future p {
+    font-size: 14px;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  .leadership-page *,
+  .leadership-page *::before,
+  .leadership-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

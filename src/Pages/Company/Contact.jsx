@@ -1,4 +1,4 @@
-import HomeCTA from "../components/Home/CTA"
+import HomeCTA from "../../components/Home/CTA"
 
 function Contact() {
   const handleSubmit = (e) => {

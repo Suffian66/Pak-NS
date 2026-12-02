@@ -1,5 +1,5 @@
 import React from "react";
-import HomeCTA from "../components/Home/CTA";
+import HomeCTA from "../../components/Home/CTA";
 
 /* Reusable section heading */
 const SectionHeading = ({ eyebrow, title, description, light = false }) => (

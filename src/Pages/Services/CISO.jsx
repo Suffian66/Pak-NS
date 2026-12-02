@@ -1,558 +1,472 @@
 
+import React from "react";
 import { Link } from "react-router-dom";
 import HomeCTA from "../../components/Home/CTA";
 
-const services = [
+const capabilities = [
   {
     number: "01",
-    tag: "VIRTUAL SECURITY LEADERSHIP",
-    title: "Virtual CISO Leadership & Governance",
+    title: "Virtual CISO Leadership",
     description:
-      "Get access to strategic information security leadership without the cost and commitment of a full-time executive appointment. Our vCISO service helps establish direction, strengthen accountability and connect security priorities with your organization's business objectives.",
-    points: [
-      "Virtual CISO leadership and ongoing security advisory",
-      "Information security strategy and governance",
-      "Security roles, responsibilities and accountability",
-      "Executive-level security reporting and guidance",
-      "Security committee and management review support",
-      "Alignment of security priorities with business objectives",
+      "Bring experienced information security leadership into your organization without the need for a full-time CISO appointment.",
+    responsibilities: [
+      "Security leadership and direction",
+      "Governance structure and accountability",
+      "Executive-level security reporting",
+      "Security priorities and decision support",
     ],
-    outcome:
-      "Consistent security leadership, clearer accountability and informed decision-making.",
-    className: "consultancy-vciso-leadership",
-    image: "/images/vciso-leadership.jpg",
   },
   {
     number: "02",
-    tag: "SECURITY STRATEGY & DEVELOPMENT",
-    title: "Security Strategy & Program Development",
+    title: "Security Strategy & Programs",
     description:
-      "A successful security program needs a clear direction, defined priorities and a practical roadmap. We help organizations assess their current security position and develop a structured program that supports their operational needs and long-term objectives.",
-    points: [
-      "Current security posture and maturity reviews",
-      "Information security strategy development",
-      "Security program roadmaps and improvement plans",
-      "Information security policies and procedures",
-      "Security framework alignment and control planning",
-      "Security awareness and organizational engagement",
+      "Build a structured security program that connects business objectives, security priorities, policies, and practical implementation plans.",
+    responsibilities: [
+      "Security posture and maturity reviews",
+      "Security strategy and roadmap development",
+      "Policies, standards and procedures",
+      "Security awareness and alignment",
     ],
-    outcome:
-      "A structured security program with defined priorities and a practical improvement roadmap.",
-    className: "consultancy-security-strategy",
-    image: "/images/security-strategy.jpg",
   },
   {
     number: "03",
-    tag: "RISK, COMPLIANCE & ASSURANCE",
-    title: "Security Risk & Compliance Management",
+    title: "Risk & Compliance Management",
     description:
-      "Understand your information security risks and take a structured approach to managing them. We support organizations in developing risk management practices, evaluating control environments and aligning security programs with relevant standards and regulatory requirements.",
-    points: [
+      "Understand your organization's security risks, identify control gaps, and establish a practical approach to managing compliance obligations.",
+    responsibilities: [
       "Information security risk assessments",
-      "Risk treatment planning and follow-up",
-      "ISO 27001 and ISMS advisory support",
-      "Security control reviews and gap assessments",
-      "Compliance readiness and improvement guidance",
-      "Risk registers, reporting and management oversight",
+      "Risk treatment and mitigation planning",
+      "ISO 27001 and ISMS advisory",
+      "Control reviews and compliance readiness",
     ],
-    outcome:
-      "Improved risk visibility, stronger control oversight and a more organized approach to compliance.",
-    className: "consultancy-security-risk",
-    image: "/images/security-risk.jpg",
   },
   {
     number: "04",
-    tag: "SECURITY OPERATIONS & OVERSIGHT",
-    title: "Security Program Oversight & Improvement",
+    title: "Security Program Oversight",
     description:
-      "Security is not a one-time project. It requires regular oversight, performance monitoring and continuous improvement. We help organizations review their security initiatives, track progress and maintain focus on the risks and priorities that matter most.",
-    points: [
-      "Security program performance and progress reviews",
-      "Security initiative and action-plan oversight",
-      "Incident response governance and coordination guidance",
-      "Third-party and supplier security oversight",
-      "Security metrics, dashboards and management reporting",
-      "Continual improvement recommendations",
+      "Maintain visibility over security initiatives, track progress, and continuously improve your organization's security governance.",
+    responsibilities: [
+      "Security initiative and action-plan reviews",
+      "Program progress and performance reporting",
+      "Incident response governance guidance",
+      "Third-party risk oversight and improvement",
     ],
-    outcome:
-      "Better visibility of security performance and a program that continues to evolve.",
-    className: "consultancy-security-oversight",
-    image: "/images/security-oversight.jpg",
   },
 ];
 
-const engagementSteps = [
+const engagementStages = [
   {
     number: "01",
-    title: "Understand",
+    title: "Discover",
+    subtitle: "Understand the business",
     description:
-      "We learn about your organization, business objectives, existing security arrangements, technology environment and expectations from a vCISO engagement.",
+      "We learn about your organization, operating environment, business priorities, and existing security arrangements.",
   },
   {
     number: "02",
     title: "Assess",
+    subtitle: "Establish the current position",
     description:
-      "We review your security posture, governance practices, risk exposure and existing controls to identify gaps and establish improvement priorities.",
+      "We review security governance, risk exposure, existing controls, and areas that need management attention.",
   },
   {
     number: "03",
     title: "Strategize",
+    subtitle: "Define the direction",
     description:
-      "We develop a security roadmap, define program priorities and establish the policies, governance practices and initiatives needed to move forward.",
+      "We develop a prioritized security strategy, practical roadmap, and governance approach aligned with business needs.",
   },
   {
     number: "04",
-    title: "Lead & Improve",
+    title: "Govern",
+    subtitle: "Guide continuous progress",
     description:
-      "We provide ongoing advisory and program oversight, review progress, support management decisions and help refine your security program as needs evolve.",
+      "We support ongoing oversight, review progress, report priorities, and help keep the security program moving forward.",
   },
 ];
 
 const outcomes = [
   {
     number: "01",
-    title: "Access to Security Leadership",
+    title: "Security Leadership",
     description:
-      "Gain strategic security guidance and executive-level oversight without appointing a full-time CISO.",
-    image: "/images/vciso-outcome-leadership.jpg",
+      "Clear ownership, informed decisions, and executive-level direction for information security.",
   },
   {
     number: "02",
-    title: "Clear Security Direction",
+    title: "Strategic Direction",
     description:
-      "Establish priorities, responsibilities and a practical roadmap for strengthening your security program.",
-    image: "/images/vciso-outcome-strategy.jpg",
+      "A structured roadmap that connects security priorities with organizational objectives.",
   },
   {
     number: "03",
-    title: "Stronger Risk Governance",
+    title: "Risk Visibility",
     description:
-      "Improve risk visibility, management oversight and alignment with relevant security requirements.",
-    image: "/images/vciso-outcome-governance.jpg",
+      "Better understanding of security risks, control gaps, and areas requiring attention.",
   },
   {
     number: "04",
     title: "Continuous Improvement",
     description:
-      "Maintain momentum through regular reviews, progress monitoring and ongoing security program development.",
-    image: "/images/vciso-outcome-improvement.jpg",
+      "Ongoing governance and oversight to support a more mature security program.",
   },
 ];
 
-function VCISO() {
+function ArrowIcon() {
   return (
-    <div className="consultancy-page vciso-page">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M4.75 12h14.5M13 5.75 19.25 12 13 18.25"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
-      {/* HERO */}
-      <section className="consultancy-hero">
-        <div className="consultancy-hero-background" />
-        <div className="consultancy-hero-overlay" />
-        <div className="consultancy-hero-grid" />
+function ShieldIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M12 2.8 19.2 5.6v5.8c0 4.7-3 8.1-7.2 9.8-4.2-1.7-7.2-5.1-7.2-9.8V5.6L12 2.8Z"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+      <path
+        d="m8.8 12 2.1 2.1 4.4-4.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
-        <div className="consultancy-container consultancy-hero-layout">
-          <div className="consultancy-hero-content">
-            <div className="consultancy-eyebrow consultancy-eyebrow-light">
-              <span />
-              vCISO & SECURITY PROGRAMS
-            </div>
+function SectionEyebrow({ children, light = false }) {
+  return (
+    <div className={`vciso-eyebrow${light ? " vciso-eyebrow-light" : ""}`}>
+      <span />
+      {children}
+    </div>
+  );
+}
+
+export default function VCISOSecurityPrograms() {
+  return (
+    <main className="vciso-page">
+
+      {/* SECTION 1 — HERO */}
+      <section className="vciso-hero">
+        <div className="vciso-hero-overlay" />
+        <div className="vciso-hero-grid" />
+
+        <div className="vciso-container vciso-hero-inner">
+          <div className="vciso-hero-content">
+            <SectionEyebrow light>
+              VIRTUAL CISO & SECURITY PROGRAMS
+            </SectionEyebrow>
 
             <h1>
-              Strategic Security Leadership.
-              <span> A Stronger Security Program.</span>
+              Lead Security.
+              <br />
+              <span>Build Confidence.</span>
+              <br />
+              Govern with Purpose.
             </h1>
 
             <p>
-              Build a more structured approach to information security
-              with experienced leadership, practical strategy and
-              ongoing program oversight. PAKNS helps organizations
-              strengthen security governance, manage risks and align
-              cybersecurity priorities with business objectives.
+              Strategic cybersecurity leadership and structured security
+              programs that help organizations understand risk, establish
+              direction, and strengthen security governance.
             </p>
 
-            <div className="consultancy-hero-actions">
-              <a
-                href="#consultancy-services"
-                className="consultancy-button-primary"
-              >
-                Explore Our Programs
-                <span>↗</span>
-              </a>
-
-              <Link to="/contact" className="consultancy-button-outline">
-                Discuss Your Requirements
+            <div className="vciso-hero-actions">
+              <Link to="/contact" className="vciso-btn vciso-btn-primary">
+                Discuss Your Security Needs <ArrowIcon />
               </Link>
+
+              <a href="#vciso-capabilities" className="vciso-text-link">
+                Explore Our Capabilities <span>↓</span>
+              </a>
             </div>
 
-            <div className="consultancy-hero-proof">
-              <div>
-                <span className="proof-dot" />
-                VIRTUAL CISO LEADERSHIP
-              </div>
-              <div>
-                <span className="proof-dot" />
-                SECURITY GOVERNANCE
-              </div>
-              <div>
-                <span className="proof-dot" />
-                RISK & COMPLIANCE
-              </div>
+            <div className="vciso-hero-trust">
+              <span>EXECUTIVE-LEVEL GUIDANCE</span>
+              <i />
+              <span>RISK-LED STRATEGY</span>
+              <i />
+              <span>CONTINUOUS OVERSIGHT</span>
             </div>
+          </div>
+
+          <div className="vciso-hero-side">
+            <div className="vciso-hero-side-line" />
+            <span>CYBERSECURITY LEADERSHIP</span>
+            <strong>Strategy. Risk. Governance.</strong>
           </div>
         </div>
 
-        <div className="consultancy-hero-bottom">
-          <div className="consultancy-container">
-            <span>01 / SECURITY LEADERSHIP</span>
-            <span>STRATEGY. GOVERNANCE. CONTINUOUS IMPROVEMENT.</span>
-          </div>
-        </div>
-      </section>
-
-      {/* INTRODUCTION */}
-      <section className="consultancy-intro">
-        <div className="consultancy-container">
-          <div className="consultancy-intro-layout">
-
-            <div className="consultancy-intro-heading">
-              <div className="consultancy-eyebrow">
-                <span />
-                SECURITY LEADERSHIP THAT MOVES BUSINESS FORWARD
-              </div>
-
-              <div className="consultancy-intro-heading-main">
-                <span className="consultancy-intro-index">
-                  01 / OUR APPROACH
-                </span>
-
-                <h2>
-                  Security Needs
-                  <span>More Than</span>
-                  <strong>Technology.</strong>
-                  <strong>It Needs Direction.</strong>
-                </h2>
-
-                <div className="consultancy-intro-heading-line">
-                  <span />
-                  <span />
-                </div>
-              </div>
-            </div>
-
-            <div className="consultancy-intro-copy">
-              <div className="consultancy-intro-lead-wrap">
-                <span className="consultancy-intro-quote">“</span>
-
-                <p className="consultancy-intro-lead">
-                  Effective cybersecurity starts with leadership,
-                  clear priorities and a program that evolves
-                  with your business.
-                </p>
-              </div>
-
-              <p>
-                Organizations need more than security tools and
-                technical controls to manage today's information
-                security challenges. They need a clear strategy,
-                effective governance and informed leadership to
-                ensure security remains connected to business
-                priorities.
-              </p>
-
-              <p>
-                Through our Virtual Chief Information Security
-                Officer (vCISO) services, PAKNS provides strategic
-                security guidance and ongoing advisory support.
-                We help organizations establish security programs,
-                understand risks, improve governance and develop
-                a practical roadmap for continuous improvement.
-              </p>
-
-              <div className="consultancy-intro-signature">
-                <span className="consultancy-intro-signature-line" />
-                <span>
-                  LEADERSHIP WITH PURPOSE. SECURITY WITH DIRECTION.
-                </span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      {/* FOUR SECURITY PROGRAM AREAS */}
-      <section
-        className="consultancy-services"
-        id="consultancy-services"
-      >
-        <div className="consultancy-container">
-          <div className="consultancy-section-heading">
+        <div className="vciso-hero-bottom">
+          <div className="vciso-container vciso-hero-bottom-inner">
             <div>
-              <div className="consultancy-eyebrow">
-                <span />
-                OUR vCISO & SECURITY EXPERTISE
-              </div>
+              <span>01</span>
+              <strong>LEADERSHIP</strong>
+            </div>
+            <div>
+              <span>02</span>
+              <strong>STRATEGY</strong>
+            </div>
+            <div>
+              <span>03</span>
+              <strong>RISK & COMPLIANCE</strong>
+            </div>
+            <div>
+              <span>04</span>
+              <strong>PROGRAM GOVERNANCE</strong>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      {/* SECTION 2 — INTRODUCTION */}
+      <section className="vciso-intro">
+        <div className="vciso-intro-bg" />
+        <div className="vciso-intro-shape vciso-intro-shape-one" />
+        <div className="vciso-intro-shape vciso-intro-shape-two" />
+
+        <div className="vciso-container vciso-intro-layout">
+          <div className="vciso-intro-heading">
+            <SectionEyebrow>SECURITY LEADERSHIP</SectionEyebrow>
+
+            <h2>
+              Cybersecurity Needs an
+              <em> Executive Strategy.</em>
+            </h2>
+
+            <div className="vciso-intro-index">
+              VIRTUAL CISO / 01
+            </div>
+          </div>
+
+          <div className="vciso-intro-copy">
+            <div className="vciso-quote-mark">“</div>
+
+            <h3>
+              Security is not simply a technology function. It is a business
+              responsibility.
+            </h3>
+
+            <p>
+              Organizations need more than isolated security tools and
+              individual technical activities. They need clear leadership,
+              informed decision-making, defined accountability, and a
+              coordinated approach to managing information security.
+            </p>
+
+            <p>
+              PAKNS provides Virtual CISO advisory and security program
+              services to help organizations establish this direction. We
+              work alongside management and relevant teams to shape security
+              priorities, guide risk management, and support the development
+              of a sustainable security governance framework.
+            </p>
+
+            <div className="vciso-intro-signature">
+              <span />
+              <strong>SECURITY LEADERSHIP. ALIGNED WITH BUSINESS.</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3 — WHAT WE DO */}
+      <section className="vciso-capabilities" id="vciso-capabilities">
+        <div className="vciso-container">
+          <div className="vciso-section-heading">
+            <div>
+              <SectionEyebrow>WHAT WE DO</SectionEyebrow>
               <h2>
-                Security Leadership.
-                <span> Across Every Priority.</span>
+                Strategic Security.
+                <br />
+                <em>Practical Leadership.</em>
               </h2>
             </div>
 
             <p>
-              Our vCISO and security program services bring together
-              leadership, strategy, risk management and ongoing
-              oversight to help organizations develop a more
-              structured and effective security environment.
+              Our vCISO services bring together leadership, strategy, risk
+              management, and ongoing program oversight under a coordinated
+              security approach.
             </p>
           </div>
 
-          <div className="consultancy-service-list">
-            {services.map((service) => (
-              <article
-                className={`consultancy-service-card ${service.className}`}
-                key={service.number}
-              >
-                <div
-                  className="consultancy-service-visual"
-                  style={{
-                    backgroundImage: `url(${service.image})`,
-                  }}
-                >
-                  <span className="service-card-number">
-                    {service.number}
-                  </span>
+          <div className="vciso-capabilities-layout">
+            <div className="vciso-capability-list">
+              {capabilities.map((item) => (
+                <article className="vciso-capability-item" key={item.number}>
+                  <div className="vciso-capability-number">
+                    {item.number}
+                  </div>
 
-                  <span className="service-card-watermark">
-                    {service.number}
-                  </span>
-
-                  <span className="service-card-vertical">
-                    PAKNS / SECURITY
-                  </span>
-                </div>
-
-                <div className="consultancy-service-content">
-                  <span className="consultancy-service-tag">
-                    {service.tag}
-                  </span>
-
-                  <h3>{service.title}</h3>
-
-                  <p>{service.description}</p>
-
-                  <div className="consultancy-service-points">
-                    <h4>WHAT WE HELP YOU ADDRESS</h4>
+                  <div className="vciso-capability-content">
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
 
                     <ul>
-                      {service.points.map((point) => (
-                        <li key={point}>
-                          <span>↗</span>
-                          {point}
+                      {item.responsibilities.map((responsibility) => (
+                        <li key={responsibility}>
+                          <span>+</span>
+                          {responsibility}
                         </li>
                       ))}
                     </ul>
                   </div>
 
-                  <div className="consultancy-service-outcome">
-                    <span>THE OUTCOME</span>
-                    <strong>{service.outcome}</strong>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ENGAGEMENT APPROACH */}
-      <section className="consultancy-approach">
-        <div className="consultancy-container">
-
-          <div className="consultancy-approach-heading">
-            <div>
-              <div className="consultancy-eyebrow">
-                <span />
-                A STRUCTURED SECURITY JOURNEY
-              </div>
-
-              <h2>
-                From Security Challenges
-                <span> To Strategic Leadership.</span>
-              </h2>
-            </div>
-
-            <p>
-              Every organization has a different security maturity
-              level and different priorities. Our engagement approach
-              establishes a clear starting point and builds a practical
-              path towards stronger security governance.
-            </p>
-          </div>
-
-          <div className="consultancy-steps">
-            <div className="consultancy-steps-track">
-              <span />
-            </div>
-
-            {engagementSteps.map((step, index) => (
-              <article
-                className="consultancy-step"
-                key={step.number}
-              >
-                <div className="consultancy-step-marker">
-                  <span>{step.number}</span>
-                </div>
-
-                <div className="consultancy-step-card">
-                  <div className="consultancy-step-card-top">
-                    <span>STAGE {step.number}</span>
-
-                    <div className="consultancy-step-icon">
-                      {index === 0 && (
-                        <svg viewBox="0 0 24 24" fill="none">
-                          <circle cx="10.5" cy="10.5" r="6.5" />
-                          <path d="m15.5 15.5 5 5M8 10.5h5M10.5 8v5" />
-                        </svg>
-                      )}
-
-                      {index === 1 && (
-                        <svg viewBox="0 0 24 24" fill="none">
-                          <path d="M12 3 20 6v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-3Z" />
-                          <path d="m8.5 12 2.3 2.3 4.7-5" />
-                        </svg>
-                      )}
-
-                      {index === 2 && (
-                        <svg viewBox="0 0 24 24" fill="none">
-                          <path d="M4 19h16M6 16l4-5 3 2 5-7" />
-                          <path d="M14 6h4v4" />
-                          <circle cx="6" cy="16" r="1" />
-                        </svg>
-                      )}
-
-                      {index === 3 && (
-                        <svg viewBox="0 0 24 24" fill="none">
-                          <path d="M4 12.5 9 17l11-11" />
-                          <circle cx="12" cy="12" r="9" />
-                        </svg>
-                      )}
-                    </div>
-                  </div>
-
-                  <h3>{step.title}</h3>
-
-                  <p>{step.description}</p>
-
-                  <div className="consultancy-step-card-bottom">
-                    <span>PAKNS / SECURITY ADVISORY</span>
-                    <span className="consultancy-step-arrow">↗</span>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="consultancy-approach-footer">
-            <div className="consultancy-approach-footer-label">
-              <span>OUR COMMITMENT</span>
-              <strong>Leadership that stays involved.</strong>
-            </div>
-
-            <div className="consultancy-approach-footer-process">
-              <span>Understand</span>
-              <i>→</i>
-              <span>Assess</span>
-              <i>→</i>
-              <span>Strategize</span>
-              <i>→</i>
-              <span>Improve</span>
-            </div>
-
-            <div className="consultancy-approach-footer-mark">
-              PAKNS
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      {/* BUSINESS OUTCOMES */}
-      <section className="consultancy-outcomes">
-        <div className="consultancy-outcomes-decoration" />
-
-        <div className="consultancy-container">
-          <div className="consultancy-outcomes-layout">
-
-            <div className="consultancy-outcomes-intro">
-              <div className="consultancy-eyebrow">
-                <span />
-                THE VALUE OF SECURITY LEADERSHIP
-              </div>
-
-              <h2>
-                Beyond Security Controls.
-                <span> Stronger Business Confidence.</span>
-              </h2>
-
-              <p>
-                A well-directed security program helps organizations
-                make better decisions, manage risks and maintain
-                a clear view of their security priorities. Our goal
-                is to bring leadership, structure and continuity
-                to your security journey.
-              </p>
-
-              <Link to="/contact" className="consultancy-text-link">
-                Discuss Your Requirements <span>↗</span>
-              </Link>
-
-              <div className="consultancy-outcomes-note">
-                <span className="consultancy-outcomes-note-line" />
-                <span>SECURITY LEADERSHIP THAT CREATES VALUE</span>
-              </div>
-            </div>
-
-            <div className="consultancy-outcome-grid">
-              {outcomes.map((item) => (
-                <article
-                  className="consultancy-outcome-card"
-                  key={item.number}
-                  style={{
-                    "--outcome-image": `url("${item.image}")`,
-                  }}
-                >
-                  <div className="consultancy-outcome-image" />
-
-                  <div className="consultancy-outcome-card-top">
-                    <span>{item.number}</span>
-                    <i>↗</i>
-                  </div>
-
-                  <div className="consultancy-outcome-card-content">
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
+                  <div className="vciso-capability-mark">
+                    <ArrowIcon />
                   </div>
                 </article>
               ))}
             </div>
 
+            <aside className="vciso-capability-visual">
+              <div className="vciso-capability-image">
+                <div className="vciso-image-overlay" />
+
+                <div className="vciso-image-caption">
+                  <span>SECURITY PROGRAMS</span>
+                  <h3>
+                    A Clearer View of
+                    <br />
+                    Your Security Priorities.
+                  </h3>
+                  <p>
+                    Leadership and governance that bring your security
+                    initiatives together.
+                  </p>
+                </div>
+              </div>
+
+              <div className="vciso-visual-note">
+                <div className="vciso-visual-note-icon">
+                  <ShieldIcon />
+                </div>
+                <div>
+                  <strong>Security with direction</strong>
+                  <span>Governance · Risk · Strategy</span>
+                </div>
+              </div>
+
+              <div className="vciso-visual-index">
+                <span>PAKNS</span>
+                <strong>02 / 04</strong>
+              </div>
+            </aside>
           </div>
         </div>
       </section>
 
-      {/* FINAL CTA */}
-      <HomeCTA
-        eyebrow="STRENGTHEN YOUR SECURITY LEADERSHIP"
-        title="Is Your Security Program Ready for What Comes Next?"
-        description="Whether you need virtual CISO leadership, a structured security roadmap or ongoing governance and risk oversight, PAKNS can help you take a more strategic approach to information security."
-        primaryText="Discuss Your Requirements"
-        primaryHref="/contact"
-        secondaryText="Explore Our Security Programs"
-        secondaryHref="#consultancy-services"
-      />
+      {/* SECTION 4 — ENGAGEMENT APPROACH */}
+      <section className="vciso-approach">
+        <div className="vciso-container">
+          <div className="vciso-approach-heading">
+            <div>
+              <SectionEyebrow>OUR ENGAGEMENT MODEL</SectionEyebrow>
+              <h2>
+                From Understanding
+                <br />
+                to <em>Ongoing Governance.</em>
+              </h2>
+            </div>
 
-    </div>
+            <p>
+              A structured engagement model that starts with understanding
+              your environment and evolves into strategic direction and
+              continuous security oversight.
+            </p>
+          </div>
+
+          <div className="vciso-process">
+            <div className="vciso-process-track">
+              <div className="vciso-process-track-fill" />
+            </div>
+
+            {engagementStages.map((stage) => (
+              <article className="vciso-process-step" key={stage.number}>
+                <div className="vciso-process-node">
+                  <span>{stage.number}</span>
+                </div>
+
+                <div className="vciso-process-content">
+                  <span className="vciso-process-label">
+                    PHASE {stage.number}
+                  </span>
+                  <h3>{stage.title}</h3>
+                  <strong>{stage.subtitle}</strong>
+                  <p>{stage.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 5 — VALUE / OUTCOMES */}
+      <section className="vciso-outcomes">
+        <div className="vciso-outcomes-bg" />
+        <div className="vciso-outcomes-overlay" />
+
+        <div className="vciso-container vciso-outcomes-inner">
+          <div className="vciso-outcomes-heading">
+            <SectionEyebrow light>
+              THE VALUE OF STRATEGIC SECURITY
+            </SectionEyebrow>
+
+            <h2>
+              Better Direction.
+              <br />
+              <em>Stronger Governance.</em>
+            </h2>
+
+            <p>
+              A well-governed security program gives leadership the structure
+              and visibility needed to make informed decisions and improve
+              security over time.
+            </p>
+          </div>
+
+          <div className="vciso-outcomes-grid">
+            {outcomes.map((outcome) => (
+              <article className="vciso-outcome-item" key={outcome.number}>
+                <span className="vciso-outcome-number">
+                  {outcome.number}
+                </span>
+
+                <div className="vciso-outcome-line" />
+
+                <h3>{outcome.title}</h3>
+                <p>{outcome.description}</p>
+
+                <span className="vciso-outcome-arrow">↗</span>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <HomeCTA
+  eyebrow="STRENGTHEN YOUR SECURITY LEADERSHIP"
+  title="Is Your Organization's Security Strategy Ready for What's Next?"
+  description="From Virtual CISO leadership and security strategy to risk management, compliance, and ongoing program governance, PAKNS can help you build a structured security program aligned with your business objectives."
+  primaryText="Discuss Your Security Needs"
+  primaryHref="/contact"
+  secondaryText="Explore Our Services"
+  secondaryHref="#vciso-capabilities"
+/>
+
+    </main>
   );
 }
-
-export default VCISO;

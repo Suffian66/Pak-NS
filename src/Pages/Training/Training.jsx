@@ -1316,51 +1316,6 @@ function ProfessionalTraining() {
 </section>
 
 
-      {/* LEARNING JOURNEY */}
-      {/* <section className="training-journey">
-        <div className="training-container">
-          <div className="training-journey-heading">
-            <span className="training-section-kicker">YOUR LEARNING JOURNEY</span>
-            <h2>From Training to Professional Recognition.</h2>
-            <p>
-              Understand the typical steps involved in progressing through a
-              PECB training and certification pathway.
-            </p>
-          </div>
-          <div className="training-journey-steps">
-            <article>
-              <span>01</span>
-              <div className="training-journey-icon"><TrainingIcon type="book" /></div>
-              <h3>Choose Your Course</h3>
-              <p>Identify the subject area and training level that align with your goals.</p>
-            </article>
-            <article>
-              <span>02</span>
-              <div className="training-journey-icon"><TrainingIcon type="classroom" /></div>
-              <h3>Complete Your Training</h3>
-              <p>Participate through the selected learning format and complete the training.</p>
-            </article>
-            <article>
-              <span>03</span>
-              <div className="training-journey-icon"><TrainingIcon type="certificate" /></div>
-              <h3>Take the Examination</h3>
-              <p>Where applicable, proceed to the relevant PECB examination.</p>
-            </article>
-            <article>
-              <span>04</span>
-              <div className="training-journey-icon"><TrainingIcon type="shield" /></div>
-              <h3>Apply for Certification</h3>
-              <p>Successful candidates may apply for certification, subject to the applicable requirements.</p>
-            </article>
-          </div>
-          <p className="training-journey-disclaimer">
-            Examination, experience and certification eligibility requirements
-            vary by credential. Refer to the relevant PECB course and
-            certification rules for full details.
-          </p>
-        </div>
-      </section> */}
-
       {/* PAKNS PARTNER */}
       <section className="training-partner">
         <div className="training-container training-partner-layout">
@@ -1394,86 +1349,7 @@ function ProfessionalTraining() {
         </div>
       </section>
 
-      {/* ENQUIRY */}
-      {/* <section className="training-enquiry" id="training-enquiry">
-        <div className="training-container training-enquiry-layout">
-          <div className="training-enquiry-copy">
-            <span className="training-section-kicker">LET'S PLAN YOUR NEXT STEP</span>
-            <h2>
-              Find the Training
-              <span> That's Right for You.</span>
-            </h2>
-            <p>
-              Tell us what you want to learn. Our team can help you explore
-              suitable training pathways, delivery formats and course
-              arrangements.
-            </p>
-            <div className="training-enquiry-aside">
-              <span><TrainingIcon type="certificate" /></span>
-              <div>
-                <strong>Not sure which course to choose?</strong>
-                <p>Share your professional goals and we can help you identify a suitable area to explore.</p>
-              </div>
-            </div>
-            <div className="training-enquiry-contact">
-              <span>PAKNS TRAINING ENQUIRIES</span>
-              <a href="mailto:info@pakns.com">info@pakns.com</a>
-              <a href="tel:+923333118404">+92-333-311-8404</a>
-            </div>
-          </div>
-
-          <form className="training-enquiry-form" onSubmit={handleSubmit}>
-            <div className="training-form-heading">
-              <div>
-                <span>TRAINING ENQUIRY</span>
-                <h3>Tell Us What You Need.</h3>
-              </div>
-              <span className="training-form-number">01</span>
-            </div>
-            <p>Complete the details below and our team can follow up with you.</p>
-
-            <div className="training-form-grid">
-              <label>
-                Full Name *
-                <input name="name" value={formData.name} onChange={updateForm} placeholder="Your full name" required />
-              </label>
-              <label>
-                Email Address *
-                <input type="email" name="email" value={formData.email} onChange={updateForm} placeholder="you@company.com" required />
-              </label>
-              <label>
-                Organization
-                <input name="organization" value={formData.organization} onChange={updateForm} placeholder="Company or organization" />
-              </label>
-              <label>
-                I am enquiring as
-                <select name="audience" value={formData.audience} onChange={updateForm}>
-                  <option>Individual professional</option>
-                  <option>Corporate representative</option>
-                  <option>Student</option>
-                  <option>Other</option>
-                </select>
-              </label>
-              <label className="training-form-full">
-                Training Subject
-                <select name="subject" value={formData.subject} onChange={updateForm}>
-                  {courseAreas.map((area) => <option key={area.id}>{area.label}</option>)}
-                  <option>Not sure yet</option>
-                </select>
-              </label>
-              <label className="training-form-full">
-                Your Requirements
-                <textarea name="message" value={formData.message} onChange={updateForm} placeholder="Tell us which course, training format or team requirements you would like to discuss." rows="4" />
-              </label>
-            </div>
-            <div className="training-form-bottom">
-              <span>* Required fields</span>
-              <button type="submit">Submit Training Enquiry <TrainingIcon type="arrow" /></button>
-            </div>
-          </form>
-        </div>
-      </section> */}
-
+      
       <HomeCTA
         eyebrow="INVEST IN KNOWLEDGE"
         title="The Next Step in Your Career Starts With Learning."
