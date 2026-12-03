@@ -10,47 +10,56 @@ const Hero = () => {
         <div className="pakns-hero-container">
           {/* Left Content */}
           <div className="pakns-hero-content">
+          <div className="hero-eyebrow">
+              {/* <span className="eyebrow-line"></span> */}
+              <span className="hero-eyebrow-heading">PAKISTAN NETWORK SOLUTIONS</span> 
+              {/* <span>•</span> ENTERPRISE SOLUTIONS <span>•</span> TRAINING */}
+            </div>
             <div className="hero-eyebrow">
               <span className="eyebrow-line"></span>
-              IT ADVISORY <span>•</span> ENTERPRISE SOLUTIONS <span>•</span> TRAINING
+              ADVISORY SERVICES <span>•</span> DIGITAL TRANSFORMATION <span>•</span> PROFESSIONAL TRAINING SERVICES
             </div>
 
             <h1>
-              Technology.
+              <span>Cyber Resilience</span>
               <br />
-              Governance.
+              IT Governance
               <br />
-              <span>Business Continuity.</span>
+              Technology (IT/OT)
+              <br />
+              <span>Professional Development</span>
             </h1>
-
+            <h3 className="hero-heading-2">Empowering Organizations Through Secure Digital Transformation and Resilience</h3>
             <p className="hero-description">
-              PAKNS empowers organizations with strategic IT advisory,
-              secure infrastructure, enterprise management systems,
-              and business continuity solutions. We also develop
-              workforce capabilities through specialized corporate
-              training programs.
+            Pakistan Network Solutions (PakNS) empowers organizations to navigate digital transformation,
+            strengthen cybersecurity, enhance IT/OT resilience, and ensure business continuity. We deliver
+            strategic consultancy, technology advisory, and enterprise solutions that help organizations
+            manage risks, secure critical infrastructure, and achieve sustainable business objectives.
+            {/* <br/><br/>
+            Beyond technology and consultancy, we strengthen workforce capabilities through professional
+            training, cybersecurity awareness, and industry-recognized certification programs. */}
             </p>
 
             <div className="hero-actions">
               <a href="#services" className="hero-btn-primary">
-                Explore Our Solutions
+                Explore Our Services
                 <span>↗</span>
               </a>
 
               <a href="#training" className="hero-btn-secondary">
-                Corporate Training
-                <span>→</span>
+                Professional Training
+                <span>↗</span>
               </a>
             </div>
 
-            <div className="hero-trust">
+            {/* <div className="hero-trust">
               <div className="trust-icon">✓</div>
               <span>Strategic IT Advisory</span>
               <div className="trust-divider"></div>
 
               <div className="trust-icon">✓</div>
               <span>Enterprise Solutions</span>
-            </div>
+            </div> */}
 
           </div>
 

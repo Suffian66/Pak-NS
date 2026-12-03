@@ -235,8 +235,8 @@ const Header = () => {
 
           {/* Desktop CTA */}
           <a href="/contact" className="nav-contact">
-            Let's Talk
-            <span>↗</span>
+            Get a Quote
+            {/* <span>↗</span> */}
           </a>
 
           {/* Mobile Toggle */}

@@ -11,18 +11,24 @@ const CompanyOverview = () => {
         <div className="pakns-overview-heading">
           <span className="pakns-overview-eyebrow">
             <span className="eyebrow-line"></span>
-            EMPOWERING BUSINESSES THROUGH TECHNOLOGY
+            PAKNS - YOUR TRUSTED PARTNER
           </span>
 
           <h2>
-            Technology That Moves
-            <span> Businesses Forward.</span>
+          Bridging Business Objectives
+            <span> Technology, and People</span>
           </h2>
 
           <p>
-            We combine technology, strategic IT consulting and professional
-            expertise to help organizations build secure, efficient and
-            future-ready operations.
+          Achieving business objectives requires the right strategy, skilled people,
+          effective processes, and appropriate technology. At Pakistan Network Solutions (PakNS), we
+          help organizations navigate these challenges through tailored consultancy and advisory services,
+          enabling them to strengthen governance, manage risks, enhance cybersecurity, and build
+          operational resilience.
+          <br /> <br />
+          We also empower professionals and organizations through industry-relevant training,
+          awareness, and internationally recognized certification programs, helping individuals develop
+          the knowledge and skills needed to succeed in an evolving business and technology landscape.
           </p>
         </div>
 
@@ -59,15 +65,15 @@ const CompanyOverview = () => {
                 </svg>
               </div>
 
-              <h3>End-to-End IT Solutions</h3>
+              <h3>Advisory & Managed Services</h3>
 
               <p>
-                From infrastructure and network security to enterprise
-                systems, we deliver technology solutions built around
-                your business needs.
+              We help organizations strengthen cybersecurity, governance, and
+              operational resilience through expert advisory and managed services covering IT/OT
+              security, GRC, Business Continuity, and Risk Management.
               </p>
 
-              <span className="overview-card-index">01 / SOLUTIONS</span>
+              <span className="overview-card-index">01 / SERVICES</span>
             </div>
 
             {/* Card 2 */}
@@ -80,15 +86,15 @@ const CompanyOverview = () => {
                 </svg>
               </div>
 
-              <h3>Trusted Partnerships</h3>
+              <h3>Digital Transformation</h3>
 
               <p>
-                Working with leading technology brands to bring
-                reliable, scalable and industry-recognized solutions
-                to our clients.
+              Simplify business operations with our user-friendly digital solutions,
+              including Automobile Management System (AMS) and Inventory Management System
+              (IMS), designed to improve efficiency and productivity.
               </p>
 
-              <span className="overview-card-index">02 / TRUST</span>
+              <span className="overview-card-index">02 / SOLUTIONS</span>
             </div>
 
             {/* Card 3 */}
@@ -105,9 +111,9 @@ const CompanyOverview = () => {
               <h3>Professional Development</h3>
 
               <p>
-                Equipping professionals and organizations with
-                practical knowledge, technical skills and
-                industry-relevant training.
+              Industry-recognized professional training, certification programs, and
+              customized awareness sessions to strengthen individual competencies and organizational
+              capabilities.
               </p>
 
               <span className="overview-card-index">03 / LEARNING</span>

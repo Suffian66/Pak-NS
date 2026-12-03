@@ -4,8 +4,8 @@ const TopBar = () => {
       <div className="pakns-topbar">
         <div className="pakns-topbar-container">
           <div className="topbar-message">
-            <span className="topbar-status-dot" />
-            <span>Empowering businesses through smarter technology</span>
+            {/* <span className="topbar-status-dot" /> */}
+            {/* <span>Empowering businesses through smarter technology</span> */}
           </div>
   
           <div className="topbar-contact">
@@ -13,7 +13,7 @@ const TopBar = () => {
               <span>✉</span> info@pakns.com
             </a>
             <span className="topbar-divider" />
-            <a href="/contact">Connect with our team <span>↗</span></a>
+            <a href="https://www.linkedin.com" target="_blank">Connect us on LinkedIn <span>↗</span></a>
           </div>
         </div>
       </div>

@@ -42,7 +42,7 @@ export default function PECBSection() {
   }, []);
 
   return (
-    <section className="pecb-section" ref={sectionRef}>
+    <section className="pecb-section" id="training" ref={sectionRef}>
       <div className="pecb-bg-grid" />
       <div className="pecb-glow pecb-glow-one" />
       <div className="pecb-glow pecb-glow-two" />

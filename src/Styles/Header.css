@@ -490,7 +490,7 @@
   gap: 16px;
 
   min-width: 135px;
-  padding: 15px 19px;
+  padding: 13px 17px;
 
   border: 1px solid var(--pakns-navy);
   border-radius: 5px;
@@ -500,7 +500,7 @@
       #0756BD);
 
   color: #FFFFFF;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 0.1px;
 
