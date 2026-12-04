@@ -3,60 +3,66 @@
 const reasons = [
   {
     number: "01",
-    title: "Governance-First Thinking",
+    title: "Automobile Business Management",
     description:
-      "We bring governance, risk and compliance into technology decisions, helping organizations build a stronger foundation.",
-    icon: "shield",
-    className: "why-card-governance",
+      "Simplify automobile business operations with better control over records, transactions, processes and business activities.",
+    icon: "car",
+    className: "why-card-automobile",
   },
   {
     number: "02",
-    title: "Strategy Meets Implementation",
+    title: "Transparency & Operational Control",
     description:
-      "We go beyond recommendations, helping turn technology plans into practical solutions and working systems.",
-    icon: "layers",
-    className: "why-card-implementation",
+      "Improve visibility into business activities and provide owners and investors with a more organized way to manage operations.",
+    icon: "chart",
+    className: "why-card-transparency",
   },
   {
     number: "03",
-    title: "Security & Resilience",
+    title: "Smart Home Security",
     description:
-      "We help organizations strengthen their security posture and prepare their operations for disruption.",
-    icon: "lock",
-    className: "why-card-security",
+      "Enhance household safety with modern security features designed to help families monitor activities and manage access.",
+    icon: "shield",
+    className: "why-card-home-security",
   },
   {
     number: "04",
-    title: "Knowledge That Empowers",
+    title: "Parental Control & Family Safety",
     description:
-      "Through professional and corporate training, we help teams develop the skills to manage technology with confidence.",
+      "Give parents greater control over access and activity management, supporting a safer and more controlled home environment.",
     icon: "users",
-    className: "why-card-training",
+    className: "why-card-parental",
   },
 ];
 
 const WhyIcon = ({ type }) => {
   const paths = {
+    car: (
+      <>
+        <path d="M5 17h14l1-5-2-5H6l-2 5 1 5Z" />
+        <path d="M4 12h16" />
+        <circle cx="7.5" cy="17.5" r="1.5" />
+        <circle cx="16.5" cy="17.5" r="1.5" />
+        <path d="M7 7l1-3h8l1 3" />
+      </>
+    ),
+    
+    chart: (
+      <>
+        <path d="M4 19V5" />
+        <path d="M4 19h17" />
+        <path d="m7 15 4-4 3 2 5-6" />
+        <path d="M16 7h3v3" />
+      </>
+    ),
+    
     shield: (
       <>
         <path d="M12 3 20 6v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-3Z" />
         <path d="m8.5 12 2.2 2.2 4.8-5" />
       </>
     ),
-    layers: (
-      <>
-        <path d="m12 3 9 5-9 5-9-5 9-5Z" />
-        <path d="m3 12 9 5 9-5" />
-        <path d="m3 16 9 5 9-5" />
-      </>
-    ),
-    lock: (
-      <>
-        <rect x="4" y="10" width="16" height="11" rx="2" />
-        <path d="M8 10V7a4 4 0 0 1 8 0v3" />
-        <path d="M12 14v3" />
-      </>
-    ),
+    
     users: (
       <>
         <circle cx="9" cy="8" r="3" />
@@ -91,23 +97,26 @@ const WhyChooseUs = () => {
         <div className="pakns-why-left">
           <div className="pakns-why-eyebrow">
             <span className="pakns-eyebrow-dot" />
-            WHY PAKNS
+            SOLUTIONS
           </div>
 
           <h2>
-            Technology Is Only
-            <span>Part of the Answer.</span>
-            <strong>We Make It Work for You.</strong>
+            Business Application
+            <span>and</span><strong>Home Security</strong>
           </h2>
-
+          <br />
+          <h3>1. Automobile Management System</h3>
           <p className="pakns-why-description">
-            Successful technology is about more than systems and
-            infrastructure. It takes the right strategy, strong
-            governance, security and people who know how to make
-            everything work together.
+          A smart solution designed to simplify automobile business operations, providing better
+          management, transparency, and convenience for business owners and investors.
           </p>
 
-          <div className="pakns-why-points">
+          <h3>2. Home Security & Parental Control</h3>
+          <p className="pakns-why-description">A modern home security solution featuring advanced parental controls, helping families
+            enhance home safety, monitor activities, and manage access with greater control and
+            peace of mind.</p>
+
+          {/* <div className="pakns-why-points">
             <div className="pakns-why-point">
               <span className="why-check">✓</span>
               <span>Business-focused technology decisions</span>
@@ -122,7 +131,7 @@ const WhyChooseUs = () => {
               <span className="why-check">✓</span>
               <span>Governance, security and capability development</span>
             </div>
-          </div>
+          </div> */}
 
           <a href="/contact" className="pakns-why-link">
             Let's Talk About Your Goals
@@ -196,8 +205,8 @@ const WhyChooseUs = () => {
             </div>
 
             <div>
-              <span>ONE CONNECTED APPROACH</span>
-              <h3>Advisory. Implementation. Empowerment.</h3>
+              <span>TECHNOLOGY THAT MAKES A DIFFERENCE</span>
+              <h3>Smarter Business. Safer Homes.</h3>
             </div>
 
             <div className="why-highlight-orbit" />

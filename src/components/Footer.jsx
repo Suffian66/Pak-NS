@@ -2,20 +2,20 @@
 import React from "react";
 
 const serviceLinks = [
-  { label: "IT Advisory & vCISO", href: "/services/it-advisory" },
-  { label: "Infrastructure & Networks", href: "/services/infrastructure-networks" },
-  { label: "Cybersecurity & Assurance", href: "/services/cybersecurity" },
-  { label: "Business Continuity (BCMS)", href: "/services/business-continuity" },
-  { label: "Enterprise Management Systems", href: "/services/management-systems" },
-  { label: "Cloud Services", href: "/services/cloud-services" },
-  { label: "Professional Training", href: "/services/pecb-training" },
+  { label: "Governance Risk & Compliance", href: "/services/resilience-programs" },
+  { label: "Business Continuity & Cyber Resilience", href: "/services/resilience-programs" },
+  { label: "vCISO & Security Programs", href: "/services/ciso" },
+  { label: "Cybersecurity", href: "/services/infrastructure" },
+  { label: "IT Infrastructure", href: "/services/infrastructure" },
+  { label: "Essential Home Security", href: "/services/ciso" },
+  { label: "Professional Development", href: "/professional-training" },
 ];
 
 const companyLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
-  { label: "Our Services", href: "/services" },
-  { label: "Meet Our Team", href: "/team" },
+  { label: "Our Services", href: "#services" },
+  { label: "Leadership", href: "#team" },
   { label: "Contact Us", href: "/contact" },
 ];
 
@@ -122,9 +122,9 @@ export default function Footer() {
             </a>
 
             <p className="footer-brand-description">
-            Empowering organizations through strategic IT advisory,
-            secure technology solutions, business continuity and
-            professional development.
+            Empowering organizations through strategic technology advisory, cybersecurity, GRC, IT/OT
+            resilience, business continuity, and professional development.
+
             </p>
 
 
@@ -150,7 +150,7 @@ export default function Footer() {
             </div>
 
             <span className="footer-brand-caption">
-              TECHNOLOGY. GOVERNANCE. PROGRESS.
+             TECHNOLOGY. GOVERNANCE. RESILIENCE.
             </span>
           </div>
 
@@ -173,7 +173,7 @@ export default function Footer() {
 
           {/* SERVICES */}
           <div className="footer-link-column footer-services-column">
-            <h3>Our Solutions</h3>
+            <h3>Our Services</h3>
             <span className="footer-heading-line" />
 
             <ul>
@@ -208,7 +208,7 @@ export default function Footer() {
               <div>
                 <small>EMAIL US</small>
                 <a href="mailto:YOUR_EMAIL_ADDRESS">
-                  YOUR_EMAIL_ADDRESS
+                  info@pakns.com
                 </a>
               </div>
             </div>
@@ -222,7 +222,7 @@ export default function Footer() {
               <div>
                 <small>CALL US</small>
                 <a href="tel:YOUR_PHONE_NUMBER">
-                  YOUR_PHONE_NUMBER
+                +92 333 311 8404
                 </a>
               </div>
             </div>
@@ -236,7 +236,7 @@ export default function Footer() {
               </span>
               <div>
                 <small>OUR LOCATION</small>
-                <span>YOUR BUSINESS ADDRESS</span>
+                <span>Karachi, Pakistan</span>
               </div>
             </div>
 
@@ -251,7 +251,7 @@ export default function Footer() {
         <div className="footer-bottom">
 
           <p>
-            © {new Date().getFullYear()} PAKNS. All rights reserved.
+            © {new Date().getFullYear()} 2019 - 2027 PakNS. All rights reserved.
           </p>
 
           <div className="footer-bottom-links">

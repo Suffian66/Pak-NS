@@ -16,9 +16,8 @@ const services = [
       "Business Continuity, Cyber Resilience (IT & OT)",
       "vCISO and relevant Security Program",
     ],
-    image:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
-    alt: "Digital global network representing technology strategy",
+    image:"/images/services-advisory.jpg",
+    alt: "Advisory & Managed Services",
   },
   {
     id: "02",
@@ -33,9 +32,8 @@ const services = [
       "Security Assurance (VA/PT)",
       "System Integration (SIEM, SOAR, DLP, EDR, and More",
     ],
-    image:
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85",
-    alt: "Enterprise server infrastructure",
+    image: "/images/services-cybersecurity.jpg",
+    alt: "Cyber Security Services",
   },
   {
     id: "03",
@@ -51,9 +49,8 @@ const services = [
       "Technology Disruption (Disaster Recovery)",
       "Network Security",
     ],
-    image:
-      "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
-    alt: "Cybersecurity technology and digital protection",
+    image: "/images/services-infrastructure.png",
+    alt: "IT Infrastructure",
   },
   {
     id: "04",
@@ -69,9 +66,8 @@ const services = [
       "Enterprise Resource Planning (ERP) Implementation",
       "Business Application & Security Solutions",
     ],
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85",
-    alt: "Business management analytics displayed on a screen",
+    image: "/images/services-digital.jpg",
+    alt: "Digital Transformation",
   },
   {
     id: "05",
@@ -87,9 +83,8 @@ const services = [
       "Professional Training (Accredited Trainers)",
       "Professional Certification Programs",
     ],
-    image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-    alt: "Modern corporate workplace",
+    image: "/images/services-professional.jpg",
+    alt: "Professional Development",
   },
 ];
 

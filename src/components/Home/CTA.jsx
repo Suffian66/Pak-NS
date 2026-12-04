@@ -3,8 +3,8 @@ import React from "react";
 
   const HomeCTA = ({
     eyebrow = "READY TO MOVE FORWARD?",
-    title = "Let's Build What's Next.",
-    description = "Let's turn your technology goals into meaningful business progress.",
+    title = "Let's Build a Secure and Resilient Future.",
+    description = "Let's turn your business challenges into opportunities through strategic consultancy, innovative technology, and professional expertise.",
     primaryText = "Start a Conversation",
     primaryHref = "/contact",
     secondaryText = "Explore Our Solutions",
@@ -47,7 +47,7 @@ import React from "react";
 
           <div className="cta-footnote">
             <span className="cta-footnote-line" />
-            STRATEGY · TECHNOLOGY · PROGRESS
+            STRATEGY · CYBERSECURITY · RESILIENCE · INNOVATION
           </div>
         </div>
 
