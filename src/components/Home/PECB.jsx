@@ -74,7 +74,7 @@ export default function PECBSection() {
           <div className="pecb-logo-wrap">
             <div className="pecb-logo-card">
               <div className="pecb-light-sweep" />
-              <img src="/images/PECB.png" alt="PECB Logo" />
+              <img src="/images/PECB-black.png" alt="PECB Logo" />
             </div>
 
             <span className="pecb-logo-caption">
