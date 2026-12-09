@@ -141,6 +141,15 @@ const Header = () => {
               </button>
 
               <div className="nav-dropdown-menu">
+              <a href="/services/ciso" onClick={closeMenu}>
+                  <span className="dropdown-item-number">02</span>
+                  <span>
+                    <strong>vCISO & Security Programs</strong>
+                    <small>Secure networks, infrastructure & cloud</small>
+                  </span>
+                  <span className="dropdown-item-arrow">↗</span>
+                </a>
+
                 <a href="/services/resilience-programs" onClick={closeMenu}>
                   <span className="dropdown-item-number">01</span>
                   <span>
@@ -150,23 +159,14 @@ const Header = () => {
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
-                <a href="/services/ciso" onClick={closeMenu}>
-                  <span className="dropdown-item-number">02</span>
-                  <span>
-                    <strong>vCISO & Security Programs</strong>
-                    <small>Secure networks, infrastructure & cloud</small>
-                  </span>
-                  <span className="dropdown-item-arrow">↗</span>
-                </a>
-
-                <a href="/services/business-applications" onClick={closeMenu}>
+                {/* <a href="/services/business-applications" onClick={closeMenu}>
                   <span className="dropdown-item-number">03</span>
                   <span>
                     <strong>Enterprise Systems & Business Applications</strong>
                     <small>Integrated systems for business operations</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
-                </a>
+                </a> */}
 
                 <a href="/services/infrastructure" onClick={closeMenu}>
                   <span className="dropdown-item-number">04</span>
@@ -211,20 +211,21 @@ const Header = () => {
               </button>
 
               <div className="nav-dropdown-menu">
-                <a href="/professional-training" onClick={closeMenu}>
-                  <span className="dropdown-item-number">01</span>
-                  <span>
-                    <strong>PECB Professional Training (Individual & Corporate)</strong>
-                    {/* <small>Governance, strategy & business continuity</small> */}
-                  </span>
-                  <span className="dropdown-item-arrow">↗</span>
-                </a>
 
                 <a href="/awareness-sessions" onClick={closeMenu}>
                   <span className="dropdown-item-number">02</span>
                   <span>
                     <strong>Awareness Sessions</strong>
                     {/* <small>Secure networks, infrastructure & cloud</small> */}
+                  </span>
+                  <span className="dropdown-item-arrow">↗</span>
+                </a>
+
+                <a href="/professional-training" onClick={closeMenu}>
+                  <span className="dropdown-item-number">01</span>
+                  <span>
+                    <strong>PECB Professional Training (Individual & Corporate)</strong>
+                    {/* <small>Governance, strategy & business continuity</small> */}
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>

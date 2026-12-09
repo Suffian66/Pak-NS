@@ -24,7 +24,7 @@ import About from './Pages/Company/About'
 import MainLayout from './components/Layout'
 import Contact from './Pages/Company/Contact'
 import Consultancy from './Pages/Services/Consultancy'
-import BusinessApplications from './Pages/Services/Business'
+// import BusinessApplications from './Pages/Services/Business'
 import ITInfrastructure from './Pages/Services/Infrastructure'
 import ProfessionalTraining from './Pages/Training/Training'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
@@ -47,10 +47,10 @@ function App() {
             path="/services/resilience-programs"
             element={<Consultancy />}
           />
-          <Route
+          {/* <Route
             path="/services/business-applications"
             element={<BusinessApplications />}
-          />
+          /> */}
           <Route
             path="/services/infrastructure"
             element={<ITInfrastructure />}
@@ -73,4 +73,4 @@ function App() {
   )
 }
 
-export default App
+export default App;
