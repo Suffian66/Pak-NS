@@ -73,6 +73,20 @@ const services = [
     ],
     image: "/images/network-security.webp"
   },
+  {
+    number: "06",
+    icon: "siem",
+    title: "SIEM Deployment",
+    intro:
+      "Implement centralized security monitoring to gain visibility into your IT environment, detect potential threats, and improve security incident response.",
+    details: [
+      "SIEM platform installation and configuration",
+      "Log collection, correlation, and monitoring",
+      "Security use cases, alerts, and dashboard configuration",
+      "Threat detection and incident monitoring support",
+    ],
+    image: "/images/siem.jpg"
+  },
 ];
 
 const capabilities = [
@@ -226,7 +240,7 @@ function ITInfrastructure() {
   <div className="infra-hero-container">
     <div className="infra-hero-copy">
       <span className="infra-eyebrow">
-        <span /> IT INFRASTRUCTURE SERVICES
+        <span /> IT INFRASTRUCTURE & SECURITY SERVICES
       </span>
 
       <h1>
@@ -235,9 +249,11 @@ function ITInfrastructure() {
       </h1>
 
       <p>
-        From servers and networks to cloud environments and disaster
-        recovery, PAKNS helps organizations build, manage and strengthen
-        the infrastructure that keeps business moving.
+      From servers and networks to cloud environments, SIEM monitoring, and
+      disaster recovery, PakNS helps organizations build, secure, monitor, and strengthen the IT
+      infrastructure that keeps business operations running efficiently. We deliver reliable technology
+      and security solutions to enhance visibility, protect critical systems, and ensure operational
+      continuity.
       </p>
 
       <div className="infra-hero-actions">
@@ -294,8 +310,8 @@ function ITInfrastructure() {
         </div>
 
         <h2>
-          Technology Should
-          <span> Work for Your Business.</span>
+        Technology Foundation 
+          <span> For Your Business.</span>
         </h2>
 
         <div className="infra-intro-heading-footer">
@@ -317,17 +333,15 @@ function ITInfrastructure() {
         </div>
 
         <p>
-          Managing IT infrastructure alongside your organization's daily
-          priorities can be challenging. PAKNS brings technical expertise
-          and practical implementation support together to help simplify
-          that responsibility.
+        Managing IT infrastructure while focusing on daily business priorities can be challenging. PakNS
+        combines technical expertise, strategic guidance, and practical implementation to simplify IT
+        operations and address your technology needs.
         </p>
 
         <p>
-          We work across core infrastructure areas to help establish
-          secure, available and efficient technology environments — giving
-          your people and business systems a dependable platform to work
-          from.
+        From Servers and Networks to Cloud services, Cybersecurity, SIEM monitoring, and Disaster
+        Recovery, we help establish secure, reliable, and efficient technology environments that keep
+        your business connected, protected, and running smoothly.
         </p>
 
         <a href="#infra-services" className="infra-text-link">
@@ -372,7 +386,7 @@ function ITInfrastructure() {
             <InfrastructureIcon type="shield" />
           </div>
           <div>
-            <strong>Security</strong>
+            <strong>Security & Monitoring</strong>
             <span>Protected environments</span>
           </div>
         </div>
@@ -414,7 +428,7 @@ function ITInfrastructure() {
 
         <h2>
           Core IT Infrastructure
-          <span> Services.</span>
+          <span> Security Services.</span>
         </h2>
       </div>
 

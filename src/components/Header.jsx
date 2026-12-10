@@ -40,9 +40,8 @@ const Header = () => {
             </a>
 
             <div
-              className={`nav-dropdown ${
-                solutionsOpen ? "dropdown-open" : ""
-              }`}
+              className={`nav-dropdown ${solutionsOpen ? "dropdown-open" : ""
+                }`}
             >
               <button
                 type="button"
@@ -74,7 +73,7 @@ const Header = () => {
                   <span className="dropdown-item-number">01</span>
                   <span>
                     <strong>Company Overview</strong>
-                    {/* <small>Governance, strategy & business continuity</small> */}
+                    <small>Who we are, what we do & our vision</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
@@ -83,37 +82,36 @@ const Header = () => {
                   <span className="dropdown-item-number">02</span>
                   <span>
                     <strong>Why PakNS?</strong>
-                    {/* <small>Secure networks, infrastructure & cloud</small> */}
+                    <small>Our expertise, approach & commitment</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
                 <a href="/leadership" onClick={closeMenu}>
-                  <span className="dropdown-item-number">02</span>
+                  <span className="dropdown-item-number">03</span>
                   <span>
                     <strong>Leadership</strong>
-                    {/* <small>Secure networks, infrastructure & cloud</small> */}
+                    <small>The people driving our vision forward</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
                 <a href="/contact" onClick={closeMenu}>
-                  <span className="dropdown-item-number">02</span>
+                  <span className="dropdown-item-number">04</span>
                   <span>
                     <strong>Contact</strong>
-                    {/* <small>Secure networks, infrastructure & cloud</small> */}
+                    <small>Let's connect and explore opportunities</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
               </div>
             </div>
 
-          
+
             {/* Solutions Dropdown */}
             <div
-              className={`nav-dropdown ${
-                solutionsOpen ? "dropdown-open" : ""
-              }`}
+              className={`nav-dropdown ${solutionsOpen ? "dropdown-open" : ""
+                }`}
             >
               <button
                 type="button"
@@ -122,7 +120,7 @@ const Header = () => {
                 aria-expanded={solutionsOpen}
                 aria-haspopup="true"
               >
-                IT Advisory & Consultancy
+                Services
                 <span className="dropdown-arrow" aria-hidden="true">
                   <svg
                     viewBox="0 0 20 20"
@@ -141,49 +139,39 @@ const Header = () => {
               </button>
 
               <div className="nav-dropdown-menu">
-              <a href="/services/ciso" onClick={closeMenu}>
-                  <span className="dropdown-item-number">02</span>
+                <a href="/services/ciso" onClick={closeMenu}>
+                  <span className="dropdown-item-number">01</span>
                   <span>
                     <strong>vCISO & Security Programs</strong>
-                    <small>Secure networks, infrastructure & cloud</small>
+                    <small>Strategic cybersecurity leadership & risk management</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
                 <a href="/services/resilience-programs" onClick={closeMenu}>
-                  <span className="dropdown-item-number">01</span>
+                  <span className="dropdown-item-number">02</span>
                   <span>
                     <strong>Business Continuity & Resilience Programs (IT & OT)</strong>
-                    <small>Governance, strategy & business continuity</small>
+                    <small>Operational resilience, continuity & recovery planning</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
-                {/* <a href="/services/business-applications" onClick={closeMenu}>
+                <a href="/services/infrastructure" onClick={closeMenu}>
                   <span className="dropdown-item-number">03</span>
                   <span>
-                    <strong>Enterprise Systems & Business Applications</strong>
-                    <small>Integrated systems for business operations</small>
-                  </span>
-                  <span className="dropdown-item-arrow">↗</span>
-                </a> */}
-
-                <a href="/services/infrastructure" onClick={closeMenu}>
-                  <span className="dropdown-item-number">04</span>
-                  <span>
                     <strong>IT Infrastructure & Security</strong>
-                    <small>Secure networks, infrastructure & cloud</small>
+                    <small>Secure, reliable networks, systems & cloud environments</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
               </div>
             </div>
 
-  
+
             <div
-              className={`nav-dropdown ${
-                solutionsOpen ? "dropdown-open" : ""
-              }`}
+              className={`nav-dropdown ${solutionsOpen ? "dropdown-open" : ""
+                }`}
             >
               <button
                 type="button"
@@ -213,19 +201,19 @@ const Header = () => {
               <div className="nav-dropdown-menu">
 
                 <a href="/awareness-sessions" onClick={closeMenu}>
-                  <span className="dropdown-item-number">02</span>
+                  <span className="dropdown-item-number">01</span>
                   <span>
                     <strong>Awareness Sessions</strong>
-                    {/* <small>Secure networks, infrastructure & cloud</small> */}
+                    <small>Build awareness & a trained personnel culture</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
 
                 <a href="/professional-training" onClick={closeMenu}>
-                  <span className="dropdown-item-number">01</span>
+                  <span className="dropdown-item-number">02</span>
                   <span>
                     <strong>PECB Professional Training (Individual & Corporate)</strong>
-                    {/* <small>Governance, strategy & business continuity</small> */}
+                    <small>Industry-recognized training & professional certification</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>
                 </a>
@@ -243,9 +231,8 @@ const Header = () => {
           {/* Mobile Toggle */}
           <button
             type="button"
-            className={`pakns-menu-toggle ${
-              menuOpen ? "menu-active" : ""
-            }`}
+            className={`pakns-menu-toggle ${menuOpen ? "menu-active" : ""
+              }`}
             onClick={() => {
               setMenuOpen((prev) => !prev);
               setSolutionsOpen(false);

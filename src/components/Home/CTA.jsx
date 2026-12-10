@@ -85,7 +85,7 @@ import React from "react";
           <div className="cta-floating-card cta-card-top">
             <span className="cta-card-icon">✳</span>
             <div>
-              <strong>STRATEGY</strong>
+              <strong>PLANNING</strong>
               <small>Think ahead</small>
             </div>
           </div>
@@ -93,7 +93,7 @@ import React from "react";
           <div className="cta-floating-card cta-card-bottom">
             <span className="cta-card-icon">⌘</span>
             <div>
-              <strong>INNOVATION</strong>
+              <strong>IMPLEMENTATION</strong>
               <small>Move forward</small>
             </div>
           </div>
