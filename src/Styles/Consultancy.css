@@ -1901,3 +1901,448 @@
     transform: none;
   }
 }
+
+/* =========================================================
+   BUSINESS CONTINUITY & CYBER RESILIENCE CONTENT ADDITIONS
+   Preserves the existing consultancy visual system.
+   ========================================================= */
+
+/* Five-phase implementation methodology */
+.consultancy-steps {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.consultancy-step-card {
+  padding-inline: 21px;
+}
+
+.consultancy-step-card h3 {
+  font-size: 19px;
+}
+
+/* Industries and standards */
+.consultancy-industries {
+  position: relative;
+  overflow: hidden;
+  padding: 105px 0 95px;
+  background:
+    radial-gradient(circle at 90% 12%, rgba(141, 187, 255, .13), transparent 30%),
+    #f7f9fc;
+}
+
+.consultancy-industries-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .7fr);
+  align-items: end;
+  gap: 65px;
+  margin-bottom: 42px;
+}
+
+.consultancy-industries-heading h2 {
+  margin: 22px 0 0;
+}
+
+.consultancy-industries-heading>p {
+  max-width: 470px;
+  margin: 0 0 5px;
+  color: #6a7b90;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.consultancy-industries-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid #dfe7f1;
+  border-left: 1px solid #dfe7f1;
+}
+
+.consultancy-industry-item {
+  min-height: 105px;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 18px;
+  border-right: 1px solid #dfe7f1;
+  border-bottom: 1px solid #dfe7f1;
+  background: rgba(255, 255, 255, .72);
+  transition: background .25s ease, transform .25s ease;
+}
+
+.consultancy-industry-item:hover {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.consultancy-industry-item>span {
+  color: #1769e8;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1px;
+}
+
+.consultancy-industry-item strong {
+  color: #183653;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.consultancy-industry-item i {
+  color: #1769e8;
+  font-size: 15px;
+  font-style: normal;
+}
+
+.consultancy-standards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 38px;
+  padding: 25px 30px;
+  border: 1px solid rgba(141, 187, 255, .16);
+  border-radius: 9px;
+  background: linear-gradient(110deg, #102944, #0b1e35 60%, #102c4b);
+}
+
+.consultancy-standards>span {
+  color: #8dbbff;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1.8px;
+}
+
+.consultancy-standards>div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.consultancy-standards strong {
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, .17);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+/* Responsive adjustments for the revised content */
+@media (max-width: 1100px) {
+  .consultancy-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .consultancy-industries-heading {
+    gap: 35px;
+  }
+
+  .consultancy-industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .consultancy-industries-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .consultancy-standards {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 700px) {
+  .consultancy-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .consultancy-industries {
+    padding: 75px 0;
+  }
+
+  .consultancy-industries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .consultancy-industry-item {
+    min-height: 78px;
+  }
+
+  .consultancy-standards {
+    padding: 23px 20px;
+  }
+
+  .consultancy-standards>div {
+    gap: 8px;
+  }
+
+  .consultancy-standards strong {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+}
+
+
+/* =========================================================
+   CONSULTANCY INTRO — LIGHT EDITORIAL REDESIGN
+   Scoped to the intro section only.
+========================================================= */
+.consultancy-intro {
+  padding: 92px 0 78px;
+  background:
+    radial-gradient(ellipse at 92% 8%, rgba(23, 105, 232, .075), transparent 30%),
+    radial-gradient(ellipse at 0% 78%, rgba(141, 187, 255, .12), transparent 28%),
+    linear-gradient(135deg, #fbfdff 0%, #f3f7fc 100%);
+}
+
+.consultancy-intro::before {
+  top: 70px;
+  right: -12px;
+  color: rgba(2, 94, 230, .035);
+  font-size: clamp(150px, 22vw, 330px);
+}
+
+.consultancy-intro-layout {
+  display: block;
+  padding-bottom: 0;
+}
+
+.consultancy-intro-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 35px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #dfe8f3;
+}
+
+.consultancy-intro .consultancy-eyebrow {
+  margin: 0;
+  color: #45617f;
+}
+
+.consultancy-intro-index {
+  margin: 0;
+  color: #8293aa;
+  white-space: nowrap;
+}
+
+.consultancy-intro-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: clamp(45px, 7vw, 105px);
+  align-items: center;
+  padding: 8px 0 54px;
+}
+
+.consultancy-intro-heading {
+  padding: 0;
+}
+
+.consultancy-intro-heading h2 {
+  max-width: 760px;
+  font-size: clamp(43px, 5.1vw, 72px);
+  line-height: 1.04;
+  letter-spacing: -3.2px;
+}
+
+.consultancy-intro-heading h2>span {
+  color: #1769e8;
+}
+
+.consultancy-intro-heading h2>strong {
+  display: block;
+  margin-top: 8px;
+  color: #6d7f96;
+  font-size: .57em;
+  font-weight: 650;
+  letter-spacing: -1.1px;
+}
+
+.consultancy-intro-heading-line {
+  margin-top: 29px;
+}
+
+.consultancy-intro-copy {
+  padding: 8px 0 8px 32px;
+  border-left: 2px solid #d7e5f7;
+}
+
+.consultancy-intro-lead-wrap {
+  margin-bottom: 20px;
+  padding-left: 27px;
+}
+
+.consultancy-intro-quote {
+  top: -16px;
+  color: #75a9f5;
+}
+
+.consultancy-intro-copy .consultancy-intro-lead {
+  color: #17385f;
+  font-size: clamp(19px, 1.8vw, 24px);
+  line-height: 1.48;
+}
+
+.consultancy-intro-copy>p:not(.consultancy-intro-lead) {
+  margin-bottom: 14px;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.consultancy-intro-pillars {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding-top: 27px;
+  border-top: 1px solid #dfe8f3;
+}
+
+.consultancy-intro-pillar {
+  position: relative;
+  min-height: 158px;
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  column-gap: 15px;
+  align-content: start;
+  padding: 23px 22px 20px;
+  overflow: hidden;
+  border: 1px solid #e1eaf5;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .82);
+  box-shadow: 0 12px 35px rgba(30, 66, 110, .045);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+.consultancy-intro-pillar:hover {
+  transform: translateY(-5px);
+  border-color: #b9d2f4;
+  box-shadow: 0 18px 38px rgba(30, 66, 110, .09);
+}
+
+.consultancy-intro-pillar-number {
+  grid-column: 1 / -1;
+  margin-bottom: 17px;
+  color: #8da2bd;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.consultancy-intro-pillar-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #1769e8;
+  background: #edf4ff;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.consultancy-intro-pillar h3 {
+  margin: 1px 0 7px;
+  color: #183452;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.consultancy-intro-pillar p {
+  margin: 0;
+  color: #718198;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.consultancy-intro-signature {
+  margin-top: 27px;
+}
+
+@media (max-width: 850px) {
+  .consultancy-intro-main {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .consultancy-intro-copy {
+    max-width: none;
+    padding: 5px 0 5px 24px;
+  }
+
+  .consultancy-intro-pillars {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .consultancy-intro {
+    padding: 65px 0 55px;
+  }
+
+  .consultancy-intro-topline {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 26px;
+  }
+
+  .consultancy-intro .consultancy-eyebrow {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .consultancy-intro-index {
+    font-size: 9px;
+  }
+
+  .consultancy-intro-main {
+    gap: 27px;
+    padding-bottom: 34px;
+  }
+
+  .consultancy-intro-heading h2 {
+    font-size: clamp(39px, 10vw, 52px);
+    letter-spacing: -2px;
+  }
+
+  .consultancy-intro-heading h2>strong {
+    font-size: .58em;
+    letter-spacing: -.7px;
+  }
+
+  .consultancy-intro-copy .consultancy-intro-lead {
+    font-size: 20px;
+  }
+
+  .consultancy-intro-copy>p:not(.consultancy-intro-lead) {
+    font-size: 12px;
+  }
+
+  .consultancy-intro-pillars {
+    grid-template-columns: 1fr;
+    gap: 11px;
+    padding-top: 20px;
+  }
+
+  .consultancy-intro-pillar {
+    min-height: auto;
+    padding: 19px;
+  }
+
+  .consultancy-intro-signature {
+    font-size: 8px;
+    letter-spacing: .8px;
+  }
+}

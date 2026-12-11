@@ -20,18 +20,18 @@ import './Styles/WhyPak.css'
 import './Styles/Leadership.css'
 
 import Home from './Pages/Home'
-import About from './Pages/Company/About'
 import MainLayout from './components/Layout'
 import Contact from './Pages/Company/Contact'
-import Consultancy from './Pages/Services/Consultancy'
 // import BusinessApplications from './Pages/Services/Business'
 import ITInfrastructure from './Pages/Services/Infrastructure'
 import ProfessionalTraining from './Pages/Training/Training'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import VCISO from './Pages/Services/CISO'
 import AwarenessSessions from './Pages/Training/Awareness'
 import WhyPakNS from './Pages/Company/WhyPakNS'
 import Leadership from './Pages/Company/Leadership'
+import Consultancy from './Pages/Services/Consultancy'
+import About from './Pages/Company/About'
+import VCISOSecurityPrograms from './Pages/Services/CISO'
 
 function App() {
   return (
@@ -57,7 +57,7 @@ function App() {
           />
           <Route
             path="/services/ciso"
-            element={<VCISO />}
+            element={<VCISOSecurityPrograms />}
           />
           <Route
             path="/professional-training"

@@ -1389,3 +1389,38 @@
     font-size: 29px;
   }
 }
+
+/* =========================================
+   CONTENT UPDATE — SIX ADVISORY SERVICES
+   Preserves the existing page structure.
+========================================= */
+.vciso-capability-item {
+  align-items: start;
+}
+
+.vciso-capability-content h3 {
+  overflow-wrap: anywhere;
+}
+
+.vciso-capability-content ul {
+  row-gap: 10px;
+}
+
+.vciso-capability-content li {
+  font-size: 10.5px;
+}
+
+.vciso-outcomes-grid .vciso-outcome-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  min-height: 170px;
+}
+
+@media (max-width: 767px) {
+  .vciso-outcomes-grid .vciso-outcome-item:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .vciso-capability-content li {
+    font-size: 11px;
+  }
+}
