@@ -7,52 +7,36 @@ const teamMembers = [
     name: "Amjad Ali",
     role: "Managing Director",
     image: "/images/user.webp",
+    email: "",
+    linkedin: "",
   },
   {
     id: "02",
     name: "Salman Amjad",
     role: "Director Technology & Cyber Resilience",
     image: "/images/user.webp",
+    email: "",
+    linkedin: "",
   },
   {
     id: "03",
-    name: "Adeel Ishaque",
-    role: "Consulting Partner Enterprise Resource Planing (ERP)",
-    image: "/images/user.webp",
-  },
-  {
-    id: "04",
     name: "Sohaib Siddiqui",
     role: "Chief Technology Officer",
     image: "/images/user.webp",
+    email: "",
+    linkedin: "",
   },
   {
-    id: "05",
-    name: "Muhammad Asim",
-    role: "Consulting Partner HR & Resource Augnamtation",
-    image: "/images/user.webp",
-  },
-  {
-    id: "06",
-    name: "Aymun Shahryer",
-    role: "Consulting Partner Digital Presence",
-    image: "/images/user.webp",
-  },
-  {
-    id: "07",
+    id: "04",
     name: "Umer Ahmed",
     role: "Advisor Cybersecurity",
     image: "/images/user.webp",
-  },
-  {
-    id: "08",
-    name: "Syed Farhan",
-    role: "Consulting Partner Application Development",
-    image: "/images/user.webp",
+    email: "",
+    linkedin: "",
   },
 ];
 
-export default function MeetOurTeam() {
+export default function Team() {
   return (
     <section className="team-section" id="team">
       <div className="team-container">
@@ -73,10 +57,6 @@ export default function MeetOurTeam() {
 
           {/* LEFT INTRODUCTION */}
           <div className="team-intro">
-
-            <span className="team-intro-label">
-              LEADERSHIP AT PAKNS
-            </span>
 
             <h3>
               Experience,
@@ -102,10 +82,11 @@ export default function MeetOurTeam() {
 
           </div>
 
-          {/* RIGHT ZIGZAG LEADERSHIP SHOWCASE */}
+          {/* RIGHT: DIAGONAL LEADERSHIP SHOWCASE */}
           <div className="team-showcase">
 
             <div className="team-grid">
+
               {teamMembers.map((member, index) => (
                 <article
                   className={`team-member team-member-${index + 1}`}
@@ -121,10 +102,6 @@ export default function MeetOurTeam() {
 
                     <div className="member-background-shape"></div>
 
-                    <span className="member-role-vertical">
-                      {member.role}
-                    </span>
-
                     <img
                       src={member.image}
                       alt={member.name}
@@ -133,23 +110,45 @@ export default function MeetOurTeam() {
 
                   </div>
 
-                  {/* INFORMATION PANEL */}
+                  {/* PROFILE DETAILS */}
                   <div className="member-details">
 
                     <h3>{member.name}</h3>
 
                     <p>{member.role}</p>
 
-                    <div className="member-social-line">
-                      <span></span>
-                      <span className="member-social-dot">P</span>
-                      <span></span>
+                    {/* SOCIAL / CONTACT LINKS */}
+                    <div className="member-social-links">
+
+                      {member.email && (
+                        <a
+                          href={`mailto:${member.email}`}
+                          aria-label={`Email ${member.name}`}
+                          title="Email"
+                        >
+                          <Mail />
+                        </a>
+                      )}
+
+                      {member.linkedin && (
+                        <a
+                          href={member.linkedin}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${member.name} LinkedIn profile`}
+                          title="LinkedIn"
+                        >
+                          <Linkedin />
+                        </a>
+                      )}
+
                     </div>
 
                   </div>
 
                 </article>
               ))}
+
             </div>
 
           </div>
