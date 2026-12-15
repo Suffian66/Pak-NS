@@ -17,7 +17,7 @@ const Hero = () => {
             </div>
             <div className="hero-eyebrow">
               <span className="eyebrow-line"></span>
-              ADVISORY SERVICES <span>•</span> DIGITAL TRANSFORMATION <span>•</span> PROFESSIONAL TRAINING SERVICES
+              ADVISORY & MANAGED SERVICES <span>•</span> DIGITAL TRANSFORMATION <span>•</span> PROFESSIONAL TRAINING SERVICES
             </div>
 
             <h1>
@@ -158,7 +158,7 @@ const Hero = () => {
 
 
             {/* Floating service indicators */}
-            <div className="network-service-tags">
+            {/* <div className="network-service-tags">
               <div className="orbit-tag tag-security">
                 <span className="tag-icon">◈</span>
                 <span>CONSULTATION</span>
@@ -173,7 +173,7 @@ const Hero = () => {
                 <span className="tag-icon">◈</span>
                 <span>TRAINING</span>
               </div>
-            </div>
+            </div> */}
 
           </div>
 

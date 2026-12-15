@@ -15,7 +15,7 @@ const Home = () => {
       <Hero />
       <CompanyOverview />
       <OurServices />
-      <WhyChooseUs />
+      {/* <WhyChooseUs /> */}
       <PECBSection />
       <MeetOurTeam />
       <HomeCTA />

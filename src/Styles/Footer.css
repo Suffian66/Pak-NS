@@ -6,7 +6,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding: 55px 0 0;
+  padding: 35px 0 0;
   color: #fff;
   background: #08182D;
   font-family: inherit;
@@ -500,6 +500,17 @@
 .footer-back-top:hover span {
   color: #102B50;
   background: #8DBBFF;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+}
+
+.footer-back-top {
+  margin-left: auto;
 }
 
 /* =========================================

@@ -1,15 +1,15 @@
 
 import React from "react";
 
-  const HomeCTA = ({
-    eyebrow = "READY TO MOVE FORWARD?",
-    title = "Let's Build a Secure and Resilient Future.",
-    description = "Let's turn your business challenges into opportunities through strategic consultancy, innovative technology, and professional expertise.",
-    primaryText = "Start a Conversation",
-    primaryHref = "/contact",
-    secondaryText = "Explore Our Solutions",
-    secondaryHref = "/services",
-  }) => {
+const HomeCTA = ({
+  eyebrow = "READY TO MOVE FORWARD?",
+  title = "Let's Build a Secure and Resilient Future",
+  description = "Let's turn your business challenges into opportunities through strategic consultancy, innovative technology, and professional expertise.",
+  primaryText = "Start a Conversation",
+  primaryHref = "/contact",
+  secondaryText = "Explore Our Services",
+  secondaryHref = "/services",
+}) => {
 
   return (
     <section className="pakns-cta">
@@ -24,23 +24,23 @@ import React from "react";
           </div>
 
           <h2>
-          {title}
+            {title}
             {/* <br /> */}
             {/* What's <span>Next.</span> */}
           </h2>
 
           <p className="cta-description">
-          {description}
+            {description}
           </p>
 
           <div className="cta-actions">
             <a href="/contact" className="cta-primary-btn">
-            {primaryText}
+              {primaryText}
               <span className="cta-btn-arrow">↗</span>
             </a>
 
             <a href="/services" className="cta-secondary-btn">
-            {secondaryText}
+              {secondaryText}
               <span>→</span>
             </a>
           </div>
@@ -98,7 +98,7 @@ import React from "react";
             </div>
           </div>
 
-          <span className="cta-visual-label">CONNECTED BY PURPOSE</span>
+          <span className="cta-visual-label">Empowering Organizations. Enabling Progress.</span>
         </div>
       </div>
 

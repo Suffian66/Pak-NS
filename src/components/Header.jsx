@@ -160,7 +160,7 @@ const Header = () => {
                 <a href="/services/infrastructure" onClick={closeMenu}>
                   <span className="dropdown-item-number">03</span>
                   <span>
-                    <strong>IT Infrastructure & Security</strong>
+                    <strong>IT Infrastructure & Security Implementations</strong>
                     <small>Secure, reliable networks, systems & cloud environments</small>
                   </span>
                   <span className="dropdown-item-arrow">↗</span>

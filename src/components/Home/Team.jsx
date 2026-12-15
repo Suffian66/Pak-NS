@@ -1,12 +1,13 @@
 
 import React from "react";
+import { FaLinkedinIn, FaEnvelope } from "react-icons/fa";
 
 const teamMembers = [
   {
     id: "01",
     name: "Amjad Ali",
     role: "Managing Director",
-    image: "/images/user.webp",
+    image: "/images/1.png",
     email: "",
     linkedin: "",
   },
@@ -14,7 +15,7 @@ const teamMembers = [
     id: "02",
     name: "Salman Amjad",
     role: "Director Technology & Cyber Resilience",
-    image: "/images/user.webp",
+    image: "/images/2.png",
     email: "",
     linkedin: "",
   },
@@ -22,7 +23,7 @@ const teamMembers = [
     id: "03",
     name: "Sohaib Siddiqui",
     role: "Chief Technology Officer",
-    image: "/images/user.webp",
+    image: "/images/3.png",
     email: "",
     linkedin: "",
   },
@@ -30,11 +31,49 @@ const teamMembers = [
     id: "04",
     name: "Umer Ahmed",
     role: "Advisor Cybersecurity",
-    image: "/images/user.webp",
+    image: "/images/4.png",
     email: "",
     linkedin: "",
   },
 ];
+
+
+function SocialLinks({ member }) {
+  return (
+    <div className="team-social-links">
+      {member.linkedin ? (
+        <a
+          href={member.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`${member.name} LinkedIn`}
+          title="LinkedIn"
+        >
+          <FaLinkedinIn />
+        </a>
+      ) : (
+        <span className="team-social-placeholder" title="LinkedIn">
+          <FaLinkedinIn />
+        </span>
+      )}
+
+      {member.email ? (
+        <a
+          href={`mailto:${member.email}`}
+          aria-label={`Email ${member.name}`}
+          title="Email"
+        >
+          <FaEnvelope />
+        </a>
+      ) : (
+        <span className="team-social-placeholder" title="Email">
+          <FaEnvelope />
+        </span>
+      )}
+    </div>
+  );
+}
+
 
 export default function Team() {
   return (
@@ -55,7 +94,7 @@ export default function Team() {
 
         <div className="team-content">
 
-          {/* LEFT INTRODUCTION */}
+          {/* ORIGINAL LEFT INTRODUCTION - UNCHANGED */}
           <div className="team-intro">
 
             <h3>
@@ -82,7 +121,7 @@ export default function Team() {
 
           </div>
 
-          {/* RIGHT: DIAGONAL LEADERSHIP SHOWCASE */}
+          {/* DIAGONAL LEADERSHIP SHOWCASE */}
           <div className="team-showcase">
 
             <div className="team-grid">
@@ -93,13 +132,13 @@ export default function Team() {
                   key={member.id}
                 >
 
-                  {/* PORTRAIT */}
+                  <div className="member-details">
+                    <h3>{member.name}</h3>
+                    <p>{member.role}</p>
+                    <SocialLinks member={member} />
+                  </div>
+
                   <div className="member-visual">
-
-                    <span className="member-number">
-                      {member.id}
-                    </span>
-
                     <div className="member-background-shape"></div>
 
                     <img
@@ -107,43 +146,6 @@ export default function Team() {
                       alt={member.name}
                       className="member-portrait"
                     />
-
-                  </div>
-
-                  {/* PROFILE DETAILS */}
-                  <div className="member-details">
-
-                    <h3>{member.name}</h3>
-
-                    <p>{member.role}</p>
-
-                    {/* SOCIAL / CONTACT LINKS */}
-                    <div className="member-social-links">
-
-                      {member.email && (
-                        <a
-                          href={`mailto:${member.email}`}
-                          aria-label={`Email ${member.name}`}
-                          title="Email"
-                        >
-                          <Mail />
-                        </a>
-                      )}
-
-                      {member.linkedin && (
-                        <a
-                          href={member.linkedin}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`${member.name} LinkedIn profile`}
-                          title="LinkedIn"
-                        >
-                          <Linkedin />
-                        </a>
-                      )}
-
-                    </div>
-
                   </div>
 
                 </article>
